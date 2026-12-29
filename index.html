@@ -1809,6 +1809,41 @@
               </div>
             </article>
 
+            <!-- POST 16: The Second List -->
+            <article class="blog-post fade-up">
+              <div class="blog-post__banner" style="background:linear-gradient(135deg,#1C2024 0%,#3A4E8C 55%,#C08A3E 100%);"></div>
+              <div class="blog-post__body">
+                <div class="blog-post__meta">
+                  <span class="blog-post__cat" style="background:#e0e7ff;color:#3730a3;">Personal Essay</span>
+                  <span class="blog-post__date">Dec 2026</span>
+                </div>
+                <h2 class="blog-post__title">The Second List</h2>
+                <p class="blog-post__excerpt">We write resolutions about what we want to achieve. What about who we want to become? On the second list, and why it matters even when the first one does not work out.</p>
+                <div class="blog-post__footer">
+                  <span class="blog-post__read" onclick="showPage('blog-post-16')">Read more &rarr;</span>
+                  <span class="blog-post__readtime">~3 min read</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- POST 15: HFAI poster -->
+            <article class="blog-post fade-up">
+              <div class="blog-post__banner" style="background:linear-gradient(135deg,#16233A 0%,#1E3A5F 50%,#C9892E 100%);"></div>
+              <div class="blog-post__body">
+                <div class="blog-post__meta">
+                  <span class="blog-post__cat" style="background:#dbeafe;color:#1d4ed8;">Research</span>
+                  <span class="blog-post__cat" style="background:#fef3c7;color:#92400e;margin-left:6px;">Health Financing</span>
+                  <span class="blog-post__date">Dec 2026</span>
+                </div>
+                <h2 class="blog-post__title">Beyond Donor Dependence</h2>
+                <p class="blog-post__excerpt">The poster I presented at CPHIA 2026. We built an index of how self-financed African health systems actually are, tracked it across 48 countries over 23 years, and found that autonomy has slipped almost everywhere. Only one subregion gained.</p>
+                <div class="blog-post__footer">
+                  <span class="blog-post__read" onclick="showPage('blog-post-15')">Read more &rarr;</span>
+                  <span class="blog-post__readtime">~4 min read</span>
+                </div>
+              </div>
+            </article>
+
             <!-- POST 14: CPHIA 2026 -->
             <article class="blog-post fade-up">
               <div class="blog-post__banner" style="background:linear-gradient(135deg,#1F2A26 0%,#27584D 50%,#C98A2E 100%);"></div>
@@ -5431,6 +5466,409 @@
     </div>
 
   </div><!-- end page-blog-post-14 -->
+  <div class="page" id="page-blog-post-15">
+
+    <style>
+    #page-blog-post-15{
+      --h-paper:#F8F6F1; --h-paper2:#EDEAE2; --h-rule:#D9D3C6;
+      --h-ink:#16233A; --h-soft:#5D5F63; --h-navy:#1E3A5F; --h-amber:#B8801F;
+      --h-pos:#2F6B4F; --h-neg:#A8482F;
+      background:var(--h-paper); color:var(--h-ink);
+      font-family:'Inter',sans-serif; line-height:1.78; min-height:100vh;
+      -webkit-font-smoothing:antialiased;
+    }
+    #page-blog-post-15 ::selection{ background:var(--h-navy); color:#fff; }
+
+    .h-wrap{ max-width:740px; margin:0 auto; padding:0 46px 100px; box-sizing:border-box; }
+    .h-back{ background:none; border:none; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--h-soft); padding:26px 0 0; display:flex; align-items:center; gap:7px; transition:color .2s; }
+    .h-back:hover{ color:var(--h-navy); }
+
+    .h-kicker{ font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--h-navy); margin:46px 0 10px; display:flex; gap:10px; align-items:center; }
+    .h-kicker::after{ content:''; flex:1; height:1px; background:var(--h-rule); }
+    .h-dateline{ font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.09em; color:var(--h-amber); margin:0 0 22px; }
+    .h-h1{ font-family:'Fraunces',serif; font-weight:600; font-size:clamp(2.3rem,6vw,3.7rem); line-height:1.04; letter-spacing:-.022em; margin:0 0 18px; }
+    .h-h1 em{ font-style:italic; color:var(--h-amber); font-weight:500; }
+    .h-dek{ font-family:'Fraunces',serif; font-style:italic; font-size:1.18rem; line-height:1.56; color:var(--h-soft); max-width:50ch; margin:0; }
+    .h-byline{ font-family:'JetBrains Mono',monospace; font-size:.74rem; letter-spacing:.06em; color:var(--h-soft); text-transform:uppercase; margin:26px 0 0; padding-bottom:22px; border-bottom:1px solid var(--h-rule); }
+
+    .h-body{ font-size:1.07rem; }
+    #page-blog-post-15 section{ padding-top:50px; }
+    #page-blog-post-15 p{ margin:0 0 20px; color:#2B3340; }
+    .h-lede{ font-size:1.18rem; line-height:1.68; color:var(--h-ink); }
+
+    .h-sechead{ margin:0 0 22px; }
+    .h-h2n{ display:block; font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--h-navy); opacity:.75; letter-spacing:.18em; margin-bottom:10px; }
+    .h-h2{ font-family:'Fraunces',serif; font-weight:600; font-size:clamp(1.45rem,3.2vw,1.85rem); line-height:1.2; letter-spacing:-.012em; margin:0; }
+
+    .h-beat{ font-family:'Fraunces',serif; font-size:1.24rem; line-height:1.45; color:var(--h-ink); margin:28px 0; }
+
+    /* three index components */
+    .h-idx{ display:grid; grid-template-columns:repeat(3,1fr); gap:0; margin:32px 0; border:1px solid var(--h-rule); border-radius:5px; overflow:hidden; }
+    .h-ic{ padding:20px 18px; background:#fff; border-right:1px solid var(--h-rule); }
+    .h-ic:last-child{ border-right:none; }
+    .h-sign{ font-family:'JetBrains Mono',monospace; font-size:1.5rem; line-height:1; margin-bottom:10px; }
+    .h-ic.plus .h-sign{ color:var(--h-pos); }
+    .h-ic.minus .h-sign{ color:var(--h-neg); }
+    .h-icn{ font-family:'Fraunces',serif; font-size:1.06rem; font-weight:600; margin-bottom:7px; color:var(--h-ink); }
+    .h-icd{ font-size:.85rem; color:#4F545C; line-height:1.55; }
+    @media(max-width:640px){ .h-idx{ grid-template-columns:1fr; } .h-ic{ border-right:none; border-bottom:1px solid var(--h-rule); } .h-ic:last-child{ border-bottom:none; } }
+
+    /* regional chart */
+    .h-fig{ margin:32px 0; border:1px solid var(--h-rule); border-radius:5px; background:#fff; padding:20px 20px 14px; }
+    .h-figlab{ font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--h-soft); margin-bottom:16px; }
+    .h-fig svg{ display:block; width:100%; height:auto; }
+    .h-rl{ font-family:'Inter',sans-serif; font-size:13px; fill:#2B3340; }
+    .h-rv{ font-family:'JetBrains Mono',monospace; font-size:12.5px; }
+    .h-ax{ font-family:'JetBrains Mono',monospace; font-size:9.5px; letter-spacing:.06em; fill:#9A968C; text-transform:uppercase; }
+    .h-fignote{ font-size:.79rem; color:var(--h-soft); line-height:1.6; margin:14px 0 0; }
+
+    .h-statement{ background:rgba(30,58,95,0.06); border:1px solid rgba(30,58,95,0.28); border-radius:4px; padding:30px 32px; margin:38px 0; text-align:center; font-family:'Fraunces',serif; font-style:italic; font-size:1.28rem; line-height:1.5; color:var(--h-ink); position:relative; }
+    .h-statement::before{ content:''; position:absolute; top:-1px; left:50%; transform:translateX(-50%); width:54px; height:2px; background:var(--h-navy); }
+
+    .h-list{ list-style:none; padding:0; margin:0 0 22px; }
+    .h-list li{ position:relative; padding-left:24px; margin-bottom:12px; color:#2B3340; }
+    .h-list li::before{ content:''; position:absolute; left:0; top:12px; width:10px; height:1px; background:var(--h-amber); }
+
+    .h-pointer{ margin:38px 0; padding:22px 24px; border-left:2px solid var(--h-amber); background:var(--h-paper2); }
+    .h-pointer p{ margin:0; font-size:.97rem; color:#45484E; line-height:1.68; }
+    .h-pointer a{ color:var(--h-navy); cursor:pointer; text-decoration:none; border-bottom:1px solid rgba(30,58,95,.4); font-weight:500; }
+    .h-pointer a:hover{ border-bottom-color:var(--h-navy); }
+
+    .h-authors{ margin-top:40px; padding-top:22px; border-top:1px solid var(--h-rule); font-size:.84rem; color:var(--h-soft); line-height:1.7; }
+    .h-authors b{ color:var(--h-ink); font-weight:600; }
+    .h-fund{ margin-top:14px; font-size:.78rem; color:var(--h-soft); line-height:1.6; }
+
+    .h-end{ margin-top:34px; padding-top:20px; border-top:1px solid var(--h-rule); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--h-soft); }
+
+    @media(max-width:640px){
+      .h-wrap{ padding:0 22px 76px; }
+      .h-body{ font-size:1.02rem; }
+      .h-statement{ font-size:1.1rem; padding:22px 18px; }
+      .h-beat{ font-size:1.12rem; }
+    }
+    </style>
+
+    <div class="h-wrap">
+      <button class="h-back" onclick="showPage('blog')">&larr; Back to Blog</button>
+
+      <p class="h-kicker">Research &middot; Health Financing</p>
+      <p class="h-dateline">Poster presented at CPHIA 2026, Addis Ababa</p>
+      <h1 class="h-h1">Beyond Donor <em>Dependence</em></h1>
+      <p class="h-dek">Health financing autonomy and universal health coverage in sub-Saharan Africa.</p>
+      <div class="h-byline">Michel Adurayi Amenah &nbsp;&middot;&nbsp; 4 min read</div>
+
+      <div class="h-body">
+
+        <section>
+          <p class="h-lede">I presented a poster at CPHIA 2026 in Addis Ababa, and I enjoyed it far more than I expected to.</p>
+
+          <p>The standing around your own work for hours turns out to be the best part. I had a steady stream of people stopping to argue, ask, correct and suggest, from ministries, universities, agencies and other doctoral researchers working on neighbouring questions. Several conversations have already turned into things I want to follow up.</p>
+
+          <p>So here is what the poster said.</p>
+        </section>
+
+        <section>
+          <div class="h-sechead">
+            <span class="h-h2n">01</span>
+            <h2 class="h-h2">The Question</h2>
+          </div>
+
+          <p>Global health aid fell by more than a fifth in 2025, and by a quarter in sub-Saharan Africa. African leaders are responding by calling for health sovereignty through domestic financing, which is the right instinct.</p>
+
+          <p>But there is a trap in how we measure it. A country&rsquo;s domestic share of health spending can rise simply because donors left. Nothing new was raised. Nothing improved. The denominator just moved.</p>
+
+          <p class="h-beat">So we wanted to know whether more autonomy actually goes with better universal health coverage, or whether we are congratulating ourselves on an arithmetic accident.</p>
+        </section>
+
+        <section>
+          <div class="h-sechead">
+            <span class="h-h2n">02</span>
+            <h2 class="h-h2">Building an Index</h2>
+          </div>
+
+          <p>We built a Health Financing Autonomy Index from three things, each measuring a different side of the same idea, put on a common scale and weighted equally.</p>
+
+          <div class="h-idx">
+            <div class="h-ic plus">
+              <div class="h-sign">+</div>
+              <div class="h-icn">Ownership</div>
+              <div class="h-icd">Government health spending as a share of all current health spending. Who actually pays?</div>
+            </div>
+            <div class="h-ic plus">
+              <div class="h-sign">+</div>
+              <div class="h-icn">Commitment</div>
+              <div class="h-icd">Government health spending as a share of total government spending. Is health a budget priority?</div>
+            </div>
+            <div class="h-ic minus">
+              <div class="h-sign">&minus;</div>
+              <div class="h-icn">Dependence</div>
+              <div class="h-icd">External funding as a share of current health spending. How exposed are you if aid shrinks?</div>
+            </div>
+          </div>
+
+          <p>The three combine into one robust measure, correlating at 0.996 with a version using principal component weights. A higher score means a more self-financed system, with zero as the sub-Saharan average.</p>
+
+          <p>We tracked it across 48 countries from 2000 to 2023, using WHO and World Bank data, comparing each country with itself over time.</p>
+        </section>
+
+        <section>
+          <div class="h-sechead">
+            <span class="h-h2n">03</span>
+            <h2 class="h-h2">What Each Subregion Is Doing</h2>
+          </div>
+
+          <p>Autonomy slipped across the region as a whole. Of 44 countries with usable data, 23 declined.</p>
+
+          <div class="h-fig">
+            <div class="h-figlab">Change in mean HFAI, standard deviation units, 2000&ndash;04 to 2019&ndash;23</div>
+            <svg viewBox="0 0 700 238" preserveAspectRatio="xMidYMid meet"><rect x="382.2" y="16" width="78.5" height="21" rx="2" fill="#2F6B4F" opacity="0.9"/><text class="h-rl" x="154" y="31" text-anchor="end">West Africa</text><text class="h-rv" x="469.7" y="31" text-anchor="start" fill="#2F6B4F">+0.15</text><rect x="377.0" y="56" width="5.2" height="21" rx="2" fill="#9AA0A6" opacity="0.9"/><text class="h-rl" x="154" y="71" text-anchor="end">Southern Africa</text><text class="h-rv" x="368.0" y="71" text-anchor="end" fill="#9AA0A6">-0.01</text><rect x="314.1" y="96" width="68.1" height="21" rx="2" fill="#A8482F" opacity="1"/><text class="h-rl" x="154" y="111" text-anchor="end" font-weight="600">SSA overall</text><text class="h-rv" x="305.1" y="111" text-anchor="end" fill="#A8482F">-0.13</text><rect x="183.2" y="136" width="199.0" height="21" rx="2" fill="#A8482F" opacity="0.9"/><text class="h-rl" x="154" y="151" text-anchor="end">Central Africa</text><text class="h-rv" x="174.2" y="151" text-anchor="end" fill="#A8482F">-0.38</text><rect x="146.6" y="176" width="235.6" height="21" rx="2" fill="#A8482F" opacity="0.9"/><text class="h-rl" x="154" y="191" text-anchor="end">East Africa</text><text class="h-rv" x="137.6" y="191" text-anchor="end" fill="#A8482F">-0.45</text><line x1="382.2" y1="10" x2="382.2" y2="206" stroke="#C9C2B2" stroke-width="1.2"/><text class="h-ax" x="382.2" y="226" text-anchor="middle">no change</text><text class="h-ax" x="168" y="226" text-anchor="start">less autonomous</text><text class="h-ax" x="644" y="226" text-anchor="end">more autonomous</text></svg>
+            <p class="h-fignote">Source: author&rsquo;s analysis of WHO Global Health Expenditure Database and World Bank data, 48 sub-Saharan African countries.</p>
+          </div>
+
+          <ul class="h-list">
+            <li><strong>West Africa</strong> was the only subregion to gain, and the only one where the government share actually rose.</li>
+            <li><strong>East Africa</strong> fell furthest, and Central Africa was close behind.</li>
+            <li><strong>Southern Africa</strong> remains the most autonomous and barely moved either way.</li>
+          </ul>
+
+          <p>The reason is in the composition. Across sub-Saharan Africa, out-of-pocket spending fell by about 10 percentage points, which is genuinely good news for households. But the external share rose by around 8 points while the government share rose by under 2.</p>
+
+          <div class="h-statement">We moved away from making households pay by leaning on donors, which means those gains are exposed precisely as aid shrinks.</div>
+        </section>
+
+        <section>
+          <div class="h-sechead">
+            <span class="h-h2n">04</span>
+            <h2 class="h-h2">Does Autonomy Buy Coverage?</h2>
+          </div>
+
+          <p>This was the part I most wanted people to argue with, and they did.</p>
+
+          <p>Across sub-Saharan Africa as a whole, we found no link between a higher autonomy score and better UHC service coverage. What did predict better coverage was total health spending per capita.</p>
+
+          <p class="h-beat">Money mattered more than where the money came from.</p>
+
+          <p>But the picture differs by subregion, and that difference is statistically clear. The relationship was negative in East Africa and positive in Central Africa. One transition model will not fit the whole continent.</p>
+
+          <p>Part of the explanation may be that autonomy can rise two very different ways. By addition, when governments put in more money. Or by subtraction, when donors leave and the share shifts without anything improving. Those two look identical in the index and could not be more different in a clinic.</p>
+
+          <p>These are observational associations, not causal estimates, and I was careful to say so to everyone who stopped by.</p>
+        </section>
+
+        <section>
+          <div class="h-sechead">
+            <span class="h-h2n">05</span>
+            <h2 class="h-h2">What Follows From It</h2>
+          </div>
+
+          <ul class="h-list">
+            <li><strong>Make aid transitions additive.</strong> Domestic money has to replace donor funds, not simply inherit a larger share of a smaller pot.</li>
+            <li><strong>Raise health&rsquo;s budget priority.</strong> Every subregion remains well below the Abuja 15% target, twenty-five years on.</li>
+            <li><strong>Look at use, not just source.</strong> How domestic funds are pooled and spent is the next question, and the index deliberately does not measure it.</li>
+          </ul>
+
+          <div class="h-statement">Coverage follows the money. Make that money domestic.</div>
+
+          <p>That was the line on the poster, and it is the one people kept photographing.</p>
+        </section>
+
+        <div class="h-pointer">
+          <p>This post is deliberately about the research. If you want my thoughts on the conference itself, how it was organised, what worked and what did not, I have written about that separately in <a onclick="showPage('blog-post-14')">Is Africa Ready?</a></p>
+        </div>
+
+        <div class="h-authors">
+          <b>Beyond Donor Dependence: Health Financing Autonomy and Universal Health Coverage in Sub-Saharan Africa.</b><br>
+          Michel Adurayi Amenah, John Ele-Ojo Ataguba, Tolib Mirzoev, Irene Akua Agyepong and James Akazili.<br>
+          Ghana College of Physicians and Surgeons &middot; Lancaster University &middot; University of Manitoba &middot; University of Pretoria &middot; University of Cape Town &middot; Partnership for Economic Policy &middot; London School of Hygiene and Tropical Medicine &middot; C.K. Tedam University of Technology and Applied Sciences.
+          <div class="h-fund">Grant NIHR203246, funded using UK aid. Views are those of the authors and not necessarily those of the NIHR or the UK Government.</div>
+        </div>
+
+        <div class="h-end">
+          <span>Research &middot; Addis Ababa</span>
+          <span>December 2026</span>
+        </div>
+
+        <div style="margin-top:30px;">
+          <button class="btn btn--navy" onclick="showPage('blog')">&larr; Back to Blog</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cmt-wrap">
+      <div class="cmt-inner">
+        <h2 class="cmt-title">Comments</h2>
+        <p class="cmt-sub">Thoughts, disagreements and corrections are all welcome. No account needed, just a name.</p>
+        <div class="cmt-thread" id="cmt-blog-post-15" data-title="Beyond Donor Dependence"></div>
+      </div>
+    </div>
+
+  </div><!-- end page-blog-post-15 -->
+  <div class="page" id="page-blog-post-16">
+
+    <style>
+    #page-blog-post-16{
+      --s2-paper:#F7F7F5; --s2-paper2:#ECEDEF; --s2-rule:#D7D9DD;
+      --s2-ink:#1C2024; --s2-soft:#5E626A; --s2-indigo:#3A4E8C; --s2-warm:#B07C32;
+      background:var(--s2-paper); color:var(--s2-ink);
+      font-family:'Inter',sans-serif; line-height:1.8; min-height:100vh;
+      -webkit-font-smoothing:antialiased;
+    }
+    #page-blog-post-16 ::selection{ background:var(--s2-indigo); color:#fff; }
+
+    .s2-wrap{ max-width:700px; margin:0 auto; padding:0 46px 100px; box-sizing:border-box; }
+    .s2-back{ background:none; border:none; cursor:pointer; font-family:'JetBrains Mono',monospace; font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--s2-soft); padding:26px 0 0; display:flex; align-items:center; gap:7px; transition:color .2s; }
+    .s2-back:hover{ color:var(--s2-indigo); }
+
+    .s2-kicker{ font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--s2-indigo); margin:46px 0 22px; display:flex; gap:10px; align-items:center; }
+    .s2-kicker::after{ content:''; flex:1; height:1px; background:var(--s2-rule); }
+    .s2-h1{ font-family:'Fraunces',serif; font-weight:600; font-size:clamp(2.6rem,7vw,4.2rem); line-height:1.02; letter-spacing:-.024em; margin:0 0 20px; }
+    .s2-h1 em{ font-style:italic; color:var(--s2-warm); font-weight:500; }
+    .s2-dek{ font-family:'Fraunces',serif; font-style:italic; font-size:1.2rem; line-height:1.56; color:var(--s2-soft); max-width:44ch; margin:0; }
+    .s2-byline{ font-family:'JetBrains Mono',monospace; font-size:.74rem; letter-spacing:.06em; color:var(--s2-soft); text-transform:uppercase; margin:28px 0 0; padding-bottom:24px; border-bottom:1px solid var(--s2-rule); }
+
+    .s2-body{ font-size:1.09rem; padding-top:4px; }
+    #page-blog-post-16 section{ padding-top:48px; }
+    #page-blog-post-16 p{ margin:0 0 21px; color:#2B3036; }
+    .s2-lede{ font-size:1.2rem; line-height:1.7; color:var(--s2-ink); }
+
+    .s2-beat{ font-family:'Fraunces',serif; font-size:1.26rem; line-height:1.45; color:var(--s2-ink); margin:30px 0; }
+
+    /* the two lists */
+    .s2-lists{ display:grid; grid-template-columns:1fr 1fr; margin:36px 0; border:1px solid var(--s2-rule); border-radius:5px; overflow:hidden; }
+    .s2-col{ padding:24px 22px; }
+    .s2-col.a{ background:var(--s2-paper2); border-right:1px solid var(--s2-rule); }
+    .s2-col.b{ background:#fff; }
+    .s2-colh{ font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:16px; }
+    .s2-col.a .s2-colh{ color:var(--s2-soft); }
+    .s2-col.b .s2-colh{ color:var(--s2-warm); }
+    .s2-col p{ margin:0 0 10px !important; font-family:'Fraunces',serif; font-size:1.03rem; line-height:1.45; }
+    .s2-col p:last-child{ margin:0 !important; }
+    .s2-col.a p{ color:#5E626A !important; }
+    .s2-col.b p{ color:var(--s2-ink) !important; }
+    @media(max-width:560px){ .s2-lists{ grid-template-columns:1fr; } .s2-col.a{ border-right:none; border-bottom:1px solid var(--s2-rule); } }
+
+    .s2-statement{ background:rgba(58,78,140,0.06); border:1px solid rgba(58,78,140,0.28); border-radius:4px; padding:30px 32px; margin:40px 0; text-align:center; font-family:'Fraunces',serif; font-style:italic; font-size:1.28rem; line-height:1.5; color:var(--s2-ink); position:relative; }
+    .s2-statement::before{ content:''; position:absolute; top:-1px; left:50%; transform:translateX(-50%); width:54px; height:2px; background:var(--s2-indigo); }
+
+    .s2-close{ font-family:'Fraunces',serif; font-size:1.3rem; line-height:1.55; color:var(--s2-ink); margin:32px 0 0; padding-top:28px; border-top:1px solid var(--s2-rule); }
+
+    .s2-rel{ margin-top:44px; padding:20px 22px; border:1px solid var(--s2-rule); border-radius:5px; background:var(--s2-paper2); }
+    .s2-rel .k{ font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--s2-soft); margin-bottom:9px; }
+    .s2-rel a{ font-family:'Fraunces',serif; font-size:1.02rem; color:var(--s2-indigo); cursor:pointer; text-decoration:none; border-bottom:1px solid rgba(58,78,140,.35); }
+    .s2-rel a:hover{ border-bottom-color:var(--s2-indigo); }
+
+    .s2-end{ margin-top:42px; padding-top:22px; border-top:1px solid var(--s2-rule); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--s2-soft); }
+
+    @media(max-width:640px){
+      .s2-wrap{ padding:0 22px 76px; }
+      .s2-body{ font-size:1.03rem; }
+      .s2-statement{ font-size:1.12rem; padding:24px 20px; }
+      .s2-close,.s2-beat{ font-size:1.14rem; }
+    }
+    </style>
+
+    <div class="s2-wrap">
+      <button class="s2-back" onclick="showPage('blog')">&larr; Back to Blog</button>
+
+      <p class="s2-kicker">Personal Essay</p>
+      <h1 class="s2-h1">The Second <em>List</em></h1>
+      <p class="s2-dek">We write resolutions about what we want to achieve. What about who we want to become?</p>
+      <div class="s2-byline">Michel Adurayi Amenah &nbsp;&middot;&nbsp; 3 min read</div>
+
+      <div class="s2-body">
+
+        <section>
+          <p class="s2-lede">Every December we write more or less the same list.</p>
+
+          <p>Make this much money. Buy the car. Get the promotion. Finish the degree. Lose the weight. Travel to those places.</p>
+
+          <p>All outcomes. Things we hope will happen by next December.</p>
+
+          <p>And I have started to wonder whether that list is incomplete.</p>
+        </section>
+
+        <section>
+          <p>Because there is a second kind of resolution that deserves a place beside it. One I do not write often enough myself.</p>
+
+          <div class="s2-lists">
+            <div class="s2-col a">
+              <div class="s2-colh">What we usually write</div>
+              <p>Earn this much.</p>
+              <p>Buy the car.</p>
+              <p>Get the promotion.</p>
+              <p>Finish the degree.</p>
+              <p>Lose the weight.</p>
+            </div>
+            <div class="s2-col b">
+              <div class="s2-colh">What we could also write</div>
+              <p>Be kinder.</p>
+              <p>Be slower to anger.</p>
+              <p>Listen properly.</p>
+              <p>Be the one who calls back.</p>
+              <p>Be willing to admit when I am wrong.</p>
+            </div>
+          </div>
+
+          <p class="s2-beat">The second list asks something different of us. Who are we becoming while we work towards everything else?</p>
+        </section>
+
+        <section>
+          <p><strong>The first list is not entirely within our control.</strong> The economy, our health, an employer&rsquo;s decision, family responsibilities, luck. We can work hard and still miss the target. Then December comes, and we feel we have failed without giving much thought to what we were up against.</p>
+
+          <p><strong>The second list gives us something we can practise each day.</strong> That does not make it easy. Stress can shorten our patience. Exhaustion can make us withdraw from people we love. We will not always respond as well as we hoped.</p>
+
+          <p>But we can return to it. We can apologise after speaking harshly, make the call we have been putting off, or listen without preparing our defence. We do not have to wait until next December to try again.</p>
+
+          <p><strong>And those efforts can outlast the year.</strong> A promotion is a milestone worth celebrating. Learning to handle disagreement with more patience can change how we live long after the celebration is over. With practice, something that once required effort may become more familiar.</p>
+        </section>
+
+        <section>
+          <div class="s2-statement">The second list can help with the first. But it matters even when the first does not work out.</div>
+
+          <p>Being dependable can earn people&rsquo;s trust. Discipline can help us save when there is money to spare. Listening can help us work better with others. None of these guarantees a promotion, financial security or an easier life.</p>
+
+          <p>They still matter. The people who live and work with us experience our behaviour every day, whether or not we reach our targets.</p>
+        </section>
+
+        <section>
+          <p>There is something a bit cruel about judging a year only by its outcomes.</p>
+
+          <p>You could have been patient with your mother, repaired a friendship, asked for help when you needed it, or become someone your colleagues trust, and still write the year off as a failure because your salary did not move.</p>
+
+          <p class="s2-beat">That cannot be the right way to score a life.</p>
+
+          <p>I am still writing the first list. Ambition matters to me, and I would like the things on it. But when I ask who I want to become, I have to look beyond what I can put on a CV. I have to consider how I speak to people, how I respond when challenged, and whether I make time for those who matter to me.</p>
+
+          <p>So this year I am writing a second list underneath the first. Shorter. Less tidy. Something to return to when I fall short, rather than another reason to judge myself.</p>
+
+          <p class="s2-close">Not what I want to have by next December. Who I would like to be by then.</p>
+        </section>
+
+        <div class="s2-rel">
+          <div class="k">Related</div>
+          <a onclick="showPage('blog-post-10')">Be Intentional &rarr;</a>
+        </div>
+
+        <div class="s2-end">
+          <span>Personal Essay &middot; Accra</span>
+          <span>December 2026</span>
+        </div>
+
+        <div style="margin-top:32px;">
+          <button class="btn btn--navy" onclick="showPage('blog')">&larr; Back to Blog</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="cmt-wrap">
+      <div class="cmt-inner">
+        <h2 class="cmt-title">Comments</h2>
+        <p class="cmt-sub">Thoughts, disagreements and corrections are all welcome. No account needed, just a name.</p>
+        <div class="cmt-thread" id="cmt-blog-post-16" data-title="The Second List"></div>
+      </div>
+    </div>
+
+  </div><!-- end page-blog-post-16 -->
   <footer>
     <div class="container">
       <div class="footer__inner">
@@ -5472,7 +5910,7 @@
 
   <!-- ============ SCRIPTS ============ -->
   <script>
-    const VALID_PAGES = ['home','about','experience','research','consulting','community','blog','blog-post-1','blog-post-2','blog-post-3','blog-post-4','blog-post-5','blog-post-6','blog-post-7','blog-post-8','blog-post-9','blog-post-10','blog-post-11','blog-post-12','blog-post-13','blog-post-14','contact'];
+    const VALID_PAGES = ['home','about','experience','research','consulting','community','blog','blog-post-1','blog-post-2','blog-post-3','blog-post-4','blog-post-5','blog-post-6','blog-post-7','blog-post-8','blog-post-9','blog-post-10','blog-post-11','blog-post-12','blog-post-13','blog-post-14','blog-post-15','blog-post-16','contact'];
 
     function showPage(id, pushState) {
       if (!VALID_PAGES.includes(id)) id = 'home';
