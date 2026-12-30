@@ -6,45 +6,58 @@
   <title>Michel Adurayi Amenah | Economist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy:       #11161C;
-      --navy-mid:   #1C242D;
-      --navy-light: #2B3642;
-      --green:      #1D5042;
-      --green-mid:  #2E6F5A;
-      --gold:       #C08A2E;
-      --gold-light: #E0B870;
-      --white:      #ffffff;
-      --off-white:  #FCFBF8;
-      --gray-100:   #F4F2EC;
-      --gray-200:   #E6E3DA;
-      --gray-500:   #7A746A;
-      --gray-700:   #403C35;
-      --text:       #10141A;
-      --radius:     8px;
-      --radius-lg:  16px;
-      --shadow:     0 4px 24px rgba(15,30,61,0.10);
-      --shadow-lg:  0 12px 48px rgba(15,30,61,0.18);
-      --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+      /* palette */
+      --ivory: #F7F5EF;      --white: #FFFFFF;
+      --teal: #154E52;       --teal-deep: #0F3C40;   --teal-soft: #2A6A6E;
+      --terracotta: #B64E36; --terracotta-soft: #C9694F;
+      --charcoal: #202B2D;   --slate: #526365;       --sage: #E8EFEB;
+      --border: #D8E1DC;
+
+      /* legacy names mapped onto the new palette */
+      --navy: #154E52;       --navy-mid: #1B5E63;    --navy-light: #2A6A6E;
+      --green: #154E52;      --green-mid: #2A6A6E;
+      --gold: #B64E36;       --gold-light: #C9694F;
+      --off-white: #F7F5EF;  --gray-100: #E8EFEB;    --gray-200: #D8E1DC;
+      --gray-500: #526365;   --gray-700: #3D4C4E;    --text: #202B2D;
+
+      /* type scale */
+      --fs-xs: .75rem; --fs-sm: .875rem; --fs-base: 1.125rem; --fs-md: 1.25rem;
+      --fs-lg: 1.5rem; --fs-xl: 2rem; --fs-2xl: 2.75rem; --fs-3xl: 3.75rem;
+
+      /* spacing */
+      --sp-1: 8px; --sp-2: 16px; --sp-3: 24px; --sp-4: 32px;
+      --sp-5: 48px; --sp-6: 64px; --sp-7: 88px; --sp-8: 100px;
+
+      --measure: 65ch;
+      --radius: 6px; --radius-lg: 10px;
+      --shadow: 0 1px 3px rgba(32,43,45,0.06), 0 6px 20px rgba(32,43,45,0.05);
+      --shadow-lg: 0 2px 6px rgba(32,43,45,0.07), 0 14px 40px rgba(32,43,45,0.08);
+      --transition: .25s cubic-bezier(.22,.61,.36,1);
+      --ease: cubic-bezier(.22,.61,.36,1);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: auto; font-size:16px; }
-    body { font-family: 'IBM Plex Sans', sans-serif; font-size: 1.0625rem; font-weight: 400; color: var(--text); background: var(--white); overflow-x: hidden; letter-spacing: -0.003em; }
-    h1,h2,h3,h4 { font-family: 'Fraunces', serif; line-height: 1.2; }
-    p { line-height: 1.78; }
+    html { scroll-behavior: auto; font-size: 16px; -webkit-font-smoothing: antialiased; }
+    h1,h2,h3,h4 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; letter-spacing: -.015em; line-height: 1.15; }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; } }
+    body { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 1.125rem; font-weight: 400; line-height: 1.6; color: var(--charcoal); background: var(--ivory); overflow-x: hidden; }
+    h1,h2,h3,h4 { font-family: 'Source Serif 4', Georgia, serif; line-height: 1.2; }
+    p { line-height: 1.6; max-width: var(--measure); }
     a { color: inherit; text-decoration: none; }
     img { max-width: 100%; display: block; }
     ul { list-style: none; }
 
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 28px; }
-    .section { padding: 112px 0; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+    @media(max-width:600px){ .container { padding: 0 20px; } }
+    .section { padding: var(--sp-8) 0; }
+    @media(max-width:860px){ .section { padding: var(--sp-6) 0; } }
     .section--alt { background: var(--off-white); }
     .section--dark { background: var(--navy); color: var(--white); }
     .section--green { background: var(--green); color: var(--white); }
 
-    .tag { display: inline-block; font-size:0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; white-space: nowrap; }
+    .tag { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; white-space: nowrap; }
     .tag--gold    { background: var(--gold); color: var(--navy); }
     .tag--navy    { background: var(--navy); color: var(--white); }
     .tag--green   { background: var(--green); color: var(--white); }
@@ -53,10 +66,10 @@
     .tag--submitted { background: #ede9fe; color: #5b21b6; }
     .tag--published { background: #d1fae5; color: #065f46; }
 
-    .eyebrow { font-family: 'IBM Plex Mono', monospace; font-size:0.72rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: var(--sp-2); display: block; }
-    .section-title { font-family:'Fraunces',serif; font-size: clamp(2.1rem, 4.4vw, 3.2rem); font-weight: 600; letter-spacing:-.028em; line-height:1.06; margin-bottom: var(--sp-2); }
-    .section-subtitle { font-size:1.125rem; color: var(--gray-500); max-width: 600px; margin-bottom: 56px; }
-    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 15px 30px; border-radius: 4px; font-size:0.9375rem; font-weight: 500; letter-spacing:.01em; cursor: pointer; transition: all .25s var(--ease); border: none; font-family: 'IBM Plex Sans', sans-serif; }
+    .eyebrow { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; display: block; }
+    .section-title { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 700; margin-bottom: 16px; }
+    .section-subtitle { font-size: 1.1rem; color: var(--gray-500); max-width: 600px; margin-bottom: 56px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: var(--radius); font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: var(--transition); border: none; font-family: 'Source Sans 3', system-ui, sans-serif; }
     .btn--gold { background: var(--gold); color: var(--navy); }
     .btn--gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: var(--shadow); }
     .btn--outline { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,0.4); }
@@ -75,12 +88,12 @@
     .fade-up-delay-4 { transition-delay: 0.48s; }
 
     /* NAV */
-    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(19,26,34,0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.0868,76,0.18); }
+    .nav { position: fixed; top:0; left:0; right:0; z-index:1000; background: rgba(247,245,239,.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
     .nav__inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-    .nav__logo { font-family: 'Fraunces', serif; font-size:1.125rem; font-weight: 700; color: var(--white); cursor: pointer; }
+    .nav__logo { display:flex; align-items:center; gap:12px; cursor:pointer; text-decoration:none; color: var(--teal); }
     .nav__logo span { color: var(--gold); }
     .nav__links { display: flex; gap: 4px; align-items: center; }
-    .nav__link { color: rgba(255,255,255,0.72); font-size:0.875rem; font-weight: 500; padding: 8px 14px; border-radius: var(--radius); cursor: pointer; transition: var(--transition); white-space: nowrap; }
+    .nav__link { font-family:'Source Sans 3',system-ui,sans-serif; font-size:1rem; font-weight:500; color: var(--slate); cursor:pointer; text-decoration:none; padding:6px 2px; border-bottom:2px solid transparent; transition: all var(--transition); }
     .nav__link:hover, .nav__link.active { color: var(--gold); background: rgba(201,168,76,0.09); }
     .nav__cta { background: var(--gold) !important; color: var(--navy) !important; border-radius: var(--radius) !important; font-weight: 600 !important; margin-left: 8px; }
     .nav__cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
@@ -94,76 +107,75 @@
     .page.active { display: block; }
 
     /* HOME HERO */
-    .hero { min-height: calc(100vh - 68px); background: var(--navy); display: flex; align-items: center; position: relative; overflow: hidden; }
+    .hero { min-height: calc(100vh - 68px); background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 55%, #1a3d32 100%); display: flex; align-items: center; position: relative; overflow: hidden; }
     .hero::before { content: ''; position: absolute; top: -25%; right: -8%; width: 650px; height: 650px; background: radial-gradient(circle, rgba(201,168,76,0.07) 0%, transparent 70%); pointer-events: none; }
     .hero::after { content: ''; position: absolute; bottom: -18%; left: -8%; width: 550px; height: 550px; background: radial-gradient(circle, rgba(45,106,88,0.14) 0%, transparent 70%); pointer-events: none; }
-    .hero__inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.25fr 1fr; gap: var(--sp-5); align-items: center; padding: var(--sp-6) 0; }
-    .hero__eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--gold); font-family:'IBM Plex Mono',monospace; font-size:0.72rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: var(--sp-3); }
+    .hero__inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 72px 0; }
+    .hero__eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--gold); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 20px; }
     .hero__eyebrow::before { content: ''; display: block; width: 22px; height: 2px; background: var(--gold); }
-    .hero__name { font-family:'Fraunces',serif; font-size: clamp(2.9rem, 6.2vw, 4.9rem); font-weight: 600; color: var(--white); line-height: .97; letter-spacing: -.032em; margin-bottom: var(--sp-3); }
-    .hero__name span { font-style: italic; font-weight: 500; color: var(--gold); }
+    .hero__name { font-size: clamp(2.4rem, 4.5vw, 3.8rem); font-weight: 700; color: var(--white); line-height: 1.08; margin-bottom: 16px; }
     .hero__name span { color: var(--gold); display: block; }
-    .hero__title { font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:.09em; text-transform:uppercase; color: rgba(255,255,255,0.52); margin-bottom: var(--sp-3); font-style: normal; line-height:1.9; }
-    .hero__tagline { font-size:1.22rem; color: rgba(255,255,255,0.82); font-family: 'Fraunces', serif; font-style: italic; border-left: 2px solid var(--gold); padding-left: var(--sp-3); margin-bottom: var(--sp-4); max-width:46ch; line-height: 1.6; }
+    .hero__title { font-size: 1rem; color: rgba(255,255,255,0.65); margin-bottom: 26px; font-style: italic; }
+    .hero__tagline { font-size: 1.15rem; color: rgba(255,255,255,0.9); font-family: 'Source Serif 4', Georgia, serif; font-style: italic; border-left: 3px solid var(--gold); padding-left: 20px; margin-bottom: 38px; line-height: 1.6; }
     .hero__actions { display: flex; gap: 14px; flex-wrap: wrap; }
-    .hero__card { background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: var(--sp-3); }
-    .hero__card-title { color: var(--gold); font-family: 'Fraunces', serif; font-size:1rem; margin-bottom: 22px; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .hero__card { background: rgba(255,255,255,0.055); border: 1px solid rgba(201,168,76,0.22); border-radius: var(--radius-lg); padding: 30px; backdrop-filter: blur(8px); }
+    .hero__card-title { color: var(--gold); font-family: 'Source Serif 4', Georgia, serif; font-size: 1rem; margin-bottom: 22px; padding-bottom: 14px; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .hero__affils { display: flex; flex-direction: column; gap: 15px; }
     .hero__affil { display: flex; align-items: flex-start; gap: 13px; }
-    .hero__affil-icon { width: 34px; height: 34px; background: rgba(255,255,255,0.12); border-radius: 7px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size:0.9375rem; overflow:hidden; }
-    .hero__affil-text { color: rgba(255,255,255,0.82); font-size:0.855rem; line-height: 1.5; }
-    .hero__affil-text strong { color: var(--white); display: block; font-size:0.875rem; }
+    .hero__affil-icon { width: 34px; height: 34px; background: rgba(255,255,255,0.12); border-radius: 7px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.95rem; overflow:hidden; }
+    .hero__affil-text { color: rgba(255,255,255,0.82); font-size: 0.855rem; line-height: 1.5; }
+    .hero__affil-text strong { color: var(--white); display: block; font-size: 0.88rem; }
 
     .home-stats { background: var(--navy); }
     .home-stats__inner { display: grid; grid-template-columns: repeat(4,1fr); border-left: 1px solid rgba(255,255,255,0.05); }
     .stat { padding: 44px 28px; border-right: 1px solid rgba(255,255,255,0.05); text-align: center; }
-    .stat__number { font-family: 'Fraunces', serif; font-size:2.6rem; font-weight: 700; color: var(--gold); line-height: 1; margin-bottom: 8px; }
-    .stat__label { color: rgba(255,255,255,0.5); font-size:0.8rem; }
+    .stat__number { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.6rem; font-weight: 700; color: var(--gold); line-height: 1; margin-bottom: 8px; }
+    .stat__label { color: rgba(255,255,255,0.5); font-size: 0.82rem; }
 
     .who-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
     .who__text p + p { margin-top: 18px; }
     .who__pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     .pillar { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 26px 22px; box-shadow: var(--shadow); transition: var(--transition); }
     .pillar:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--gold); }
-    .pillar__icon { font-size:1.7rem; margin-bottom: 11px; }
-    .pillar__title { font-family: 'Fraunces', serif; font-size:1rem; font-weight: 700; color: var(--navy); margin-bottom: 7px; }
-    .pillar__desc { font-size:0.835rem; color: var(--gray-500); line-height: 1.6; }
+    .pillar__icon { font-size: 1.7rem; margin-bottom: 11px; }
+    .pillar__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 0.98rem; font-weight: 700; color: var(--navy); margin-bottom: 7px; }
+    .pillar__desc { font-size: 0.835rem; color: var(--gray-500); line-height: 1.6; }
 
     .impact-banner { background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%); color: var(--white); padding: 60px 0; }
     .impact-banner__inner { display: grid; grid-template-columns: 1fr 2.2fr; gap: 48px; align-items: center; }
-    .impact-banner__label { font-family: 'Fraunces', serif; font-size:1.5rem; font-weight: 700; color: var(--gold); }
-    .impact-banner__text { font-size:1rem; line-height: 1.78; color: rgba(255,255,255,0.9); }
+    .impact-banner__label { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.5rem; font-weight: 700; color: var(--gold); }
+    .impact-banner__text { font-size: 1rem; line-height: 1.78; color: rgba(255,255,255,0.9); }
 
     /* ABOUT */
     .about-hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 72px 0 88px; }
     .about-hero__inner { display: grid; grid-template-columns: 220px 1fr; gap: 56px; align-items: start; }
     .about-avatar { background: rgba(201,168,76,0.11); border: 2px solid rgba(201,168,76,0.28); border-radius: var(--radius-lg); aspect-ratio: 3/4; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px; }
-    .about-avatar__initials { font-family: 'Fraunces', serif; font-size:3.6rem; color: var(--gold); font-weight: 700; }
-    .about-avatar__label { color: rgba(255,255,255,0.45); font-size:0.8rem; letter-spacing: 0.1em; text-align: center; padding: 0 12px; }
+    .about-avatar__initials { font-family: 'Source Serif 4', Georgia, serif; font-size: 3.6rem; color: var(--gold); font-weight: 700; }
+    .about-avatar__label { color: rgba(255,255,255,0.45); font-size: 0.75rem; letter-spacing: 0.1em; text-align: center; padding: 0 12px; }
     .about-hero__name { font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: var(--white); margin-bottom: 8px; }
     .about-hero__roles { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 26px; }
-    .about-hero__role { background: rgba(201,168,76,0.14); color: var(--gold); font-size:0.77rem; font-weight: 600; padding: 5px 13px; border-radius: 20px; letter-spacing: 0.05em; }
-    .about-hero__role--primary { background: var(--gold); color: var(--navy); font-size:0.8rem; padding: 6px 18px; }
-    .about-hero__bio { font-size:1rem; line-height: 1.82; color: rgba(255,255,255,0.84); }
+    .about-hero__role { background: rgba(201,168,76,0.14); color: var(--gold); font-size: 0.77rem; font-weight: 600; padding: 5px 13px; border-radius: 20px; letter-spacing: 0.05em; }
+    .about-hero__role--primary { background: var(--gold); color: var(--navy); font-size: 0.82rem; padding: 6px 18px; }
+    .about-hero__bio { font-size: 1rem; line-height: 1.82; color: rgba(255,255,255,0.84); }
     .about-hero__bio p + p { margin-top: 16px; }
 
     .about-affils { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .affil-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 26px 22px; box-shadow: var(--shadow); transition: var(--transition); }
     .affil-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-    .affil-card__icon { font-size:1.85rem; margin-bottom: 11px; min-height: 56px; display: flex; align-items: center; }
-    .affil-card__org { font-family: 'Fraunces', serif; font-size:1rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
-    .affil-card__role { font-size:0.835rem; color: var(--gray-500); line-height: 1.55; }
+    .affil-card__icon { font-size: 1.85rem; margin-bottom: 11px; min-height: 56px; display: flex; align-items: center; }
+    .affil-card__org { font-family: 'Source Serif 4', Georgia, serif; font-size: 0.98rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .affil-card__role { font-size: 0.835rem; color: var(--gray-500); line-height: 1.55; }
 
     .about-areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .area-card { background: var(--navy); color: var(--white); border-radius: var(--radius-lg); padding: 34px 26px; position: relative; overflow: hidden; }
     .area-card::before { content: ''; position: absolute; top: -18px; right: -18px; width: 90px; height: 90px; background: rgba(201,168,76,0.05); border-radius: 50%; }
-    .area-card__icon { font-size:1.85rem; margin-bottom: 14px; }
-    .area-card__title { font-family: 'Fraunces', serif; font-size:1.125rem; color: var(--gold); margin-bottom: 11px; }
-    .area-card__desc { font-size:0.855rem; color: rgba(255,255,255,0.74); line-height: 1.7; }
+    .area-card__icon { font-size: 1.85rem; margin-bottom: 14px; }
+    .area-card__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.1rem; color: var(--gold); margin-bottom: 11px; }
+    .area-card__desc { font-size: 0.855rem; color: rgba(255,255,255,0.74); line-height: 1.7; }
 
     .advocacy-block { background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%); border-radius: var(--radius-lg); padding: 46px; color: var(--white); display: grid; grid-template-columns: 1fr 2fr; gap: 38px; align-items: center; }
-    .advocacy-block__label { font-family: 'Fraunces', serif; font-size:1.375rem; font-weight: 700; color: var(--gold-light); line-height: 1.3; }
-    .advocacy-block__text { font-size:0.9375rem; line-height: 1.8; color: rgba(255,255,255,0.9); }
+    .advocacy-block__label { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.4rem; font-weight: 700; color: var(--gold-light); line-height: 1.3; }
+    .advocacy-block__text { font-size: 0.93rem; line-height: 1.8; color: rgba(255,255,255,0.9); }
     .advocacy-block__text p + p { margin-top: 13px; }
 
     /* PHOTO GALLERY */
@@ -173,25 +185,25 @@
     .gallery-item__img-wrap { position: relative; aspect-ratio: 4/3; background: var(--gray-100); overflow: hidden; }
     .gallery-item__img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
     .gallery-item:hover .gallery-item__img-wrap img { transform: scale(1.04); }
-    .gallery-item__placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: rgba(255,255,255,0.5); font-size:0.8rem; text-align: center; padding: 16px; }
-    .gallery-item__placeholder-icon { font-size:2rem; opacity: 0.5; }
+    .gallery-item__placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: rgba(255,255,255,0.5); font-size: 0.78rem; text-align: center; padding: 16px; }
+    .gallery-item__placeholder-icon { font-size: 2rem; opacity: 0.5; }
     .gallery-item__caption { padding: 14px 16px; }
-    .gallery-item__caption strong { display: block; font-family: 'Fraunces', serif; font-size:0.875rem; color: var(--navy); margin-bottom: 3px; }
-    .gallery-item__caption span { font-size:0.8rem; color: var(--gray-500); }
-    .gallery-note { background: var(--off-white); border: 1px solid var(--gray-200); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 16px 20px; font-size:0.8rem; color: var(--gray-700); margin-bottom: 34px; }
+    .gallery-item__caption strong { display: block; font-family: 'Source Serif 4', Georgia, serif; font-size: 0.9rem; color: var(--navy); margin-bottom: 3px; }
+    .gallery-item__caption span { font-size: 0.78rem; color: var(--gray-500); }
+    .gallery-note { background: var(--off-white); border: 1px solid var(--gray-200); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 16px 20px; font-size: 0.84rem; color: var(--gray-700); margin-bottom: 34px; }
 
     /* RESEARCH */
     .research-hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 72px 0 80px; }
-    .research-hero__intro { font-size:1rem; color: rgba(255,255,255,0.8); line-height: 1.78; margin-bottom: 30px; max-width: 680px; }
+    .research-hero__intro { font-size: 1.02rem; color: rgba(255,255,255,0.8); line-height: 1.78; margin-bottom: 30px; max-width: 680px; }
     .research-hero__gbd { display: inline-flex; align-items: center; gap: 14px; background: rgba(201,168,76,0.11); border: 1px solid rgba(201,168,76,0.28); border-radius: var(--radius); padding: 13px 18px; max-width: 620px; }
-    .research-hero__gbd-icon { font-size:1.375rem; flex-shrink: 0; }
-    .research-hero__gbd-text { font-size:0.8rem; color: rgba(255,255,255,0.88); line-height: 1.5; }
+    .research-hero__gbd-icon { font-size: 1.4rem; flex-shrink: 0; }
+    .research-hero__gbd-text { font-size: 0.84rem; color: rgba(255,255,255,0.88); line-height: 1.5; }
     .research-hero__gbd-text strong { color: var(--gold); display: block; }
 
     .research-section-hd { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; margin-top: 56px; }
     .research-section-hd:first-child { margin-top: 0; }
-    .research-section-hd h3 { font-family: 'Fraunces', serif; font-size:1.375rem; color: var(--navy); }
-    .research-section-hd__count { background: var(--navy); color: var(--white); font-size:0.8rem; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+    .research-section-hd h3 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.4rem; color: var(--navy); }
+    .research-section-hd__count { background: var(--navy); color: var(--white); font-size: 0.78rem; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
     .research-section-hd__line { flex: 1; height: 1px; background: var(--gray-200); }
 
     .research-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
@@ -203,18 +215,18 @@
     .research-card[data-status="Published"]      { border-left-color: #059669; }
     .research-card.hidden { display: none; }
     .research-card__header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
-    .research-card__title { font-family: 'Fraunces', serif; font-size:1rem; font-weight: 700; color: var(--navy); line-height: 1.35; }
-    .research-card__meta { font-size:0.8rem; color: var(--gray-500); margin-bottom: 8px; }
-    .research-card__desc { font-size:0.875rem; color: var(--gray-700); line-height: 1.65; margin-bottom: 14px; }
+    .research-card__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 0.98rem; font-weight: 700; color: var(--navy); line-height: 1.35; }
+    .research-card__meta { font-size: 0.79rem; color: var(--gray-500); margin-bottom: 8px; }
+    .research-card__desc { font-size: 0.85rem; color: var(--gray-700); line-height: 1.65; margin-bottom: 14px; }
     .research-card__footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
     .research-card__topics { display: flex; gap: 5px; flex-wrap: wrap; }
-    .topic-tag { font-size:0.72rem; background: var(--gray-100); color: var(--gray-700); padding: 3px 9px; border-radius: 10px; font-weight: 500; }
-    .research-card__link { font-size:0.8rem; font-weight: 600; color: var(--gold); white-space: nowrap; flex-shrink: 0; }
+    .topic-tag { font-size: 0.7rem; background: var(--gray-100); color: var(--gray-700); padding: 3px 9px; border-radius: 10px; font-weight: 500; }
+    .research-card__link { font-size: 0.78rem; font-weight: 600; color: var(--gold); white-space: nowrap; flex-shrink: 0; }
     .research-card__link:hover { text-decoration: underline; }
     .research-card__flagship { background: linear-gradient(135deg, rgba(201,168,76,0.08) 0%, rgba(201,168,76,0.03) 100%); border-color: var(--gray-200) !important; border-left-color: var(--gold) !important; }
 
     /* Citation badge */
-    .cite-badge { display: inline-flex; align-items: center; gap: 3px; font-size:0.69rem; font-weight: 700; padding: 2px 8px; border-radius: 10px; white-space: nowrap; flex-shrink: 0; }
+    .cite-badge { display: inline-flex; align-items: center; gap: 3px; font-size: 0.69rem; font-weight: 700; padding: 2px 8px; border-radius: 10px; white-space: nowrap; flex-shrink: 0; }
     .cite-badge--zero { background: var(--gray-100); color: var(--gray-500); }
     .cite-badge--low  { background: #d1fae5; color: #065f46; }
     .cite-badge--mid  { background: #dbeafe; color: #1e40af; }
@@ -223,67 +235,67 @@
 
     .why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
     .why-card { background: var(--green); color: var(--white); border-radius: var(--radius-lg); padding: 30px 22px; }
-    .why-card__icon { font-size:1.85rem; margin-bottom: 14px; }
-    .why-card__title { font-family: 'Fraunces', serif; font-size:1rem; color: var(--gold-light); margin-bottom: 9px; }
-    .why-card__text { font-size:0.875rem; color: rgba(255,255,255,0.8); line-height: 1.65; }
+    .why-card__icon { font-size: 1.85rem; margin-bottom: 14px; }
+    .why-card__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.02rem; color: var(--gold-light); margin-bottom: 9px; }
+    .why-card__text { font-size: 0.86rem; color: rgba(255,255,255,0.8); line-height: 1.65; }
 
     /* CONSULTING */
     .consulting-hero { background: linear-gradient(135deg, var(--green) 0%, var(--green-mid) 100%); color: var(--white); padding: 72px 0 80px; }
     .consulting-services { display: grid; grid-template-columns: repeat(2,1fr); gap: 26px; }
     .service-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 34px; box-shadow: var(--shadow); transition: var(--transition); }
     .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--gold); }
-    .service-card__icon { font-size:2rem; margin-bottom: 14px; }
-    .service-card__title { font-family: 'Fraunces', serif; font-size:1.125rem; color: var(--navy); margin-bottom: 5px; }
-    .service-card__org { font-size:0.8rem; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
-    .service-card__desc { font-size:0.875rem; color: var(--gray-700); line-height: 1.7; }
+    .service-card__icon { font-size: 2rem; margin-bottom: 14px; }
+    .service-card__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.15rem; color: var(--navy); margin-bottom: 5px; }
+    .service-card__org { font-size: 0.78rem; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .service-card__desc { font-size: 0.88rem; color: var(--gray-700); line-height: 1.7; }
     .service-card__tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 14px; }
-    .service-tag { font-size:0.72rem; background: var(--gray-100); color: var(--navy); padding: 3px 11px; border-radius: 10px; font-weight: 500; }
+    .service-tag { font-size: 0.7rem; background: var(--gray-100); color: var(--navy); padding: 3px 11px; border-radius: 10px; font-weight: 500; }
 
     .partners-bar { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; padding: 28px 32px; background: var(--off-white); border-radius: var(--radius-lg); border: 1px solid var(--gray-200); }
-    .partners-bar__label { font-weight: 600; color: var(--gray-500); font-size:0.8rem; text-transform: uppercase; letter-spacing: 0.1em; }
-    .partner-pill { background: var(--white); border: 1px solid var(--gray-200); padding: 6px 15px; border-radius: 20px; font-size:0.8rem; font-weight: 500; color: var(--navy); }
+    .partners-bar__label { font-weight: 600; color: var(--gray-500); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; }
+    .partner-pill { background: var(--white); border: 1px solid var(--gray-200); padding: 6px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: 500; color: var(--navy); }
 
     /* COMMUNITY */
     .community-hero { background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy) 55%, #1a3d32 100%); color: var(--white); padding: 72px 0 80px; }
     .community-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
     .community-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 30px 22px; box-shadow: var(--shadow); text-align: center; transition: var(--transition); }
     .community-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
-    .community-card__icon { font-size:2.3rem; margin-bottom: 14px; }
-    .community-card__title { font-family: 'Fraunces', serif; font-size:1rem; color: var(--navy); margin-bottom: 9px; }
-    .community-card__text { font-size:0.875rem; color: var(--gray-500); line-height: 1.65; }
+    .community-card__icon { font-size: 2.3rem; margin-bottom: 14px; }
+    .community-card__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.02rem; color: var(--navy); margin-bottom: 9px; }
+    .community-card__text { font-size: 0.86rem; color: var(--gray-500); line-height: 1.65; }
     .join-cta { background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%); border-radius: var(--radius-lg); padding: 54px 46px; text-align: center; }
     .join-cta__title { font-size: clamp(1.7rem, 3vw, 2.2rem); color: var(--navy); margin-bottom: 14px; }
-    .join-cta__text { font-size:1rem; color: var(--navy-mid); margin-bottom: 30px; max-width: 540px; margin-left: auto; margin-right: auto; }
+    .join-cta__text { font-size: 0.98rem; color: var(--navy-mid); margin-bottom: 30px; max-width: 540px; margin-left: auto; margin-right: auto; }
     .join-cta__actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
     .focus-list { display: grid; grid-template-columns: repeat(2,1fr); gap: 15px; }
     .focus-item { display: flex; align-items: flex-start; gap: 13px; padding: 18px; background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius); box-shadow: var(--shadow); }
-    .focus-item__icon { font-size:1.3125rem; flex-shrink: 0; }
-    .focus-item__text { font-size:0.875rem; color: var(--gray-700); line-height: 1.55; }
-    .focus-item__text strong { display: block; color: var(--navy); font-size:0.875rem; margin-bottom: 3px; }
+    .focus-item__icon { font-size: 1.3rem; flex-shrink: 0; }
+    .focus-item__text { font-size: 0.86rem; color: var(--gray-700); line-height: 1.55; }
+    .focus-item__text strong { display: block; color: var(--navy); font-size: 0.88rem; margin-bottom: 3px; }
 
     /* CONTACT */
     .contact-hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: var(--white); padding: 72px 0 80px; }
     .contact-grid { display: grid; grid-template-columns: 1fr 1.65fr; gap: 52px; align-items: start; }
     .contact-info { display: flex; flex-direction: column; gap: 22px; }
     .contact-info-item { display: flex; align-items: flex-start; gap: 15px; }
-    .contact-info-item__icon { width: 42px; height: 42px; background: var(--off-white); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size:1.125rem; flex-shrink: 0; }
-    .contact-info-item__label { font-size:0.8rem; font-weight: 600; color: var(--gray-500); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 2px; }
-    .contact-info-item__value { font-size:0.9375rem; color: var(--text); }
+    .contact-info-item__icon { width: 42px; height: 42px; background: var(--off-white); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+    .contact-info-item__label { font-size: 0.76rem; font-weight: 600; color: var(--gray-500); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 2px; }
+    .contact-info-item__value { font-size: 0.92rem; color: var(--text); }
     .contact-affils-list { display: flex; flex-direction: column; gap: 9px; }
-    .contact-affil { display: flex; align-items: center; gap: 9px; font-size:0.875rem; color: var(--gray-700); }
-    .contact-affil::before { content: '\25B8'; color: var(--gold); font-size:0.72rem; }
+    .contact-affil { display: flex; align-items: center; gap: 9px; font-size: 0.86rem; color: var(--gray-700); }
+    .contact-affil::before { content: '\25B8'; color: var(--gold); font-size: 0.72rem; }
     .contact-form { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 38px; box-shadow: var(--shadow); }
-    .form-title { font-family: 'Fraunces', serif; font-size:1.375rem; color: var(--navy); margin-bottom: 26px; }
+    .form-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.35rem; color: var(--navy); margin-bottom: 26px; }
     .form-group { margin-bottom: 18px; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
-    .form-label { display: block; font-size:0.8rem; font-weight: 600; color: var(--gray-700); margin-bottom: 6px; letter-spacing: 0.02em; }
-    .form-input, .form-textarea, .form-select { width: 100%; padding: 11px 15px; border: 1.5px solid var(--gray-200); border-radius: var(--radius); font-family: 'IBM Plex Sans', sans-serif; font-size:0.875rem; color: var(--text); background: var(--off-white); transition: var(--transition); outline: none; }
+    .form-label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--gray-700); margin-bottom: 6px; letter-spacing: 0.02em; }
+    .form-input, .form-textarea, .form-select { width: 100%; padding: 11px 15px; border: 1.5px solid var(--gray-200); border-radius: var(--radius); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--text); background: var(--off-white); transition: var(--transition); outline: none; }
     .form-input:focus, .form-textarea:focus, .form-select:focus { border-color: var(--navy); background: var(--white); box-shadow: 0 0 0 3px rgba(15,30,61,0.07); }
     .form-textarea { min-height: 134px; resize: vertical; }
-    .form-submit { width: 100%; padding: 14px; background: var(--navy); color: var(--white); border: none; border-radius: var(--radius); font-size:1rem; font-weight: 600; cursor: pointer; transition: var(--transition); font-family: 'IBM Plex Sans', sans-serif; }
+    .form-submit { width: 100%; padding: 14px; background: var(--navy); color: var(--white); border: none; border-radius: var(--radius); font-size: 0.98rem; font-weight: 600; cursor: pointer; transition: var(--transition); font-family: 'Source Sans 3', system-ui, sans-serif; }
     .form-submit:hover { background: var(--navy-mid); transform: translateY(-2px); box-shadow: var(--shadow); }
     .form-success { display: none; text-align: center; padding: 30px; color: var(--green); }
-    .form-success__icon { font-size:2.8rem; margin-bottom: 11px; }
+    .form-success__icon { font-size: 2.8rem; margin-bottom: 11px; }
 
     /* RESEARCH SUB-NAV */
     .research-subnav {
@@ -297,7 +309,7 @@
     }
     .research-subnav__link {
       display: inline-flex; align-items: center; gap: 7px;
-      padding: 14px 22px; font-size:0.8rem; font-weight: 600;
+      padding: 14px 22px; font-size: 0.84rem; font-weight: 600;
       color: var(--gray-500); cursor: pointer; white-space: nowrap;
       border-bottom: 3px solid transparent; transition: var(--transition);
       text-decoration: none;
@@ -306,7 +318,7 @@
     .research-subnav__link.active { color: var(--navy); border-bottom-color: var(--gold); }
     .research-subnav__count {
       background: var(--gray-100); color: var(--gray-700);
-      font-size:0.72rem; font-weight: 700; padding: 1px 7px;
+      font-size: 0.7rem; font-weight: 700; padding: 1px 7px;
       border-radius: 10px;
     }
     .research-subnav__link.active .research-subnav__count { background: var(--navy); color: var(--white); }
@@ -322,29 +334,29 @@
     .blog-post__banner--reflect  { background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
     .blog-post__body { padding: 32px; }
     .blog-post__meta { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
-    .blog-post__cat { font-size:0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; padding: 3px 10px; border-radius: 20px; }
+    .blog-post__cat { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; padding: 3px 10px; border-radius: 20px; }
     .blog-post__cat--research { background: #dbeafe; color: #1e40af; }
     .blog-post__cat--policy   { background: #d1fae5; color: #065f46; }
     .blog-post__cat--reflect  { background: #fef3c7; color: #92400e; }
     .blog-post__cat--opinion  { background: #ede9fe; color: #5b21b6; }
-    .blog-post__date { font-size:0.8rem; color: var(--gray-500); }
-    .blog-post__title { font-family: 'Fraunces', serif; font-size:1.375rem; color: var(--navy); margin-bottom: 12px; line-height: 1.3; }
-    .blog-post__excerpt { font-size:0.875rem; color: var(--gray-700); line-height: 1.75; margin-bottom: 20px; }
+    .blog-post__date { font-size: 0.78rem; color: var(--gray-500); }
+    .blog-post__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.4rem; color: var(--navy); margin-bottom: 12px; line-height: 1.3; }
+    .blog-post__excerpt { font-size: 0.9rem; color: var(--gray-700); line-height: 1.75; margin-bottom: 20px; }
     .blog-post__footer { display: flex; justify-content: space-between; align-items: center; }
-    .blog-post__read { font-size:0.8rem; font-weight: 600; color: var(--gold); cursor: pointer; }
+    .blog-post__read { font-size: 0.84rem; font-weight: 600; color: var(--gold); cursor: pointer; }
     .blog-post__read:hover { text-decoration: underline; }
-    .blog-post__readtime { font-size:0.8rem; color: var(--gray-500); }
+    .blog-post__readtime { font-size: 0.78rem; color: var(--gray-500); }
 
     .blog-sidebar__card { background: var(--off-white); border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 24px; margin-bottom: 22px; }
-    .blog-sidebar__title { font-family: 'Fraunces', serif; font-size:1rem; color: var(--navy); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--gray-200); }
+    .blog-sidebar__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1rem; color: var(--navy); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--gray-200); }
     .blog-category-list { display: flex; flex-direction: column; gap: 8px; }
-    .blog-category-item { display: flex; justify-content: space-between; align-items: center; font-size:0.875rem; color: var(--gray-700); cursor: pointer; padding: 6px 0; border-bottom: 1px solid var(--gray-100); transition: var(--transition); }
+    .blog-category-item { display: flex; justify-content: space-between; align-items: center; font-size: 0.86rem; color: var(--gray-700); cursor: pointer; padding: 6px 0; border-bottom: 1px solid var(--gray-100); transition: var(--transition); }
     .blog-category-item:hover { color: var(--navy); }
-    .blog-category-item span { background: var(--gray-200); color: var(--gray-700); font-size:0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 10px; }
+    .blog-category-item span { background: var(--gray-200); color: var(--gray-700); font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 10px; }
     .blog-about { text-align: center; }
-    .blog-about__avatar { width: 72px; height: 72px; background: var(--navy); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; font-family: 'Fraunces', serif; font-size:1.375rem; color: var(--gold); font-weight: 700; }
-    .blog-about__name { font-family: 'Fraunces', serif; font-size:1rem; color: var(--navy); margin-bottom: 6px; }
-    .blog-about__bio { font-size:0.8rem; color: var(--gray-500); line-height: 1.65; }
+    .blog-about__avatar { width: 72px; height: 72px; background: var(--navy); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.4rem; color: var(--gold); font-weight: 700; }
+    .blog-about__name { font-family: 'Source Serif 4', Georgia, serif; font-size: 1rem; color: var(--navy); margin-bottom: 6px; }
+    .blog-about__bio { font-size: 0.82rem; color: var(--gray-500); line-height: 1.65; }
     .blog-write-cta { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); border-radius: var(--radius-lg); padding: 28px; color: var(--white); text-align: center; }
     .blog-post__full {
       display: none;
@@ -352,119 +364,119 @@
       padding-top: 18px;
       border-top: 1px solid var(--gray-200);
     }
-    .blog-post__full p { font-size:0.875rem; color: var(--gray-700); line-height: 1.82; margin-bottom: 15px; }
-    .blog-post__full h3 { font-family: 'Fraunces', serif; font-size:1.0625rem; color: var(--navy); margin: 20px 0 10px; }
+    .blog-post__full p { font-size: 0.9rem; color: var(--gray-700); line-height: 1.82; margin-bottom: 15px; }
+    .blog-post__full h3 { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; color: var(--navy); margin: 20px 0 10px; }
     .blog-post__full.open { display: block; }
     .blog-post__read.active { color: var(--navy); }
     /* ── Blog Post 3 styles ── */
-    .bp3-figure { margin: 44px 0; background: #11161C; border-radius: 12px; padding: 36px 28px; color: #FCFBF8; }
-    .bp3-fig-label { font-family: 'IBM Plex Mono', monospace; font-size:0.6875rem; letter-spacing: 3px; text-transform: uppercase; color: #C08A2E; margin-bottom: 16px; }
-    .bp3-fig-title { font-family: 'Fraunces', serif; font-size:1.0625rem; margin-bottom: 28px; opacity: 0.9; }
+    .bp3-figure { margin: 44px 0; background: #0f1e3d; border-radius: 12px; padding: 36px 28px; color: #f8f7f4; }
+    .bp3-fig-label { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #c9a84c; margin-bottom: 16px; }
+    .bp3-fig-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; margin-bottom: 28px; opacity: 0.9; }
     .bp3-spectrum { display: flex; flex-direction: column; gap: 14px; }
     .bp3-spec-row { display: grid; grid-template-columns: 160px 1fr 70px; gap: 10px; align-items: center; }
-    .bp3-spec-label { font-family: 'IBM Plex Mono', monospace; font-size:0.6875rem; color: rgba(248,247,244,0.6); text-align: right; }
+    .bp3-spec-label { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 10px; color: rgba(248,247,244,0.6); text-align: right; }
     .bp3-bar-wrap { background: rgba(255,255,255,0.08); border-radius: 4px; height: 26px; overflow: hidden; }
-    .bp3-bar { height: 100%; border-radius: 4px; display: flex; align-items: center; padding-left: 10px; font-family: 'IBM Plex Mono', monospace; font-size:0.6875rem; letter-spacing: 1px; white-space: nowrap; }
-    .bp3-bar-ai    { background: linear-gradient(90deg, #C08A2E, #e0b060); }
+    .bp3-bar { height: 100%; border-radius: 4px; display: flex; align-items: center; padding-left: 10px; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 10px; letter-spacing: 1px; white-space: nowrap; }
+    .bp3-bar-ai    { background: linear-gradient(90deg, #c9a84c, #e0b060); }
     .bp3-bar-human { background: linear-gradient(90deg, #2a6c8e, #3a8cb0); }
     .bp3-bar-both  { background: linear-gradient(90deg, #6a4a8e, #9a6ace); }
-    .bp3-spec-tag { font-family: 'IBM Plex Mono', monospace; font-size:9px; letter-spacing: 1px; padding: 3px 8px; border-radius: 20px; text-align: center; white-space: nowrap; }
-    .bp3-tag-ai    { background: rgba(201,168,76,0.2); color: #C08A2E; border: 1px solid rgba(201,168,76,0.3); }
+    .bp3-spec-tag { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 9px; letter-spacing: 1px; padding: 3px 8px; border-radius: 20px; text-align: center; white-space: nowrap; }
+    .bp3-tag-ai    { background: rgba(201,168,76,0.2); color: #c9a84c; border: 1px solid rgba(201,168,76,0.3); }
     .bp3-tag-human { background: rgba(42,108,142,0.2); color: #5ab0d0; border: 1px solid rgba(42,108,142,0.3); }
     .bp3-tag-both  { background: rgba(106,74,142,0.2); color: #9a6ace; border: 1px solid rgba(106,74,142,0.3); }
     .bp3-spec-divider { border: none; border-top: 1px solid rgba(255,255,255,0.08); margin: 6px 0; }
-    .bp3-fig-caption { margin-top: 20px; font-size:11.5px; color: rgba(248,247,244,0.4); font-style: italic; line-height: 1.5; }
+    .bp3-fig-caption { margin-top: 20px; font-size: 11.5px; color: rgba(248,247,244,0.4); font-style: italic; line-height: 1.5; }
     .bp3-ethics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 44px 0; }
     .bp3-ethics-card { background: var(--off-white); border: 1px solid var(--gray-200); border-radius: 10px; padding: 24px 20px; position: relative; overflow: hidden; }
     .bp3-ethics-card::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; }
-    .bp3-ec1::before { background: #C08A2E; }
+    .bp3-ec1::before { background: #c9a84c; }
     .bp3-ec2::before { background: #2a6c8e; }
     .bp3-ec3::before { background: #6a4a8e; }
-    .bp3-ec4::before { background: #1D5042; }
-    .bp3-ethics-icon { font-family: 'Fraunces', serif; font-size:0.875rem; font-weight: 700; font-style: italic; margin-bottom: 14px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 4px; color: #fff; }
-    .bp3-ec1 .bp3-ethics-icon { background: #C08A2E; }
+    .bp3-ec4::before { background: #1b4d3e; }
+    .bp3-ethics-icon { font-family: 'Source Serif 4', Georgia, serif; font-size: 0.85rem; font-weight: 700; font-style: italic; margin-bottom: 14px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 4px; color: #fff; }
+    .bp3-ec1 .bp3-ethics-icon { background: #c9a84c; }
     .bp3-ec2 .bp3-ethics-icon { background: #2a6c8e; }
     .bp3-ec3 .bp3-ethics-icon { background: #6a4a8e; }
-    .bp3-ec4 .bp3-ethics-icon { background: #1D5042; }
-    .bp3-ethics-card h3 { font-family: 'Fraunces', serif; font-size:0.9375rem; font-weight: 700; margin-bottom: 8px; color: var(--navy); }
-    .bp3-ethics-card p { font-size:0.8rem; color: var(--gray-700); line-height: 1.6; margin: 0; }
-    .bp3-supervision { margin: 44px 0; padding: 36px 28px; background: linear-gradient(135deg, #11161C 60%, #1a2e18); border-radius: 12px; color: #FCFBF8; }
+    .bp3-ec4 .bp3-ethics-icon { background: #1b4d3e; }
+    .bp3-ethics-card h3 { font-family: 'Source Serif 4', Georgia, serif; font-size: 0.95rem; font-weight: 700; margin-bottom: 8px; color: var(--navy); }
+    .bp3-ethics-card p { font-size: 0.82rem; color: var(--gray-700); line-height: 1.6; margin: 0; }
+    .bp3-supervision { margin: 44px 0; padding: 36px 28px; background: linear-gradient(135deg, #0f1e3d 60%, #1a2e18); border-radius: 12px; color: #f8f7f4; }
     .bp3-flow { display: flex; align-items: center; gap: 6px; margin-top: 24px; flex-wrap: wrap; }
     .bp3-flow-node { flex: 1; min-width: 90px; text-align: center; padding: 16px 10px; background: rgba(255,255,255,0.06); border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); }
     .bp3-flow-node.bp3-highlight { background: rgba(201,168,76,0.15); border-color: rgba(201,168,76,0.4); }
-    .bp3-node-step { font-family: 'IBM Plex Mono', monospace; font-size:9px; letter-spacing: 1px; display: inline-block; margin-bottom: 6px; padding: 3px 8px; background: rgba(255,255,255,0.08); border-radius: 20px; color: rgba(248,247,244,0.5); }
-    .bp3-node-title { font-family: 'Fraunces', serif; font-size:0.8rem; color: #FCFBF8; display: block; margin-top: 4px; }
-    .bp3-flow-arrow { color: rgba(248,247,244,0.3); font-size:1rem; flex-shrink: 0; padding: 0 2px; }
-    .bp3-pull-quote { font-family: 'Fraunces', serif; font-size:1.3125rem; font-style: italic; font-weight: 700; color: var(--navy); border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); padding: 24px 0; margin: 44px 0; line-height: 1.4; text-align: center; }
+    .bp3-node-step { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 9px; letter-spacing: 1px; display: inline-block; margin-bottom: 6px; padding: 3px 8px; background: rgba(255,255,255,0.08); border-radius: 20px; color: rgba(248,247,244,0.5); }
+    .bp3-node-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 0.8rem; color: #f8f7f4; display: block; margin-top: 4px; }
+    .bp3-flow-arrow { color: rgba(248,247,244,0.3); font-size: 1rem; flex-shrink: 0; padding: 0 2px; }
+    .bp3-pull-quote { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.3rem; font-style: italic; font-weight: 700; color: var(--navy); border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); padding: 24px 0; margin: 44px 0; line-height: 1.4; text-align: center; }
     @media (max-width: 600px) {
       .bp3-ethics-grid { grid-template-columns: 1fr; }
       .bp3-spec-row { grid-template-columns: 90px 1fr 55px; }
       .bp3-flow-arrow { display: none; }
     }
     /* ── Blog Post 4: Climate ── */
-    .bp4-body { font-family: 'Fraunces', serif; font-size:1.0625rem; line-height: 1.85; color: #2d2d2d; }
-    .bp4-kicker { font-family: 'IBM Plex Mono', monospace; font-size:0.6875rem; letter-spacing: .14em; text-transform: uppercase; color: #1A1F2B; opacity: .6; margin-bottom: 6px; }
-    .bp4-dateline { font-family: 'IBM Plex Mono', monospace; font-size:0.72rem; color: #2B5876; margin-bottom: 28px; }
-    .bp4-eyebrow { font-family: 'IBM Plex Mono', monospace; font-size:0.72rem; letter-spacing: .16em; text-transform: uppercase; color: #C9622C; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+    .bp4-body { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; line-height: 1.85; color: #2d2d2d; }
+    .bp4-kicker { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #1A1F2B; opacity: .6; margin-bottom: 6px; }
+    .bp4-dateline { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; color: #2B5876; margin-bottom: 28px; }
+    .bp4-eyebrow { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #C9622C; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
     .bp4-eyebrow::before { content: ""; width: 22px; height: 1px; background: #C9622C; display: inline-block; }
     .bp4-h1 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.07; letter-spacing: -.01em; margin: 0 0 18px; color: #1A1F2B; }
     .bp4-h1 em { font-style: italic; font-weight: 400; color: #2B5876; }
-    .bp4-standfirst { font-size:1.125rem; line-height: 1.65; color: #3a3f4a; max-width: 60ch; font-family: 'Fraunces', serif; margin-bottom: 32px; }
-    .bp4-gauge { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #B8AD98; border: 1px solid #B8AD98; font-family: 'IBM Plex Mono', monospace; margin: 32px 0 44px; }
-    .bp4-gauge > div { background: #FCFBF8; padding: 20px; }
-    .bp4-gauge-label { font-size:0.6875rem; letter-spacing: .12em; text-transform: uppercase; opacity: .55; margin-bottom: 10px; }
-    .bp4-gauge-num { font-size:1.9rem; font-weight: 600; line-height: 1; }
+    .bp4-standfirst { font-size: 1.1rem; line-height: 1.65; color: #3a3f4a; max-width: 60ch; font-family: 'Source Serif 4', serif; margin-bottom: 32px; }
+    .bp4-gauge { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #B8AD98; border: 1px solid #B8AD98; font-family: 'Source Sans 3', system-ui, sans-serif; margin: 32px 0 44px; }
+    .bp4-gauge > div { background: #f8f7f4; padding: 20px; }
+    .bp4-gauge-label { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; opacity: .55; margin-bottom: 10px; }
+    .bp4-gauge-num { font-size: 1.9rem; font-weight: 600; line-height: 1; }
     .bp4-gflood .bp4-gauge-num { color: #2B5876; }
     .bp4-gheat .bp4-gauge-num { color: #C9622C; }
-    .bp4-gauge-sub { font-size:0.72rem; margin-top: 8px; opacity: .6; line-height: 1.4; }
+    .bp4-gauge-sub { font-size: 11px; margin-top: 8px; opacity: .6; line-height: 1.4; }
     .bp4-gauge-bar { margin-top: 14px; height: 4px; background: #E4DCCB; position: relative; overflow: hidden; border-radius: 2px; }
     .bp4-gauge-bar i { position: absolute; inset: 0 auto 0 0; display: block; height: 100%; border-radius: 2px; }
     .bp4-gflood .bp4-gauge-bar i { background: #2B5876; width: 78%; }
     .bp4-gheat .bp4-gauge-bar i { background: #C9622C; width: 91%; }
     .bp4-lede::first-letter { font-family: 'Fraunces', serif; font-weight: 700; font-size: 3.6em; float: left; line-height: .85; padding-right: 10px; padding-top: 4px; color: #2B5876; }
-    .bp4-place { font-family: 'IBM Plex Mono', monospace; font-size: .78em; background: rgba(43,88,118,.09); color: #2B5876; padding: 1px 7px; border-radius: 3px; white-space: nowrap; }
+    .bp4-place { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: .78em; background: rgba(43,88,118,.09); color: #2B5876; padding: 1px 7px; border-radius: 3px; white-space: nowrap; }
     .bp4-place.heat { background: rgba(201,98,44,.1); color: #C9622C; }
-    .bp4-h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size:1.375rem; letter-spacing: -.01em; margin: 52px 0 18px; padding-top: 28px; color: #1A1F2B; border-top: 1px solid #B8AD98; position: relative; }
-    .bp4-h2-mark { font-family: 'IBM Plex Mono', monospace; font-size:0.6875rem; letter-spacing: .14em; text-transform: uppercase; color: #B8AD98; display: block; margin-bottom: 12px; }
-    .bp4-blockquote { margin: 36px 0; padding: 4px 0 4px 24px; border-left: 3px solid #C9622C; font-family: 'Fraunces', serif; font-weight: 500; font-style: italic; font-size:1.25rem; line-height: 1.45; color: #1A1F2B; }
+    .bp4-h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.4rem; letter-spacing: -.01em; margin: 52px 0 18px; padding-top: 28px; color: #1A1F2B; border-top: 1px solid #B8AD98; position: relative; }
+    .bp4-h2-mark { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #B8AD98; display: block; margin-bottom: 12px; }
+    .bp4-blockquote { margin: 36px 0; padding: 4px 0 4px 24px; border-left: 3px solid #C9622C; font-family: 'Fraunces', serif; font-weight: 500; font-style: italic; font-size: 1.22rem; line-height: 1.45; color: #1A1F2B; }
     .bp4-stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 8px 0 28px; }
     .bp4-stat-card { border: 1px solid #B8AD98; padding: 16px 18px; background: rgba(255,255,255,.4); }
     .bp4-stat-card.flood { border-top: 3px solid #2B5876; }
     .bp4-stat-card.heat { border-top: 3px solid #C9622C; }
-    .bp4-stat-n { font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size:1.375rem; color: #1A1F2B; }
-    .bp4-stat-l { font-family: 'IBM Plex Mono', monospace; font-size:0.6875rem; letter-spacing: .06em; text-transform: uppercase; opacity: .6; margin-top: 6px; line-height: 1.4; }
+    .bp4-stat-n { font-family: 'Source Sans 3', system-ui, sans-serif; font-weight: 600; font-size: 1.4rem; color: #1A1F2B; }
+    .bp4-stat-l { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; opacity: .6; margin-top: 6px; line-height: 1.4; }
     .bp4-rule { border: none; height: 1px; background: linear-gradient(to right, #2B5876, #B8AD98 40%, #C9622C); margin: 48px 0; opacity: .5; }
     .bp4-closing { font-style: italic; color: #3a3f4a; }
-    .bp4-bridge { font-style: italic; color: #5a5f6a; border-left: 3px solid #C9622C; padding-left: 18px; margin: 36px 0; font-family: 'Fraunces', serif; font-size:1rem; line-height: 1.75; }
-    .bp4-final-call { font-family: 'Fraunces', serif; font-weight: 600; font-size:1.0625rem; color: #1A1F2B; line-height: 1.6; margin-top: 32px; }
-    .bp4-fig-note { font-family: 'IBM Plex Mono', monospace; font-size:0.8rem; color: #7FA8C2; line-height: 1.6; margin-top: 14px; padding-top: 12px; border-top: 1px solid #2e3344; }
-    .bp4-sources { font-family: 'IBM Plex Mono', monospace; font-size:0.72rem; color: #7A746A; line-height: 1.8; margin-top: 40px; border-top: 1px solid #E6E3DA; padding-top: 20px; }
+    .bp4-bridge { font-style: italic; color: #5a5f6a; border-left: 3px solid #C9622C; padding-left: 18px; margin: 36px 0; font-family: 'Source Serif 4', serif; font-size: 1rem; line-height: 1.75; }
+    .bp4-final-call { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.08rem; color: #1A1F2B; line-height: 1.6; margin-top: 32px; }
+    .bp4-fig-note { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.75rem; color: #7FA8C2; line-height: 1.6; margin-top: 14px; padding-top: 12px; border-top: 1px solid #2e3344; }
+    .bp4-sources { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; color: #8a8880; line-height: 1.8; margin-top: 40px; border-top: 1px solid #e2e0db; padding-top: 20px; }
     @media (max-width: 600px) {
       .bp4-gauge { grid-template-columns: 1fr; }
       .bp4-stat-row { grid-template-columns: 1fr; }
     }
 
 
-    .blog-post__banner--tech { background: linear-gradient(135deg, #11161C 0%, #1a2a5e 40%, #1b3a5c 70%, #0d3b2e 100%); }
+    .blog-post__banner--tech { background: linear-gradient(135deg, #0f1e3d 0%, #1a2a5e 40%, #1b3a5c 70%, #0d3b2e 100%); }
     .chart-block { background: var(--off-white); border: 1px solid var(--gray-200); border-radius: 12px; padding: 32px 28px; margin: 44px 0; }
-    .chart-block__title { font-family: 'Fraunces', serif; font-size:1.0625rem; color: var(--navy); font-weight: 700; margin-bottom: 6px; }
-    .chart-block__sub { font-size:0.8rem; color: var(--gray-500); margin-bottom: 24px; }
+    .chart-block__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; color: var(--navy); font-weight: 700; margin-bottom: 6px; }
+    .chart-block__sub { font-size: 0.82rem; color: var(--gray-500); margin-bottom: 24px; }
     .chart-block canvas { width: 100% !important; }
 
-    .blog-write-cta h4 { font-family: 'Fraunces', serif; color: var(--gold); margin-bottom: 8px; }
-    .blog-write-cta p { font-size:0.8rem; color: rgba(255,255,255,0.75); line-height: 1.6; margin-bottom: 14px; }
+    .blog-write-cta h4 { font-family: 'Source Serif 4', Georgia, serif; color: var(--gold); margin-bottom: 8px; }
+    .blog-write-cta p { font-size: 0.83rem; color: rgba(255,255,255,0.75); line-height: 1.6; margin-bottom: 14px; }
 
     /* FOOTER */
     footer { background: #070e1c; color: rgba(255,255,255,0.5); padding: 48px 0 30px; }
     .footer__inner { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 44px; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,0.06); margin-bottom: 28px; }
-    .footer__logo { font-family: 'Fraunces', serif; font-size:1.125rem; color: var(--white); margin-bottom: 11px; }
+    .footer__logo { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.15rem; color: var(--white); margin-bottom: 11px; }
     .footer__logo span { color: var(--gold); }
-    .footer__tagline { font-size:0.875rem; line-height: 1.68; max-width: 270px; }
-    .footer__col-title { color: var(--white); font-size:0.8rem; font-weight: 600; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.08em; }
+    .footer__tagline { font-size: 0.86rem; line-height: 1.68; max-width: 270px; }
+    .footer__col-title { color: var(--white); font-size: 0.82rem; font-weight: 600; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.08em; }
     .footer__links { display: flex; flex-direction: column; gap: 8px; }
-    .footer__link { font-size:0.8rem; color: rgba(255,255,255,0.5); cursor: pointer; transition: var(--transition); }
+    .footer__link { font-size: 0.84rem; color: rgba(255,255,255,0.5); cursor: pointer; transition: var(--transition); }
     .footer__link:hover { color: var(--gold); }
-    .footer__bottom { display: flex; justify-content: space-between; align-items: center; font-size:0.8rem; }
+    .footer__bottom { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; }
     .footer__faith { display: flex; align-items: center; gap: 6px; color: rgba(255,255,255,0.35); }
     .footer__faith span { color: var(--gold-light); }
 
@@ -512,17 +524,53 @@
     .exp-item { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 32px 0; border-bottom: 1px solid var(--gray-100); }
     .exp-item:last-child { border-bottom: none; }
     .exp-item__left { padding-top: 3px; }
-    .exp-item__period { font-size:0.8rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.5; }
-    .exp-item__org-tag { display: inline-block; margin-top: 8px; font-size:0.72rem; font-weight: 700; color: var(--navy); background: rgba(15,30,61,0.07); padding: 3px 10px; border-radius: 20px; }
-    .exp-item__title { font-family: 'Fraunces', serif; font-size:1.0625rem; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
-    .exp-item__org { font-size:0.875rem; color: var(--gold); font-weight: 600; margin-bottom: 14px; }
+    .exp-item__period { font-size: 0.76rem; font-weight: 700; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.06em; line-height: 1.5; }
+    .exp-item__org-tag { display: inline-block; margin-top: 8px; font-size: 0.72rem; font-weight: 700; color: var(--navy); background: rgba(15,30,61,0.07); padding: 3px 10px; border-radius: 20px; }
+    .exp-item__title { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+    .exp-item__org { font-size: 0.85rem; color: var(--gold); font-weight: 600; margin-bottom: 14px; }
     .exp-item__bullets { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
-    .exp-item__bullets li { font-size:0.875rem; color: var(--gray-700); line-height: 1.65; padding-left: 18px; position: relative; }
+    .exp-item__bullets li { font-size: 0.87rem; color: var(--gray-700); line-height: 1.65; padding-left: 18px; position: relative; }
     .exp-item__bullets li::before { content: '—'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
     @media (max-width: 680px) {
       .exp-item { grid-template-columns: 1fr; gap: 8px; }
     }
-  </style>
+  
+    .nav__mark { width:30px; height:30px; color: var(--teal); flex-shrink:0; }
+    .nav__word { font-family:'Source Serif 4',Georgia,serif; font-size:1.0625rem; font-weight:600;
+      letter-spacing:-.012em; color: var(--charcoal); white-space:nowrap; }
+    @media(max-width:760px){ .nav__word{ display:none; } }
+    .nav__link:hover, .nav__link.active { color: var(--teal); border-bottom-color: var(--terracotta); }
+    .nav__link:focus-visible, .nav__logo:focus-visible, .nav__cv:focus-visible {
+      outline:2px solid var(--terracotta); outline-offset:3px; border-radius:2px; }
+    .nav__cv { font-family:'Source Sans 3',system-ui,sans-serif; font-size:.9375rem; font-weight:600;
+      color: var(--white); background: var(--teal); padding:9px 18px; border-radius:var(--radius);
+      text-decoration:none; transition: background var(--transition); margin-left:6px; }
+    .nav__cv:hover { background: var(--teal-deep); }
+
+    .ico { width: 26px; height: 26px; display: block; color: var(--teal); stroke-width: 1.6; }
+    .pillar__icon, .area-card__icon, .why-card__icon, .service-card__icon,
+    .community-card__icon, .focus-item__icon, .affil-card__icon,
+    .contact-info-item__icon, .research-hero__gbd-icon {
+      display: flex; align-items: center; justify-content: center;
+      color: var(--teal); font-size: 0 !important; }
+    .btn .ico { width: 18px; height: 18px; display: inline-block; vertical-align: -3px; margin-right: 7px; color: currentColor; }
+    .contact-info-item__icon .ico { width: 20px; height: 20px; }
+    .affil-card__icon .ico { width: 30px; height: 30px; }
+
+    .org-logo { max-height: 38px; max-width: 150px; width: auto; object-fit: contain;
+      display: block; filter: grayscale(1); opacity: .85; transition: all .25s var(--ease); }
+    .hero__affil:hover .org-logo, .affil-card:hover .org-logo { filter: none; opacity: 1; }
+    .hero__affil-icon { flex-shrink: 0; width: auto; min-width: 0; background: none; }
+    .hero__affil-icon.is-empty { width: 3px; align-self: stretch; background: var(--terracotta);
+      border-radius: 2px; opacity: .7; }
+    .affil-card__icon { height: 56px; margin-bottom: 14px; display: flex; align-items: center; }
+    .affil-card__icon.is-empty { height: 3px; width: 34px; background: var(--terracotta);
+      border-radius: 2px; margin-bottom: 18px; opacity: .7; }
+    .affil-card__icon .org-logo { max-height: 52px; max-width: 200px; }
+
+    .org-logo { image-rendering: auto; }
+    @media (min-resolution: 2dppx) { .org-logo { image-rendering: -webkit-optimize-contrast; } }
+</style>
 </head>
 <body>
 
@@ -530,18 +578,14 @@
   <nav class="nav">
     <div class="container">
       <div class="nav__inner">
-        <div class="nav__logo" onclick="showPage('home')" style="cursor:pointer;">
-          <img src="photos/logo.png" alt="Michel Adurayi Amenah" style="height:72px;width:auto;display:block;">
-        </div>
+        <a class="nav__logo" href="#home" onclick="showPage('home');return false;" aria-label="Michel Adurayi Amenah, home"><span class="nav__word">Michel Adurayi Amenah</span></a>
         <div class="nav__links">
-          <a class="nav__link active" onclick="showPage('home')"       data-page="home">Home</a>
           <a class="nav__link"        onclick="showPage('about')"      data-page="about">About</a>
-          <a class="nav__link"        onclick="showPage('experience')" data-page="experience">Experience</a>
           <a class="nav__link"        onclick="showPage('research')"   data-page="research">Research</a>
           <a class="nav__link"        onclick="showPage('consulting')" data-page="consulting">Consulting</a>
-          <a class="nav__link"        onclick="showPage('community')"  data-page="community">Community</a>
-          <a class="nav__link"        onclick="showPage('blog')"       data-page="blog">Blog</a>
-          <a class="nav__link nav__cta" onclick="showPage('contact')"  data-page="contact">Contact</a>
+          <a class="nav__link"        onclick="showPage('blog')"       data-page="blog">Writing</a>
+          <a class="nav__link"        onclick="showPage('contact')"    data-page="contact">Contact</a>
+          <a class="nav__cv" href="Michel_Amenah_CV.pdf" target="_blank" rel="noopener">CV</a>
         </div>
         <button class="nav__hamburger" onclick="toggleMobile()" aria-label="Menu">
           <span></span><span></span><span></span>
@@ -549,14 +593,12 @@
       </div>
     </div>
     <div class="nav__mobile" id="mobileMenu">
-      <a class="nav__link" onclick="showPage('home');toggleMobile()">Home</a>
       <a class="nav__link" onclick="showPage('about');toggleMobile()">About</a>
-      <a class="nav__link" onclick="showPage('experience');toggleMobile()">Experience</a>
       <a class="nav__link" onclick="showPage('research');toggleMobile()">Research</a>
       <a class="nav__link" onclick="showPage('consulting');toggleMobile()">Consulting</a>
-      <a class="nav__link" onclick="showPage('community');toggleMobile()">Community</a>
-      <a class="nav__link" onclick="showPage('blog');toggleMobile()">Blog</a>
-      <a class="nav__link nav__cta" onclick="showPage('contact');toggleMobile()" style="margin-top:6px">Contact</a>
+      <a class="nav__link" onclick="showPage('blog');toggleMobile()">Writing</a>
+      <a class="nav__link" onclick="showPage('contact');toggleMobile()">Contact</a>
+      <a class="nav__link" href="Michel_Amenah_CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
   </nav>
 
@@ -565,12 +607,12 @@
     <section class="hero">
       <div class="container">
         <div class="hero__inner">
-          <div class="fade-up">
-            <div class="hero__eyebrow">Development &amp; Health Economist</div>
-            <h1 class="hero__name">Michel Adurayi <span>Amenah</span></h1>
-            <p class="hero__title">PhD Researcher, Lancaster University<br>Ghana College of Physicians &amp; Surgeons<br>Accra, Ghana</p>
-            <p class="hero__tagline">Producing rigorous evidence at the intersection of health systems, equity and African development, and translating it into policy that matters.</p>
-            <div class="hero__actions">
+          <div class="fade-up" style="text-align:center;">
+            <div class="hero__eyebrow" style="justify-content:center;">Economist</div>
+            <h1 class="hero__name" style="text-align:center;">Michel Adurayi <span>Amenah</span></h1>
+            <p class="hero__title" style="text-align:center;">Development &amp; Health Economics &nbsp;&middot;&nbsp; PhD Researcher &nbsp;&middot;&nbsp; Lancaster University &nbsp;&middot;&nbsp; Accra, Ghana</p>
+            <p class="hero__tagline" style="text-align:center;">Producing rigorous evidence at the intersection of health systems, equity, and African development — translating research into policy that matters.</p>
+            <div class="hero__actions" style="justify-content:center;">
               <button class="btn btn--gold" onclick="showPage('research')">View Research →</button>
               <button class="btn btn--outline" onclick="showPage('about')">About Michel</button>
             </div>
@@ -578,10 +620,10 @@
           <div class="hero__card fade-up fade-up-delay-2">
             <div class="hero__card-title">Affiliations &amp; Roles</div>
             <div class="hero__affils">
-              <div class="hero__affil"><div class="hero__affil-icon"><img src="photos/logo-ihme.png" alt="IHME" style="width:28px;height:28px;object-fit:contain;border-radius:4px;"></div><div class="hero__affil-text"><strong>GBD Collaborator — IHME</strong>Global Burden of Disease, Institute for Health Metrics and Evaluation</div></div>
-              <div class="hero__affil"><div class="hero__affil-icon"><img src="photos/logo-lancaster.png" alt="Lancaster University" style="width:28px;height:28px;object-fit:contain;"></div><div class="hero__affil-text"><strong>PhD Scholar — Lancaster University</strong>NIHR Global Research Centre for NCD Control in West Africa</div></div>
-              <div class="hero__affil"><div class="hero__affil-icon"><img src="photos/logo-rewire.png" alt="Rewire to Build Africa" style="width:28px;height:28px;object-fit:contain;"></div><div class="hero__affil-text"><strong>Head of Research &amp; Policy</strong>Rewire to Build Africa (Sustainability NGO)</div></div>
-              <div class="hero__affil"><div class="hero__affil-icon"><img src="photos/logo-gcps.png" alt="GCPS" style="width:28px;height:28px;object-fit:contain;"></div><div class="hero__affil-text"><strong>Health Economist</strong>Ghana College of Physicians &amp; Surgeons · STOP-NCD West Africa</div></div>
+              <div class="hero__affil"><div class="hero__affil-icon"><img class="org-logo" src="photos/logo-ihme.png" alt="IHME" loading="lazy" onerror="this.closest('.hero__affil-icon').classList.add('is-empty');this.remove();"></div><div class="hero__affil-text"><strong>GBD Collaborator — IHME</strong>Global Burden of Disease, Institute for Health Metrics and Evaluation</div></div>
+              <div class="hero__affil"><div class="hero__affil-icon"><img class="org-logo" src="photos/logo-lancaster.png" alt="Lancaster University" loading="lazy" onerror="this.closest('.hero__affil-icon').classList.add('is-empty');this.remove();"></div><div class="hero__affil-text"><strong>PhD Scholar — Lancaster University</strong>NIHR Global Research Centre for NCD Control in West Africa</div></div>
+              
+              <div class="hero__affil"><div class="hero__affil-icon"><img class="org-logo" src="photos/logo-gcps.png" alt="Ghana College of Physicians and Surgeons" loading="lazy" onerror="this.closest('.hero__affil-icon').classList.add('is-empty');this.remove();"></div><div class="hero__affil-text"><strong>Health Economist</strong>Ghana College of Physicians &amp; Surgeons · STOP-NCD West Africa</div></div>
             </div>
           </div>
         </div>
@@ -590,7 +632,7 @@
 
     <section class="home-stats">
       <div class="home-stats__inner">
-        <div class="stat fade-up"><div class="stat__number">15</div><div class="stat__label">Peer-Reviewed Publications</div></div>
+        <div class="stat fade-up"><div class="stat__number">20</div><div class="stat__label">Peer-Reviewed Publications</div></div>
         <div class="stat fade-up fade-up-delay-1"><div class="stat__number">£55K+</div><div class="stat__label">Research Grants Awarded</div></div>
         <div class="stat fade-up fade-up-delay-2"><div class="stat__number">6+</div><div class="stat__label">Countries of Research Impact</div></div>
         <div class="stat fade-up fade-up-delay-3"><div class="stat__number">5+</div><div class="stat__label">International Organizations</div></div>
@@ -610,10 +652,10 @@
             <div style="margin-top:30px"><button class="btn btn--outline-dark" onclick="showPage('about')">Full Biography →</button></div>
           </div>
           <div class="who__pillars fade-up fade-up-delay-2">
-            <div class="pillar"><div class="pillar__icon">🏥</div><div class="pillar__title">Health Economics</div><div class="pillar__desc">Health financing, catastrophic expenditure, NCD policy, and primary healthcare systems.</div></div>
-            <div class="pillar"><div class="pillar__icon">📊</div><div class="pillar__title">Development Economics</div><div class="pillar__desc">Consumption inequality, financial inclusion, energy poverty, and human capital in LMICs.</div></div>
-            <div class="pillar"><div class="pillar__icon">🌿</div><div class="pillar__title">Environmental Policy</div><div class="pillar__desc">Climate resilience, carbon pricing, anti-galamsey advocacy, and sustainable development.</div></div>
-            <div class="pillar"><div class="pillar__icon">🤝</div><div class="pillar__title">Policy Translation</div><div class="pillar__desc">Bridging evidence and practice through stakeholder engagement, consulting, and advocacy.</div></div>
+            <div class="pillar"><div class="pillar__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M12 10v6M9 13h6"/></svg></div><div class="pillar__title">Health Economics</div><div class="pillar__desc">Health financing, catastrophic expenditure, NCD policy, and primary healthcare systems.</div></div>
+            <div class="pillar"><div class="pillar__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><rect x="5" y="11" width="3.5" height="7" rx="1"/><rect x="10.25" y="7" width="3.5" height="11" rx="1"/><rect x="15.5" y="13" width="3.5" height="5" rx="1"/></svg></div><div class="pillar__title">Development Economics</div><div class="pillar__desc">Consumption inequality, financial inclusion, energy poverty, and human capital in LMICs.</div></div>
+            <div class="pillar"><div class="pillar__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20c0-7 4-11 9-11 0 7-3.5 11-9 11z"/><path d="M11 20c0-4-2.5-7-6-7 0 4 2 7 6 7z"/><path d="M11 20v-5"/></svg></div><div class="pillar__title">Environmental Policy</div><div class="pillar__desc">Climate resilience, carbon pricing, anti-galamsey advocacy, and sustainable development.</div></div>
+            <div class="pillar"><div class="pillar__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13l2.5 2.5a1.6 1.6 0 002.3 0L18 10.5"/><path d="M3 9l4-3 4 3"/><path d="M21 9l-4-3-3.5 2.6"/><path d="M3 9v5l3 3M21 9v5l-3 3"/></svg></div><div class="pillar__title">Policy Translation</div><div class="pillar__desc">Bridging evidence and practice through stakeholder engagement, consulting, and advocacy.</div></div>
           </div>
         </div>
       </div>
@@ -661,10 +703,10 @@
               <p>I am an economist — specialising in development and health economics — based in Accra, Ghana. My work is rooted in a conviction that rigorous evidence, when connected to the right people and institutions, can meaningfully reshape how African societies address disease, inequality, and underdevelopment.</p>
               <p>Currently pursuing a PhD in Health Economics and Policy at Lancaster University under a full NIHR scholarship, I focus on primary healthcare, non-communicable diseases, and service delivery across West Africa. My research draws on quantitative methods — econometrics, health technology assessment, and efficiency analysis — applied to questions that matter for African governments and communities.</p>
               <p>I am a collaborator with the Global Burden of Disease (GBD) project at the Institute for Health Metrics and Evaluation (IHME), one of the world's leading global health research bodies. This collaboration grounds my work in the highest standards of global health measurement and accountability.</p>
-              <p>Beyond research, I serve as Head of Research and Policy at Rewrite to Build Africa — a sustainability-focused NGO driving evidence-based advocacy on climate change, environmental governance, and sustainable development across Africa.</p>
+              <p>Beyond research, I contribute to policy dialogue on climate change, environmental governance and sustainable food systems across West Africa.</p>
               <p>I also have a commitment to academic teaching and mentorship. As a Teaching Assistant at GIMPA, I supported master&rsquo;s students in econometrics and managerial economics — helping build the quantitative foundations of the next generation of African economists.</p>
               <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;">
-                <a href="Michel_Amenah_CV.pdf" download="Michel_Adurayi_Amenah_CV.pdf" class="btn btn--gold" style="text-decoration:none;">⬇ Download CV</a>
+                <a href="Michel_Amenah_CV.pdf" download="Michel_Adurayi_Amenah_CV.pdf" class="btn btn--gold" style="text-decoration:none;"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M8 11l4 4 4-4"/><path d="M4 19h16"/></svg> Download CV</a>
                 <button class="btn btn--outline-dark" onclick="showPage('experience')" style="color:var(--white);border-color:rgba(255,255,255,0.4);">View Full Experience →</button>
               </div>
             </div>
@@ -681,37 +723,33 @@
         <div class="about-affils">
 
           <div class="affil-card fade-up">
-            <div class="affil-card__icon"><img src="photos/logo-ihme.png" alt="IHME" style="height:52px;width:auto;object-fit:contain;"></div>
+            <div class="affil-card__icon"><img class="org-logo" src="photos/logo-ihme.png" alt="IHME" loading="lazy" onerror="this.closest('.affil-card__icon').classList.add('is-empty');this.remove();"></div>
             <div class="affil-card__org">IHME — Global Burden of Disease</div>
             <div class="affil-card__role">GBD Collaborator. Contributing to the world's most comprehensive global health research effort, covering disease burden across 200+ countries and territories.</div>
           </div>
 
           <div class="affil-card fade-up fade-up-delay-1">
-            <div class="affil-card__icon"><img src="photos/logo-lancaster.png" alt="Lancaster University" style="height:52px;width:auto;object-fit:contain;"></div>
+            <div class="affil-card__icon"><img class="org-logo" src="photos/logo-lancaster.png" alt="Lancaster University" loading="lazy" onerror="this.closest('.affil-card__icon').classList.add('is-empty');this.remove();"></div>
             <div class="affil-card__org">Lancaster University</div>
             <div class="affil-card__role">PhD Researcher, Health Economics &amp; Policy. NIHR Global Research Centre for NCD Control in West Africa. Full scholarship recipient (£50,000).</div>
           </div>
 
-          <div class="affil-card fade-up fade-up-delay-2">
-            <div class="affil-card__icon"><img src="photos/logo-rewire.png" alt="Rewire to Build Africa" style="height:52px;width:auto;object-fit:contain;"></div>
-            <div class="affil-card__org">Rewire to Build Africa</div>
-            <div class="affil-card__role">Head of Research &amp; Policy. Driving evidence-based advocacy on climate, environment, and African development.</div>
-          </div>
+          
 
           <div class="affil-card fade-up fade-up-delay-3">
-            <div class="affil-card__icon"><img src="photos/logo-gcps.png" alt="Ghana College of Physicians and Surgeons" style="height:52px;width:auto;object-fit:contain;"></div>
+            <div class="affil-card__icon"></div>
             <div class="affil-card__org">Ghana College of Physicians &amp; Surgeons</div>
             <div class="affil-card__role">Health Economist &amp; Quantitative Researcher. STOP-NCD West Africa Project &mdash; economic evaluation and efficiency analysis of NCD interventions.</div>
           </div>
 
           <div class="affil-card fade-up">
-            <div class="affil-card__icon"><img src="photos/logo-ihea.png" alt="iHEA" style="height:52px;width:auto;object-fit:contain;"></div>
+            <div class="affil-card__icon"></div>
             <div class="affil-card__org">iHEA — International Health Economics Association</div>
             <div class="affil-card__role">Africa Co-Convenor, Early Career Researchers Special Interest Group. Representing African early-career health economists in the global iHEA community.</div>
           </div>
 
           <div class="affil-card fade-up fade-up-delay-1">
-            <div class="affil-card__icon">📊</div>
+            <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><rect x="5" y="11" width="3.5" height="7" rx="1"/><rect x="10.25" y="7" width="3.5" height="11" rx="1"/><rect x="15.5" y="13" width="3.5" height="5" rx="1"/></svg></div>
             <div class="affil-card__org">AfHEA · Econometric Society</div>
             <div class="affil-card__role">Active member of leading professional networks in health economics and econometrics across Africa and internationally.</div>
           </div>
@@ -732,25 +770,25 @@
         <div class="about-affils">
 
           <div class="affil-card fade-up">
-            <div class="affil-card__icon">🏆</div>
+            <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 01-10 0V4z"/><path d="M7 6H4.5a2.5 2.5 0 005 .5M17 6h2.5a2.5 2.5 0 01-5 .5"/><path d="M12 14v4M9 20h6"/></svg></div>
             <div class="affil-card__org">iHEA — Early Career Researchers SIG</div>
             <div class="affil-card__role">Africa Co-Convenor, International Health Economics Association Early Career Researchers Special Interest Group. Representing African early-career health economists in the global iHEA community.</div>
           </div>
 
           <div class="affil-card fade-up fade-up-delay-1">
-            <div class="affil-card__icon">🎓</div>
+            <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9L12 5l9.5 4-9.5 4z"/><path d="M6.5 11v4.5c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5V11"/><path d="M21.5 9v5"/></svg></div>
             <div class="affil-card__org">APHRC Fellow</div>
             <div class="affil-card__role">Fellow, African Population &amp; Health Research Center. Engaged in capacity-strengthening and collaborative research initiatives across Sub-Saharan Africa.</div>
           </div>
 
           <div class="affil-card fade-up fade-up-delay-2">
-            <div class="affil-card__icon">💡</div>
+            <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 17h5M10 20h4"/><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .9 1.6h5.2c.1-.6.4-1.2.9-1.6A6 6 0 0012 3z"/></svg></div>
             <div class="affil-card__org">ALX Africa — Data Analytics Program</div>
             <div class="affil-card__role">Fellow, ALX Africa Data Analytics Program. Advanced training in data analytics, applied to health and development economics research contexts.</div>
           </div>
 
           <div class="affil-card fade-up">
-            <div class="affil-card__icon">📜</div>
+            <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v15a3 3 0 01-3 3H6a3 3 0 003-3V3z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg></div>
             <div class="affil-card__org">Certificate: Advocacy for Evidence-Informed Policy Making</div>
             <div class="affil-card__role">Formal training in translating research evidence into actionable policy advocacy — bridging the gap between academic findings and real-world decision-making in health and development.</div>
           </div>
@@ -763,9 +801,9 @@
         <h2 class="section-title">Areas of Expertise</h2>
         <div class="divider"></div>
         <div class="about-areas">
-          <div class="area-card fade-up"><div class="area-card__icon">🏥</div><div class="area-card__title">Health Economics</div><div class="area-card__desc">Specialising in health systems strengthening, health financing mechanisms, catastrophic health expenditure, NCD burden analysis, and primary healthcare efficiency across Sub-Saharan Africa. Experienced in economic evaluation, cost-effectiveness analysis, and service availability assessments.</div></div>
-          <div class="area-card fade-up fade-up-delay-1"><div class="area-card__icon">📈</div><div class="area-card__title">Development Economics</div><div class="area-card__desc">Applying advanced econometric methods — difference-in-differences, RIF decomposition, multidimensional PCA, and DEA — to consumption inequality, financial inclusion, energy poverty, human capital, and socioeconomic determinants of health in low- and middle-income countries.</div></div>
-          <div class="area-card fade-up fade-up-delay-2"><div class="area-card__icon">🌿</div><div class="area-card__title">Environmental Sustainability</div><div class="area-card__desc">Researching and advocating on carbon pricing pathways, climate change and Africa's economic potential, sustainable food systems, and the future of African agriculture. Leading policy dialogues on environmental governance and climate resilience through Rewrite to Build Africa.</div></div>
+          <div class="area-card fade-up"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M12 10v6M9 13h6"/></svg></div><div class="area-card__title">Health Economics</div><div class="area-card__desc">Specialising in health systems strengthening, health financing mechanisms, catastrophic health expenditure, NCD burden analysis, and primary healthcare efficiency across Sub-Saharan Africa. Experienced in economic evaluation, cost-effectiveness analysis, and service availability assessments.</div></div>
+          <div class="area-card fade-up fade-up-delay-1"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3L20 7"/><path d="M20 7h-4M20 7v4"/></svg></div><div class="area-card__title">Development Economics</div><div class="area-card__desc">Applying advanced econometric methods — difference-in-differences, RIF decomposition, multidimensional PCA, and DEA — to consumption inequality, financial inclusion, energy poverty, human capital, and socioeconomic determinants of health in low- and middle-income countries.</div></div>
+          <div class="area-card fade-up fade-up-delay-2"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20c0-7 4-11 9-11 0 7-3.5 11-9 11z"/><path d="M11 20c0-4-2.5-7-6-7 0 4 2 7 6 7z"/><path d="M11 20v-5"/></svg></div><div class="area-card__title">Environmental Sustainability</div><div class="area-card__desc">Researching and advocating on carbon pricing pathways, climate change and Africa's economic potential, sustainable food systems, and the future of African agriculture.</div></div>
         </div>
       </div>
     </section>
@@ -847,7 +885,7 @@
           <div class="advocacy-block__label">Environmental Integrity &amp; Anti-Galamsey Advocacy</div>
           <div class="advocacy-block__text">
             <p>Ghana's illegal artisanal mining crisis — known locally as <em>galamsey</em> — represents one of the most urgent environmental and public health challenges facing the country. Illegal mining pollutes water bodies, degrades arable land, and devastates communities that depend on natural resources for their livelihoods and health.</p>
-            <p>Through Rewrite to Build Africa, I advocate for evidence-based environmental governance, accountability in extractive industries, and policies that protect Ghana's ecological heritage while creating sustainable economic pathways. This work connects my research on environmental sustainability to frontline advocacy and community engagement.</p>
+            <p>I advocate for evidence-based environmental governance, accountability in extractive industries, and policies that protect Ghana's ecological heritage while creating sustainable economic pathways. This work connects my research on environmental sustainability to frontline advocacy and community engagement.</p>
           </div>
         </div>
       </div>
@@ -863,7 +901,7 @@
           <h1 class="section-title" style="color:var(--white);margin-bottom:18px">Work Experience</h1>
           <p style="color:rgba(255,255,255,0.78);font-size:1rem;line-height:1.75;max-width:680px;">A track record spanning health economics research, quantitative analysis, international consulting, and policy development — across Ghana, West Africa, and global collaborations.</p>
           <div style="margin-top:28px;">
-            <a href="Michel_Amenah_CV.pdf" download="Michel_Adurayi_Amenah_CV.pdf" class="btn btn--gold" style="text-decoration:none;">⬇ Download Full CV</a>
+            <a href="Michel_Amenah_CV.pdf" download="Michel_Adurayi_Amenah_CV.pdf" class="btn btn--gold" style="text-decoration:none;"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M8 11l4 4 4-4"/><path d="M4 19h16"/></svg> Download Full CV</a>
           </div>
         </div>
       </div>
@@ -876,6 +914,54 @@
         <div class="divider"></div>
 
         <div class="exp-timeline">
+
+          <!-- HERALD -->
+          <div class="exp-item fade-up">
+            <div class="exp-item__left">
+              <div class="exp-item__period">DATES TO CONFIRM &ndash; Present</div>
+              <span class="exp-item__org-tag">UNFPA &middot; Ministry of Education</span>
+            </div>
+            <div>
+              <div class="exp-item__title">Lead Facilitator / Consultant</div>
+              <div class="exp-item__org">HERALD &mdash; Health Educated and Responsible Adolescent Initiative</div>
+              <ul class="exp-item__bullets">
+                <li>Lead facilitator for HERALD, a national policy initiative commissioned by UNFPA and the Ministry of Education to coordinate adolescent health and wellbeing work across sectors.</li>
+                <li>Shaping a single policy direction that brings together education, health and social protection actors currently working on adolescent issues in parallel.</li>
+                <li>Facilitating multi-stakeholder consultations to align ministries, development partners and implementers behind a common framework.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- KAS -->
+          <div class="exp-item fade-up">
+            <div class="exp-item__left">
+              <div class="exp-item__period">DATES TO CONFIRM</div>
+              <span class="exp-item__org-tag">Konrad-Adenauer-Stiftung</span>
+            </div>
+            <div>
+              <div class="exp-item__title">Data Manager</div>
+              <div class="exp-item__org">Nationwide Governance Survey &mdash; Konrad-Adenauer-Stiftung (KAS)</div>
+              <ul class="exp-item__bullets">
+                <li>Data manager for a nationwide survey on governance, overseeing data architecture, quality assurance and cleaning across the full sample.</li>
+                <li>Built and maintained the analysis-ready dataset underpinning the study&rsquo;s findings.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Last-mile connectivity -->
+          <div class="exp-item fade-up">
+            <div class="exp-item__left">
+              <div class="exp-item__period">DATES TO CONFIRM</div>
+              <span class="exp-item__org-tag">CLIENT TO CONFIRM</span>
+            </div>
+            <div>
+              <div class="exp-item__title">Consultant</div>
+              <div class="exp-item__org">Last-Mile Connectivity in Ghana</div>
+              <ul class="exp-item__bullets">
+                <li>Consultant on a study of last-mile connectivity in Ghana, examining access gaps and their implications for service delivery.</li>
+              </ul>
+            </div>
+          </div>
 
           <!-- 1 -->
           <div class="exp-item fade-up">
@@ -931,23 +1017,6 @@
           </div>
 
           <!-- 4 -->
-          <div class="exp-item fade-up">
-            <div class="exp-item__left">
-              <div class="exp-item__period">April 2025 &ndash; Present</div>
-              <span class="exp-item__org-tag">Rewrite to Build Africa</span>
-            </div>
-            <div>
-              <div class="exp-item__title">Lead, Research and Policy</div>
-              <div class="exp-item__org">Rewrite to Build Africa &mdash; Accra, Ghana</div>
-              <ul class="exp-item__bullets">
-                <li>Lead the organisation&rsquo;s research and policy agenda on environmental sustainability, climate change, and development policy across Africa.</li>
-                <li>Coordinate and host high-level webinars and policy dialogues on carbon pricing pathways, climate change and Africa&rsquo;s economic potential, and sustainable food systems.</li>
-                <li>Develop and oversee research initiatives producing evidence-based policy recommendations on climate resilience, environmental governance, and sustainable development.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- 5 -->
           <div class="exp-item fade-up">
             <div class="exp-item__left">
               <div class="exp-item__period">December 2023 &ndash; Present</div>
@@ -1106,7 +1175,7 @@
           <h1 class="section-title" style="color:var(--white); margin-bottom:18px">Research Portfolio</h1>
           <p class="research-hero__intro">My research agenda addresses some of the most pressing challenges in African health systems and development — producing evidence designed to inform policy, resource allocation, and service delivery reform across West Africa and beyond.</p>
           <div class="research-hero__gbd">
-            <div class="research-hero__gbd-icon">🌍</div>
+            <div class="research-hero__gbd-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 2.6 15.1 0 18M12 3c-2.6 2.9-2.6 15.1 0 18"/></svg></div>
             <div class="research-hero__gbd-text"><strong>GBD Collaborator — Institute for Health Metrics and Evaluation (IHME)</strong>Contributing to the Global Burden of Disease study: the world's most comprehensive systematic analysis of disease burden and risk factors across 200+ countries. The 2023 cardiovascular disease paper has accumulated 225+ citations.</div>
           </div>
         </div>
@@ -1118,13 +1187,7 @@
       <div class="container">
         <div class="research-subnav__inner">
           <a class="research-subnav__link active" onclick="scrollToSection('published-papers', this)">
-            Published Papers <span class="research-subnav__count">15</span>
-          </a>
-          <a class="research-subnav__link" onclick="scrollToSection('under-review', this)">
-            Under Review &amp; Revision <span class="research-subnav__count">8</span>
-          </a>
-          <a class="research-subnav__link" onclick="scrollToSection('active-research', this)">
-            Active Research <span class="research-subnav__count">5</span>
+            Published Papers <span class="research-subnav__count">20</span>
           </a>
         </div>
       </div>
@@ -1136,7 +1199,7 @@
         <!-- PUBLISHED -->
         <div class="research-section-hd" id="published-papers">
           <h3>Published Papers</h3>
-          <div class="research-section-hd__count">15</div>
+          <div class="research-section-hd__count">20</div>
           <div class="research-section-hd__line"></div>
         </div>
         <div class="research-grid" style="margin-bottom:0">
@@ -1145,12 +1208,83 @@
           <div class="research-card research-card--flagship fade-up" data-status="Published" style="border-left-color:var(--gold); background:linear-gradient(135deg, rgba(201,168,76,0.06) 0%, rgba(255,255,255,1) 60%);">
             <div class="research-card__header">
               <div class="research-card__title">Global Burden of Cardiovascular Diseases and Risk Factors — GBD 2023</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--high">⭐ 225 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Journal of the American College of Cardiology (JACC), 2025 · GBD 2023 Heart Disease Collaborators (incl. Amenah MA)</div>
             <div class="research-card__desc">Comprehensive global analysis of cardiovascular disease burden and risk factors across 204 countries and territories. A landmark GBD 2023 output representing the collective work of the IHME Global Burden of Disease collaboration — one of the most-cited health research outputs of 2025.</div>
             <div class="research-card__footer">
               <div class="research-card__topics"><span class="topic-tag">Cardiovascular Disease</span><span class="topic-tag">GBD</span><span class="topic-tag">Global Health</span><span class="topic-tag">IHME</span></div>
+              <a class="research-card__link" href="https://doi.org/10.1016/j.jacc.2025.08.015" target="_blank" rel="noopener">View &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Scientific Reports 2026, first author -->
+          <div class="research-card fade-up" data-status="Published">
+            <div class="research-card__header">
+              <div class="research-card__title">Socioeconomic Determinants of Overweight and Obesity in Ghana</div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
+            </div>
+            <div class="research-card__meta">Scientific Reports, 2026 &middot; Amenah MA, Adjei-Banuah NY, Amarteyfio KNAA, Jahan Y et al.</div>
+            <div class="research-card__desc">Panel analysis of Ghana&rsquo;s Annual Household Income and Expenditure Survey examining how income, education and other socioeconomic factors shape the rising burden of overweight and obesity.</div>
+            <div class="research-card__footer">
+              <div class="research-card__topics"><span class="topic-tag">NCDs</span><span class="topic-tag">Obesity</span><span class="topic-tag">Socioeconomic Determinants</span></div>
+              <a class="research-card__link" href="https://doi.org/10.1038/s41598-026-62105-1" target="_blank" rel="noopener">View &rarr;</a>
+            </div>
+          </div>
+
+          <!-- BMC Health Services Research 2026, Niger -->
+          <div class="research-card fade-up fade-up-delay-1" data-status="Published">
+            <div class="research-card__header">
+              <div class="research-card__title">Availability and Technical Efficiency of Adolescent Health Services in Niger</div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
+            </div>
+            <div class="research-card__meta">BMC Health Services Research, 2026 &middot; Ibrahim N, Da Silva RB, Oumarou S, Fenny AP, Amenah MA et al.</div>
+            <div class="research-card__desc">Assessment of the availability of adolescent mental, sexual and reproductive health services across primary facilities in Niger, and the technical efficiency with which those services are delivered.</div>
+            <div class="research-card__footer">
+              <div class="research-card__topics"><span class="topic-tag">Adolescent Health</span><span class="topic-tag">Technical Efficiency</span><span class="topic-tag">Niger</span></div>
+              <a class="research-card__link" href="https://doi.org/10.1186/s12913-026-15014-y" target="_blank" rel="noopener">View &rarr;</a>
+            </div>
+          </div>
+
+          <!-- BMC Health Services Research 2026, Burkina Faso readiness -->
+          <div class="research-card fade-up fade-up-delay-2" data-status="Published">
+            <div class="research-card__header">
+              <div class="research-card__title">Primary Healthcare Readiness for Adolescent SRH Services in Burkina Faso</div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
+            </div>
+            <div class="research-card__meta">BMC Health Services Research, 2026 &middot; Tapsoba LDG, Amenah MA, Traor&eacute; S, Da Silva RB et al.</div>
+            <div class="research-card__desc">Cross-sectional study of the availability and service readiness of primary healthcare facilities providing adolescent sexual and reproductive health services across two regions of Burkina Faso.</div>
+            <div class="research-card__footer">
+              <div class="research-card__topics"><span class="topic-tag">Adolescent SRH</span><span class="topic-tag">Service Readiness</span><span class="topic-tag">Burkina Faso</span></div>
+              <a class="research-card__link" href="https://doi.org/10.1186/s12913-026-15649-x" target="_blank" rel="noopener">View &rarr;</a>
+            </div>
+          </div>
+
+          <!-- AJHESP 2026 -->
+          <div class="research-card fade-up" data-status="Published">
+            <div class="research-card__header">
+              <div class="research-card__title">Governing Digital Health Platforms in Ghana</div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
+            </div>
+            <div class="research-card__meta">African Journal of Health Economics, Systems and Policy, 2026 &middot; Fenny AP, Amenah MA</div>
+            <div class="research-card__desc">A policy framework for market power, data governance, interoperability and equity. Applies platform economics to Ghana&rsquo;s NHIS claims platform, DHIMS and private telemedicine, arguing that interoperability should be treated as public infrastructure.</div>
+            <div class="research-card__footer">
+              <div class="research-card__topics"><span class="topic-tag">Digital Health</span><span class="topic-tag">Platform Economics</span><span class="topic-tag">Governance</span></div>
+              <a class="research-card__link" href="https://doi.org/10.11604/ajhesp.2026.3.6.55532" target="_blank" rel="noopener">View &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Cogent Economics & Finance 2026 -->
+          <div class="research-card fade-up fade-up-delay-1" data-status="Published">
+            <div class="research-card__header">
+              <div class="research-card__title">Drivers of Multidimensional Financial Inclusion in Ghana&rsquo;s Informal Sector</div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
+            </div>
+            <div class="research-card__meta">Cogent Economics &amp; Finance, 2026 &middot; Amenah MA, Kabutey-Ongor M, Tsatsu IKK, Owusu D et al.</div>
+            <div class="research-card__desc">Examines what drives financial inclusion among informal sector workers in Ghana across multiple dimensions, rather than treating account ownership alone as the measure of inclusion.</div>
+            <div class="research-card__footer">
+              <div class="research-card__topics"><span class="topic-tag">Financial Inclusion</span><span class="topic-tag">Informal Sector</span><span class="topic-tag">Development Economics</span></div>
+              <a class="research-card__link" href="https://doi.org/10.1080/23322039.2026.2735121" target="_blank" rel="noopener">View &rarr;</a>
             </div>
           </div>
 
@@ -1158,7 +1292,7 @@
           <div class="research-card fade-up fade-up-delay-1" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Catastrophic Health Payments in Ghana Post-NHIS Implementation</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--mid">10 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">BMJ Global Health, 2025 · Akazili J, Amenah MA, Chola L, Ayanore MA, Ataguba JE</div>
             <div class="research-card__desc">Analysis of service-specific health expenditures and catastrophic payment incidence following Ghana's National Health Insurance Scheme rollout, with equity implications for vulnerable households.</div>
@@ -1172,7 +1306,7 @@
           <div class="research-card fade-up" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Adolescent Mental Health Services in West Africa: Burkina Faso, Ghana &amp; Niger</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--mid">8 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Child &amp; Adolescent Psychiatry and Mental Health, 2024 · Amenah MA, Ibrahim N, Tapsoba et al.</div>
             <div class="research-card__desc">Comparative analysis of adolescent mental health service availability, readiness, and technical efficiency across three West African countries, with policy recommendations for regional health system strengthening.</div>
@@ -1186,7 +1320,7 @@
           <div class="research-card fade-up fade-up-delay-1" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Energy Poverty &amp; Health Outcomes in Ghana</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--low">3 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">BMC Public Health, 2025 · Nyame-Baafi K, Darmoe JA, Ohemeng W, Amenah MA et al.</div>
             <div class="research-card__desc">Assessing the effect of energy poverty on health outcomes in Ghana, examining how limited access to reliable energy intersects with health service utilization, wellbeing, and household-level vulnerability.</div>
@@ -1200,7 +1334,7 @@
           <div class="research-card fade-up" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Catastrophic Expenditure Among Patients with Long Bone Fractures in Ghana</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--low">2 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">BMC Health Services Research, 2025 · Buunaaim, Amenah MA et al.</div>
             <div class="research-card__desc">Hospital-based analysis of catastrophic health expenditure among patients with long bone fractures in Ghana's major teaching hospitals, with implications for surgical care financing policy.</div>
@@ -1214,7 +1348,7 @@
           <div class="research-card fade-up fade-up-delay-1" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Technical Efficiency of Primary Healthcare for Adolescent SRHR in Ghana</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--low">2 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">PLOS ONE, 2025 · Amenah MA et al.</div>
             <div class="research-card__desc">Data envelopment analysis of technical efficiency in primary healthcare delivery of adolescent sexual and reproductive health services across Ghana, with implications for resource allocation and facility management.</div>
@@ -1228,7 +1362,7 @@
           <div class="research-card fade-up" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Depression Prevalence &amp; Socioeconomic Determinants in Ghana</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--low">1 citation</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Scientific Reports, 2025 · Amenah MA, Fenny A, Akazili J, Mirzoev T, Agyepong IA, Mason T</div>
             <div class="research-card__desc">Estimating the prevalence and socioeconomic determinants of depression in Ghana, exploring health-seeking behaviour and the structural drivers of mental health outcomes among Ghanaian youth and adults.</div>
@@ -1242,7 +1376,7 @@
           <div class="research-card fade-up fade-up-delay-1" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">SRHR Service Readiness in Ghana's Primary Health Care System</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--low">1 citation</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Reproductive Health, 2025 · Amenah MA et al.</div>
             <div class="research-card__desc">Assessment of service availability and readiness for sexual and reproductive health and rights services across primary healthcare facilities in Ghana — benchmarking against WHO SARA standards and identifying critical gaps.</div>
@@ -1256,7 +1390,7 @@
           <div class="research-card fade-up" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Youth Unemployment &amp; Socioeconomic Outcomes in Ghana</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--low">1 citation</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">SN Social Sciences, 2025 · Amenah MA et al.</div>
             <div class="research-card__desc">Examining the determinants and socioeconomic consequences of youth unemployment in Ghana, with a focus on labour market transitions, skills mismatches, and policy implications for employment reform.</div>
@@ -1270,7 +1404,7 @@
           <div class="research-card fade-up fade-up-delay-1" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">NCD Institutional Capacity in Ghana's Primary Health Care System</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--zero">New · 0 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">BMC Primary Care, 2026 · Amenah MA, Adjei-Banuah et al.</div>
             <div class="research-card__desc">Multi-method study assessing institutional capacity for NCD care across primary healthcare facilities in Ghana, including service availability, readiness assessments, and systemic barriers to care delivery.</div>
@@ -1284,7 +1418,7 @@
           <div class="research-card fade-up" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Technical Efficiency of Primary Healthcare in Burkina Faso</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--zero">New · 0 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">BMC Primary Care, 2026 · Amenah MA et al.</div>
             <div class="research-card__desc">Analysis of technical efficiency in primary healthcare facilities in Burkina Faso using Data Envelopment Analysis, examining resource utilization patterns and the determinants of efficiency variation across facilities.</div>
@@ -1298,7 +1432,7 @@
           <div class="research-card fade-up fade-up-delay-1" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Drivers of NCD Access in Ghana's Primary Health Care System</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--zero">New · 0 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">BMC Health Services Research, 2026 · Amenah MA et al.</div>
             <div class="research-card__desc">Identifying and quantifying the individual, facility-level, and structural drivers of non-communicable disease care access in Ghana's primary health care system, using mixed-methods analysis.</div>
@@ -1312,7 +1446,7 @@
           <div class="research-card fade-up" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Economic Burden of Type 2 Diabetes Mellitus in Ghana</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--zero">New · 0 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Health Science Reports, 2026 · Amenah MA et al.</div>
             <div class="research-card__desc">Estimating the direct and indirect economic burden of Type 2 diabetes mellitus on patients, households, and health systems in Ghana — providing the evidence base for cost-effective intervention prioritization and health insurance design.</div>
@@ -1326,7 +1460,7 @@
           <div class="research-card fade-up fade-up-delay-1" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">COVID-19 Vaccine Equity &amp; Uptake in Ghana</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--zero">New · 0 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Frontiers in Public Health, 2026 · Amenah MA et al.</div>
             <div class="research-card__desc">Analysis of equity dimensions in COVID-19 vaccine uptake across Ghana, examining socioeconomic, geographic, and demographic determinants of vaccination and implications for pandemic preparedness policy.</div>
@@ -1340,7 +1474,7 @@
           <div class="research-card fade-up" data-status="Published">
             <div class="research-card__header">
               <div class="research-card__title">Financial Inclusion &amp; Energy Poverty in Ghana: Multidimensional PCA Approach</div>
-              <div class="research-card__badges"><span class="cite-badge cite-badge--zero">0 citations</span><span class="tag tag--published">Published</span></div>
+              <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Discover Sustainability, 2025 · Kabutey-Ongor M, Amenah MA, Yorke FR</div>
             <div class="research-card__desc">Constructing a multidimensional financial inclusion index via PCA to examine the relationship between financial inclusion and energy poverty in Ghana's informal sector, with equity implications for economic policy.</div>
@@ -1351,185 +1485,9 @@
           </div>
 
         </div><!-- end published grid -->
-
-        <!-- UNDER REVIEW / REVISION -->
-        <div class="research-section-hd" id="under-review">
-          <h3>Under Review &amp; Revision</h3>
-          <div class="research-section-hd__count">8</div>
-          <div class="research-section-hd__line"></div>
-        </div>
-        <div class="research-grid" style="margin-bottom:0">
-
-          <div class="research-card fade-up" data-status="Under Revision">
-            <div class="research-card__header">
-              <div class="research-card__title">Youth Unemployment, Happiness &amp; Life Satisfaction in Africa</div>
-              <div class="research-card__badges"><span class="tag tag--revision">Under Revision</span></div>
-            </div>
-            <div class="research-card__meta">Journal of Happiness Studies · Under Revision</div>
-            <div class="research-card__desc">Examining the relationship between youth unemployment, subjective wellbeing, happiness, and life satisfaction across African countries — with policy implications for employment-oriented social protection.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">Youth</span><span class="topic-tag">Wellbeing</span><span class="topic-tag">Africa</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up fade-up-delay-1" data-status="Under Revision">
-            <div class="research-card__header">
-              <div class="research-card__title">COVID-19 Vaccine Delivery: Stakeholder Perspectives in Ghana</div>
-              <div class="research-card__badges"><span class="tag tag--revision">Under Revision</span></div>
-            </div>
-            <div class="research-card__meta">Discover Health Systems · Under Revision</div>
-            <div class="research-card__desc">Qualitative multi-stakeholder analysis of barriers and facilitators to COVID-19 vaccine delivery in Ghana — drawing on perspectives from health workers, community members, and policymakers.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">COVID-19</span><span class="topic-tag">Vaccine Delivery</span><span class="topic-tag">Stakeholders</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up" data-status="Under Revision">
-            <div class="research-card__header">
-              <div class="research-card__title">Drivers of Multidimensional Financial Inclusion in Ghana</div>
-              <div class="research-card__badges"><span class="tag tag--revision">Under Revision</span></div>
-            </div>
-            <div class="research-card__meta">Cogent Economics &amp; Finance · Under Revision</div>
-            <div class="research-card__desc">Identifying individual, household, and structural determinants of multidimensional financial inclusion in Ghana using composite index methodology, with implications for inclusive finance policy.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">Financial Inclusion</span><span class="topic-tag">Ghana</span><span class="topic-tag">Development</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up fade-up-delay-1" data-status="Under Revision">
-            <div class="research-card__header">
-              <div class="research-card__title">PHC Availability &amp; Readiness for SRHR in Burkina Faso</div>
-              <div class="research-card__badges"><span class="tag tag--revision">Under Revision</span></div>
-            </div>
-            <div class="research-card__meta">BMC Health Services Research · Under Revision</div>
-            <div class="research-card__desc">Assessing the availability and readiness of primary healthcare facilities in Burkina Faso to deliver sexual and reproductive health and rights services — using WHO SARA methodology and mixed-methods analysis.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">SRHR</span><span class="topic-tag">Burkina Faso</span><span class="topic-tag">Primary Healthcare</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up" data-status="Under Revision">
-            <div class="research-card__header">
-              <div class="research-card__title">Adolescent SRHR Services in Niger: Availability &amp; Readiness</div>
-              <div class="research-card__badges"><span class="tag tag--revision">Under Revision</span></div>
-            </div>
-            <div class="research-card__meta">BMC Health Services Research · Under Revision</div>
-            <div class="research-card__desc">Analysis of the availability and readiness of primary healthcare facilities to provide adolescent sexual and reproductive health services in Niger, identifying critical gaps and policy priorities.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">Adolescent SRHR</span><span class="topic-tag">Niger</span><span class="topic-tag">Service Readiness</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up fade-up-delay-1" data-status="Submitted">
-            <div class="research-card__header">
-              <div class="research-card__title">Socioeconomic Determinants of Overweight &amp; Obesity in Ghana</div>
-              <div class="research-card__badges"><span class="tag tag--submitted">Submitted</span></div>
-            </div>
-            <div class="research-card__meta">Scientific Reports · Submitted</div>
-            <div class="research-card__desc">Examining the socioeconomic, demographic, and environmental determinants of overweight and obesity in Ghana using nationally representative survey data — with implications for NCD prevention policy.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">Obesity</span><span class="topic-tag">NCDs</span><span class="topic-tag">Ghana</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up" data-status="Submitted">
-            <div class="research-card__header">
-              <div class="research-card__title">Urbanization &amp; NCD Mortality in Sub-Saharan Africa</div>
-              <div class="research-card__badges"><span class="tag tag--submitted">Submitted</span></div>
-            </div>
-            <div class="research-card__meta">Population Health Metrics · Submitted</div>
-            <div class="research-card__desc">Cross-country panel analysis of the relationship between urbanization trajectories and non-communicable disease mortality across Sub-Saharan Africa, informing regional NCD policy and urban health planning.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">Urbanization</span><span class="topic-tag">NCDs</span><span class="topic-tag">Sub-Saharan Africa</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up fade-up-delay-1" data-status="Submitted">
-            <div class="research-card__header">
-              <div class="research-card__title">Institutional &amp; Systemic Drivers of NCD Access in West Africa</div>
-              <div class="research-card__badges"><span class="tag tag--submitted">Submitted</span></div>
-            </div>
-            <div class="research-card__meta">Co-authored with Yasmin Jahan et al. · Submitted</div>
-            <div class="research-card__desc">Multi-country investigation of the institutional and systemic factors shaping access to non-communicable disease care across West African health systems — with policy implications for regional NCD governance.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">NCDs</span><span class="topic-tag">West Africa</span><span class="topic-tag">Health Systems</span></div>
-            </div>
-          </div>
-
-        </div><!-- end under-review grid -->
-
-        <!-- ACTIVE PROJECTS -->
-        <div class="research-section-hd" id="active-research">
-          <h3>Active Research Projects</h3>
-          <div class="research-section-hd__count">5</div>
-          <div class="research-section-hd__line"></div>
-        </div>
-        <div class="research-grid">
-
-          <div class="research-card fade-up" data-status="Ongoing">
-            <div class="research-card__header">
-              <div class="research-card__title">PhD Thesis: NCD Screening &amp; Referral Intervention Evaluation in Ghana</div>
-              <span class="tag tag--ongoing">Ongoing</span>
-            </div>
-            <div class="research-card__meta">Lancaster University · NIHR Global Research Centre · 2024–2028</div>
-            <div class="research-card__desc">Economic evaluation and efficiency analysis of co-produced interventions targeting NCD screening and referral pathways in Ghana's primary healthcare system, as part of the STOP-NCD in West Africa Project.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">NCDs</span><span class="topic-tag">Primary Healthcare</span><span class="topic-tag">Economic Evaluation</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up fade-up-delay-1" data-status="Ongoing">
-            <div class="research-card__header">
-              <div class="research-card__title">Consumption Inequality in Ghana: RIF Decomposition Analysis</div>
-              <span class="tag tag--ongoing">Ongoing</span>
-            </div>
-            <div class="research-card__meta">University of Ghana · Ongoing</div>
-            <div class="research-card__desc">Applying Recentered Influence Function (RIF) decomposition to understand the drivers of household consumption inequality across Ghana, examining contributions of education, employment, and geography along the full distribution.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">Inequality</span><span class="topic-tag">RIF Decomposition</span><span class="topic-tag">Welfare</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up" data-status="Ongoing">
-            <div class="research-card__header">
-              <div class="research-card__title">Health Financing, Human Capital &amp; Development in Sub-Saharan Africa</div>
-              <span class="tag tag--ongoing">Ongoing</span>
-            </div>
-            <div class="research-card__meta">Cross-country panel analysis · Ongoing</div>
-            <div class="research-card__desc">Examining the relationship between health financing mechanisms, human capital accumulation, and long-run economic development across Sub-Saharan African countries, with implications for fiscal policy and health investment strategies.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">Health Financing</span><span class="topic-tag">Human Capital</span><span class="topic-tag">Sub-Saharan Africa</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up fade-up-delay-1" data-status="Ongoing">
-            <div class="research-card__header">
-              <div class="research-card__title">SSB Tax Evaluation: Impact on Prices &amp; Consumption (DiD)</div>
-              <span class="tag tag--ongoing">Ongoing</span>
-            </div>
-            <div class="research-card__meta">University of Ghana · Nov 2024 – Jul 2025</div>
-            <div class="research-card__desc">Evaluating Ghana's sugar-sweetened beverage (SSB) tax using difference-in-differences applied to Consumer Price Index data. Focuses on price effects and purchasing behaviour among low-income households in peri-urban Accra.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">SSB Tax</span><span class="topic-tag">DiD</span><span class="topic-tag">Nutrition Policy</span></div>
-            </div>
-          </div>
-
-          <div class="research-card fade-up" data-status="Ongoing">
-            <div class="research-card__header">
-              <div class="research-card__title">SRHR Budget &amp; Expenditure Analysis: South Sudan, Rwanda, DRC &amp; Madagascar</div>
-              <span class="tag tag--ongoing">Ongoing</span>
-            </div>
-            <div class="research-card__meta">AfHEA / UNFPA · Dec 2024 – Present</div>
-            <div class="research-card__desc">Multi-country analysis of SRHR budget allocations and expenditure in South Sudan, Rwanda, DRC, and Madagascar. Developed frameworks for situation analysis, data disaggregation, and stakeholder validation in collaboration with UNFPA country teams.</div>
-            <div class="research-card__footer">
-              <div class="research-card__topics"><span class="topic-tag">SRHR</span><span class="topic-tag">Health Financing</span><span class="topic-tag">Multi-country</span></div>
-            </div>
-          </div>
-
-        </div><!-- end active grid -->
-
       </div>
-    </section>
+
+        </section>
 
     <section class="section section--alt">
       <div class="container">
@@ -1537,9 +1495,9 @@
         <h2 class="section-title">Why This Work Matters</h2>
         <div class="divider"></div>
         <div class="why-grid">
-          <div class="why-card fade-up"><div class="why-card__icon">📋</div><div class="why-card__title">Policy Evidence</div><div class="why-card__text">Health ministries in West Africa need locally-generated, rigorously produced evidence to make financing and service delivery decisions — not models imported from high-income settings.</div></div>
-          <div class="why-card fade-up fade-up-delay-1"><div class="why-card__icon">⚖️</div><div class="why-card__title">Equity &amp; Access</div><div class="why-card__text">Catastrophic health expenditure pushes millions of households into poverty. My research quantifies these dynamics so that protection mechanisms can be designed to reach those who need them most.</div></div>
-          <div class="why-card fade-up fade-up-delay-2"><div class="why-card__icon">🔬</div><div class="why-card__title">Rigorous Methods</div><div class="why-card__text">From econometric decomposition to economic evaluation and efficiency analysis, every project applies methods appropriate to the African data environment — building a body of work that can be scrutinised and built upon.</div></div>
+          <div class="why-card fade-up"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4V3a1 1 0 011-1h3a1 1 0 011 1v1"/><path d="M9 10h6M9 14h4"/></svg></div><div class="why-card__title">Policy Evidence</div><div class="why-card__text">Health ministries in West Africa need locally-generated, rigorously produced evidence to make financing and service delivery decisions — not models imported from high-income settings.</div></div>
+          <div class="why-card fade-up fade-up-delay-1"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8"/><path d="M12 7l-6 1.5 6-1.5 6 1.5"/><path d="M3 15a3 3 0 006 0l-3-6.5zM15 15a3 3 0 006 0l-3-6.5z"/></svg></div><div class="why-card__title">Equity &amp; Access</div><div class="why-card__text">Catastrophic health expenditure pushes millions of households into poverty. My research quantifies these dynamics so that protection mechanisms can be designed to reach those who need them most.</div></div>
+          <div class="why-card fade-up fade-up-delay-2"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21h13"/><path d="M9 21a6 6 0 006-6"/><path d="M11 5l3.5 3.5-3 3L8 8z"/><path d="M13.5 3.5l2 2"/><path d="M8.5 11.5l3 3"/></svg></div><div class="why-card__title">Rigorous Methods</div><div class="why-card__text">From econometric decomposition to economic evaluation and efficiency analysis, every project applies methods appropriate to the African data environment — building a body of work that can be scrutinised and built upon.</div></div>
         </div>
       </div>
     </section>
@@ -1565,7 +1523,7 @@
         <div class="consulting-services">
 
           <div class="service-card fade-up">
-            <div class="service-card__icon">🌍</div>
+            <div class="service-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 2.6 15.1 0 18M12 3c-2.6 2.9-2.6 15.1 0 18"/></svg></div>
             <div class="service-card__title">SRHR Multi-Country Budget &amp; Expenditure Analysis</div>
             <div class="service-card__org">UNFPA / African Health Economics Association (AfHEA)</div>
             <div class="service-card__desc">Research consulting across South Sudan, Rwanda, DRC, and Madagascar — developing methodological frameworks for SRHR budget tracking, situation analysis, expenditure disaggregation, and policy-relevant reporting, including stakeholder validation workshops.</div>
@@ -1573,7 +1531,7 @@
           </div>
 
           <div class="service-card fade-up fade-up-delay-1">
-            <div class="service-card__icon">📊</div>
+            <div class="service-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><rect x="5" y="11" width="3.5" height="7" rx="1"/><rect x="10.25" y="7" width="3.5" height="11" rx="1"/><rect x="15.5" y="13" width="3.5" height="5" rx="1"/></svg></div>
             <div class="service-card__title">Skills Mismatch Survey</div>
             <div class="service-card__org">Ghana Ministry of Labour &amp; Ghana Statistical Service</div>
             <div class="service-card__desc">Collaborating with Ghana's Ministry of Labour and Ghana Statistical Service to design and implement a national skills mismatch survey — examining gaps between labour market demands and workforce capabilities, with data analysis and policy-facing reporting for employment reform.</div>
@@ -1581,7 +1539,7 @@
           </div>
 
           <div class="service-card fade-up">
-            <div class="service-card__icon">🏥</div>
+            <div class="service-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M12 10v6M9 13h6"/></svg></div>
             <div class="service-card__title">Health Systems Strengthening &amp; Policy Advisory</div>
             <div class="service-card__org">International Health Organizations · Governments</div>
             <div class="service-card__desc">Strategic advisory on health systems strengthening, NCD policy design, and primary healthcare reform for government agencies, development partners, and international health organizations across West Africa.</div>
@@ -1589,7 +1547,7 @@
           </div>
 
           <div class="service-card fade-up fade-up-delay-1">
-            <div class="service-card__icon">📑</div>
+            <div class="service-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg></div>
             <div class="service-card__title">Research Design &amp; Statistical Analysis</div>
             <div class="service-card__org">International Organizations · Academic Institutions</div>
             <div class="service-card__desc">End-to-end research support: study design, survey instrument development, data management and cleaning (GLSS, AHIES, GSPS, CPI, EHCVM datasets), STATA-based econometric analysis, and manuscript preparation for peer-reviewed publication.</div>
@@ -1645,9 +1603,9 @@
           <p style="margin-top:17px">This planned research network is designed to change that — providing a structured community for rigorous, policy-relevant research in health financing, catastrophic health expenditure, equity, and the socioeconomic determinants of health. It is built on the conviction that African health challenges require African researchers, African data, and African solutions.</p>
         </div>
         <div class="community-cards">
-          <div class="community-card fade-up"><div class="community-card__icon">🤝</div><div class="community-card__title">Peer Collaboration</div><div class="community-card__text">Structured co-authorship opportunities, joint research proposals, and collaborative data analysis across institutions in Ghana and Nigeria.</div></div>
-          <div class="community-card fade-up fade-up-delay-1"><div class="community-card__icon">🎓</div><div class="community-card__title">Mentorship &amp; Capacity</div><div class="community-card__text">Research methodology training, grant writing support, and mentorship from established researchers and international collaborators.</div></div>
-          <div class="community-card fade-up fade-up-delay-2"><div class="community-card__icon">📣</div><div class="community-card__title">Policy Amplification</div><div class="community-card__text">Translating research into policy briefs, stakeholder engagement, and conference presentations that connect evidence to decision-makers.</div></div>
+          <div class="community-card fade-up"><div class="community-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13l2.5 2.5a1.6 1.6 0 002.3 0L18 10.5"/><path d="M3 9l4-3 4 3"/><path d="M21 9l-4-3-3.5 2.6"/><path d="M3 9v5l3 3M21 9v5l-3 3"/></svg></div><div class="community-card__title">Peer Collaboration</div><div class="community-card__text">Structured co-authorship opportunities, joint research proposals, and collaborative data analysis across institutions in Ghana and Nigeria.</div></div>
+          <div class="community-card fade-up fade-up-delay-1"><div class="community-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 9L12 5l9.5 4-9.5 4z"/><path d="M6.5 11v4.5c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5V11"/><path d="M21.5 9v5"/></svg></div><div class="community-card__title">Mentorship &amp; Capacity</div><div class="community-card__text">Research methodology training, grant writing support, and mentorship from established researchers and international collaborators.</div></div>
+          <div class="community-card fade-up fade-up-delay-2"><div class="community-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4a1 1 0 001 1h2l7 4V5L7 9H5a1 1 0 00-1 1z"/><path d="M18 9.5a3.5 3.5 0 010 5"/></svg></div><div class="community-card__title">Policy Amplification</div><div class="community-card__text">Translating research into policy briefs, stakeholder engagement, and conference presentations that connect evidence to decision-makers.</div></div>
         </div>
       </div>
     </section>
@@ -1658,12 +1616,12 @@
         <h2 class="section-title">Network Research Priorities</h2>
         <div class="divider"></div>
         <div class="focus-list">
-          <div class="focus-item fade-up"><div class="focus-item__icon">💰</div><div class="focus-item__text"><strong>Health Financing</strong>Resource mobilization, insurance mechanisms, out-of-pocket payments, and fiscal space for health in Ghana and Nigeria.</div></div>
-          <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon">💸</div><div class="focus-item__text"><strong>Catastrophic Health Expenditure</strong>Measurement, drivers, and policy responses to financial hardship from illness across low- and middle-income settings.</div></div>
-          <div class="focus-item fade-up"><div class="focus-item__icon">⚖️</div><div class="focus-item__text"><strong>Health Equity</strong>Inequalities in health access, outcomes, and financing — and the policy levers that can reduce them.</div></div>
-          <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon">📈</div><div class="focus-item__text"><strong>Socioeconomic Determinants of Health</strong>Education, income, employment, housing, and the upstream drivers that shape population health trajectories.</div></div>
-          <div class="focus-item fade-up"><div class="focus-item__icon">🏥</div><div class="focus-item__text"><strong>Primary Healthcare Systems</strong>Service availability, readiness, efficiency, and the organizational factors shaping community-level health delivery.</div></div>
-          <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon">🌍</div><div class="focus-item__text"><strong>Regional &amp; Cross-Country Analysis</strong>Comparative research across West Africa generating regionally-relevant evidence for multilateral health policy.</div></div>
+          <div class="focus-item fade-up"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9.5v7M10 11h3a1.5 1.5 0 010 3h-2a1.5 1.5 0 000 3h3"/></svg></div><div class="focus-item__text"><strong>Health Financing</strong>Resource mobilization, insurance mechanisms, out-of-pocket payments, and fiscal space for health in Ghana and Nigeria.</div></div>
+          <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div><div class="focus-item__text"><strong>Catastrophic Health Expenditure</strong>Measurement, drivers, and policy responses to financial hardship from illness across low- and middle-income settings.</div></div>
+          <div class="focus-item fade-up"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8"/><path d="M12 7l-6 1.5 6-1.5 6 1.5"/><path d="M3 15a3 3 0 006 0l-3-6.5zM15 15a3 3 0 006 0l-3-6.5z"/></svg></div><div class="focus-item__text"><strong>Health Equity</strong>Inequalities in health access, outcomes, and financing — and the policy levers that can reduce them.</div></div>
+          <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3L20 7"/><path d="M20 7h-4M20 7v4"/></svg></div><div class="focus-item__text"><strong>Socioeconomic Determinants of Health</strong>Education, income, employment, housing, and the upstream drivers that shape population health trajectories.</div></div>
+          <div class="focus-item fade-up"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M12 10v6M9 13h6"/></svg></div><div class="focus-item__text"><strong>Primary Healthcare Systems</strong>Service availability, readiness, efficiency, and the organizational factors shaping community-level health delivery.</div></div>
+          <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 2.6 15.1 0 18M12 3c-2.6 2.9-2.6 15.1 0 18"/></svg></div><div class="focus-item__text"><strong>Regional &amp; Cross-Country Analysis</strong>Comparative research across West Africa generating regionally-relevant evidence for multilateral health policy.</div></div>
         </div>
       </div>
     </section>
@@ -1700,18 +1658,18 @@
           <div class="contact-info fade-up">
             <div>
               <span class="eyebrow">Location &amp; Contact</span>
-              <h3 style="font-size:1.3rem; color:var(--navy); margin-bottom:22px; font-family:'Fraunces',serif">Michel Adurayi Amenah</h3>
+              <h3 style="font-size:1.3rem; color:var(--navy); margin-bottom:22px; font-family:'Playfair Display',serif">Michel Adurayi Amenah</h3>
             </div>
             <div class="contact-info-item">
-              <div class="contact-info-item__icon">📍</div>
+              <div class="contact-info-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
               <div><div class="contact-info-item__label">Location</div><div class="contact-info-item__value">Accra, Ghana</div></div>
             </div>
             <div class="contact-info-item">
-              <div class="contact-info-item__icon">📧</div>
+              <div class="contact-info-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></div>
               <div><div class="contact-info-item__label">Email</div><div class="contact-info-item__value">michel.adurayi@gmail.com</div></div>
             </div>
             <div class="contact-info-item">
-              <div class="contact-info-item__icon">🔗</div>
+              <div class="contact-info-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1.2 1.2"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1.2-1.2"/></svg></div>
               <div><div class="contact-info-item__label">LinkedIn</div><div class="contact-info-item__value">Michel Adurayi Amenah</div></div>
             </div>
             <div>
@@ -1719,7 +1677,7 @@
               <div class="contact-affils-list">
                 <div class="contact-affil">Lancaster University — PhD Researcher</div>
                 <div class="contact-affil">IHME — GBD Collaborator</div>
-                <div class="contact-affil">Rewrite to Build Africa — Head of Research &amp; Policy</div>
+                
                 <div class="contact-affil">AfHEA — Member</div>
                 <div class="contact-affil">iHEA — Member, Africa Convenor (ECR SIG)</div>
               </div>
@@ -1765,7 +1723,7 @@
             </form>
             <div class="form-success" id="formSuccess">
               <div class="form-success__icon">&#x2705;</div>
-              <h3 style="font-family:'Fraunces',serif; color:var(--navy); margin-bottom:8px">Message Sent</h3>
+              <h3 style="font-family:'Playfair Display',serif; color:var(--navy); margin-bottom:8px">Message Sent</h3>
               <p style="color:var(--gray-500); font-size:0.9rem">Thank you for reaching out. I'll be in touch shortly.</p>
             </div>
           </div>
@@ -5897,7 +5855,7 @@
           <div class="footer__links">
             <span class="footer__link">Lancaster University</span>
             <span class="footer__link">IHME · GBD</span>
-            <span class="footer__link">Rewrite to Build Africa</span>
+            
             <span class="footer__link">AfHEA · iHEA</span>
           </div>
         </div>
@@ -6112,7 +6070,7 @@
     window.addEventListener('scroll', function() {
       const page = document.getElementById('page-research');
       if (!page || !page.classList.contains('active')) return;
-      const sections = ['published-papers', 'under-review', 'active-research'];
+      const sections = ['published-papers'];
       const links = document.querySelectorAll('.research-subnav__link');
       let current = 0;
       sections.forEach((id, i) => {
