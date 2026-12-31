@@ -99,7 +99,10 @@
     .nav__cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
     .nav__hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
     .nav__hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: var(--transition); }
-    .nav__mobile { display: none; flex-direction: column; gap: 4px; padding: 16px 24px 20px; background: var(--navy); border-top: 1px solid rgba(201,168,76,0.12); }
+    .nav__mobile { display: none; flex-direction: column; gap: 0; padding: 10px 24px 18px; background: var(--teal-deep); border-top: 1px solid rgba(255,255,255,0.12); }
+    .nav__mobile .nav__link { color: #FFFFFF; font-size: 1.12rem; font-weight: 600; padding: 15px 2px; border-bottom: 1px solid rgba(255,255,255,0.10); border-radius: 0; background: none; }
+    .nav__mobile .nav__link:last-child { border-bottom: none; }
+    .nav__mobile .nav__link:hover, .nav__mobile .nav__link.active { color: var(--terracotta-soft); background: none; }
     .nav__mobile.open { display: flex; }
 
     /* PAGE SYSTEM */
@@ -154,8 +157,8 @@
     .about-avatar__label { color: rgba(255,255,255,0.45); font-size:0.802rem; letter-spacing: 0.1em; text-align: center; padding: 0 12px; }
     .about-hero__name { font-size: clamp(1.8rem, 3.5vw, 2.8rem); color: var(--white); margin-bottom: 8px; }
     .about-hero__roles { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 26px; }
-    .about-hero__role { background: rgba(201,168,76,0.14); color: var(--gold); font-size:0.824rem; font-weight: 600; padding: 5px 13px; border-radius: 20px; letter-spacing: 0.05em; }
-    .about-hero__role--primary { background: var(--gold); color: var(--navy); font-size:0.952rem; padding: 6px 18px; }
+    .about-hero__role { background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.22); color: rgba(255,255,255,0.95); font-size:0.92rem; font-weight: 600; padding: 6px 15px; border-radius: 20px; letter-spacing: 0.04em; }
+    .about-hero__role--primary { background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.22); color: rgba(255,255,255,0.95); font-size:0.92rem; padding: 6px 15px; }
     .about-hero__bio { font-size:1.07rem; line-height: 1.82; color: rgba(255,255,255,0.84); }
     .about-hero__bio p + p { margin-top: 16px; }
 
@@ -532,7 +535,7 @@
     .exp-item__org { font-size:0.909rem; color: var(--gold); font-weight: 600; margin-bottom: 14px; }
     .exp-item__bullets { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
     .exp-item__bullets li { font-size:0.931rem; color: var(--gray-700); line-height: 1.65; padding-left: 18px; position: relative; }
-    .exp-item__bullets li::before { content: '—'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+    .exp-item__bullets li::before { content: '•'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
     @media (max-width: 680px) {
       .exp-item { grid-template-columns: 1fr; gap: 8px; }
     }
@@ -618,7 +621,7 @@
             <div class="hero__eyebrow" style="justify-content:center;">Economist</div>
             <h1 class="hero__name" style="text-align:center;">Michel Adurayi <span>Amenah</span></h1>
             <p class="hero__title" style="text-align:center;">Development &amp; Health Economics &nbsp;&middot;&nbsp; PhD Researcher &nbsp;&middot;&nbsp; Lancaster University &nbsp;&middot;&nbsp; Accra, Ghana</p>
-            <p class="hero__tagline" style="text-align:center;">Producing rigorous evidence at the intersection of health systems, equity, and African development — translating research into policy that matters.</p>
+            <p class="hero__tagline" style="text-align:center;">I am an economist in Accra. My research asks what health care and schooling actually cost households across West Africa, who ends up carrying that cost, and what the numbers should change.</p>
             <div class="hero__actions" style="justify-content:center;">
               <button class="btn btn--gold" onclick="showPage('research')">View Research →</button>
               <button class="btn btn--outline" onclick="showPage('about')">About Michel</button>
@@ -627,8 +630,8 @@
           <div class="hero__card fade-up fade-up-delay-2">
             <div class="hero__card-title">Affiliations &amp; Roles</div>
             <div class="hero__affils">
-              <div class="hero__affil"><div class="hero__affil-text"><strong>GBD Collaborator — IHME</strong>Global Burden of Disease, Institute for Health Metrics and Evaluation</div></div>
-              <div class="hero__affil"><div class="hero__affil-text"><strong>PhD Scholar — Lancaster University</strong>NIHR Global Research Centre for NCD Control in West Africa</div></div>
+              <div class="hero__affil"><div class="hero__affil-text"><strong>GBD Collaborator, IHME</strong>Global Burden of Disease, Institute for Health Metrics and Evaluation</div></div>
+              <div class="hero__affil"><div class="hero__affil-text"><strong>PhD Scholar, Lancaster University</strong>NIHR Global Research Centre for NCD Control in West Africa</div></div>
               
               <div class="hero__affil"><div class="hero__affil-text"><strong>Health Economist</strong>Ghana College of Physicians &amp; Surgeons · STOP-NCD West Africa</div></div>
             </div>
@@ -653,8 +656,8 @@
             <span class="eyebrow">Who I Am</span>
             <h2 class="section-title">Researcher. Practitioner. Advocate.</h2>
             <div class="divider"></div>
-            <p>I am an economist — specialising in development and health economics — based in Accra, Ghana, with deep expertise in health systems strengthening, health financing, and implementation research across Sub-Saharan Africa.</p>
-            <p style="margin-top:17px">My work sits at the intersection of rigorous quantitative analysis and real-world policy application — spanning non-communicable diseases, adolescent and school health, catastrophic health expenditure, education financing, and financial inclusion.</p>
+            <p>I am an economist specialising in development and health economics, based in Accra, Ghana, with deep expertise in health systems strengthening, health financing, and implementation research across Sub-Saharan Africa.</p>
+            <p style="margin-top:17px">My work sits at the intersection of rigorous quantitative analysis and real-world policy application, spanning non-communicable diseases, adolescent and school health, catastrophic health expenditure, education financing, and financial inclusion.</p>
             <p style="margin-top:17px">I bring together academia, international organizations, and frontline practitioners to translate evidence into change that endures.</p>
             <div style="margin-top:30px"><button class="btn btn--outline-dark" onclick="showPage('about')">Full Biography →</button></div>
           </div>
@@ -672,7 +675,7 @@
       <div class="container">
         <div class="impact-banner__inner fade-up">
           <div class="impact-banner__label">Why This Work Matters</div>
-          <div class="impact-banner__text">Health systems in Sub-Saharan Africa face mounting pressure from non-communicable diseases, fragmented financing, and inequitable access. My research generates the evidence base that policymakers, international organizations, and health ministries need to build systems that are equitable, efficient, and built for the African context — not borrowed from elsewhere.</div>
+          <div class="impact-banner__text">Health systems in Sub-Saharan Africa face mounting pressure from non-communicable diseases, fragmented financing, and inequitable access. My research generates the evidence base that policymakers, international organizations, and health ministries need to build systems that are equitable, efficient, and built for the African context, not borrowed from elsewhere.</div>
         </div>
       </div>
     </section>
@@ -707,11 +710,11 @@
               <span class="about-hero__role">Policy Advocate</span>
             </div>
             <div class="about-hero__bio">
-              <p>I am an economist — specialising in development and health economics — based in Accra, Ghana. My work is rooted in a conviction that rigorous evidence, when connected to the right people and institutions, can meaningfully reshape how African societies address disease, inequality, and underdevelopment.</p>
-              <p>Currently pursuing a PhD in Health Economics and Policy at Lancaster University under a full NIHR scholarship, I focus on primary healthcare, non-communicable diseases, and service delivery across West Africa. My research draws on quantitative methods — econometrics, health technology assessment, and efficiency analysis — applied to questions that matter for African governments and communities.</p>
+              <p>I am an economist specialising in development and health economics, based in Accra, Ghana. My work is rooted in a conviction that rigorous evidence, when connected to the right people and institutions, can meaningfully reshape how African societies address disease, inequality, and underdevelopment.</p>
+              <p>Currently pursuing a PhD in Health Economics and Policy at Lancaster University under a full NIHR scholarship, I focus on primary healthcare, non-communicable diseases, and service delivery across West Africa. My research draws on quantitative methods such as econometrics, health technology assessment and efficiency analysis, applied to questions that matter for African governments and communities.</p>
               <p>I am a collaborator with the Global Burden of Disease (GBD) project at the Institute for Health Metrics and Evaluation (IHME), one of the world's leading global health research bodies. This collaboration grounds my work in the highest standards of global health measurement and accountability.</p>
               <p>Beyond research, I contribute to policy dialogue on climate change, environmental governance and sustainable food systems across West Africa.</p>
-              <p>I also have a commitment to academic teaching and mentorship. As a Teaching Assistant at GIMPA, I supported master&rsquo;s students in econometrics and managerial economics — helping build the quantitative foundations of the next generation of African economists.</p>
+              <p>I also have a commitment to academic teaching and mentorship. As a Teaching Assistant at GIMPA, I supported master&rsquo;s students in econometrics and managerial economics, helping build the quantitative foundations of the next generation of African economists.</p>
               <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;">
                 <a href="Michel_Amenah_CV.pdf" download="Michel_Adurayi_Amenah_CV.pdf" class="btn btn--gold" style="text-decoration:none;"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M8 11l4 4 4-4"/><path d="M4 19h16"/></svg> Download CV</a>
                 <button class="btn btn--outline-dark" onclick="showPage('experience')" style="color:var(--white);border-color:rgba(255,255,255,0.4);">View Full Experience →</button>
@@ -763,7 +766,7 @@
 
           <div class="affil-card fade-up">
             <div class="affil-card__icon"><img class="org-logo" src="photos/logo-ihme.png" alt="IHME" loading="lazy" onerror="this.closest('.affil-card__icon').classList.add('is-empty');this.remove();"></div>
-            <div class="affil-card__org">IHME — Global Burden of Disease</div>
+            <div class="affil-card__org">IHME, Global Burden of Disease</div>
             <div class="affil-card__role">GBD Collaborator. Contributing to the world's most comprehensive global health research effort, covering disease burden across 200+ countries and territories.</div>
           </div>
 
@@ -778,12 +781,12 @@
           <div class="affil-card fade-up fade-up-delay-3">
             <div class="affil-card__icon"></div>
             <div class="affil-card__org">Ghana College of Physicians &amp; Surgeons</div>
-            <div class="affil-card__role">Health Economist &amp; Quantitative Researcher. STOP-NCD West Africa Project &mdash; economic evaluation and efficiency analysis of NCD interventions.</div>
+            <div class="affil-card__role">Health Economist &amp; Quantitative Researcher. STOP-NCD West Africa Project: economic evaluation and efficiency analysis of NCD interventions.</div>
           </div>
 
           <div class="affil-card fade-up">
             <div class="affil-card__icon"></div>
-            <div class="affil-card__org">iHEA — International Health Economics Association</div>
+            <div class="affil-card__org">iHEA, International Health Economics Association</div>
             <div class="affil-card__role">Africa Co-Convenor, Early Career Researchers Special Interest Group. Representing African early-career health economists in the global iHEA community.</div>
           </div>
 
@@ -822,7 +825,7 @@
 
           <div class="affil-card fade-up">
             <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 01-10 0V4z"/><path d="M7 6H4.5a2.5 2.5 0 005 .5M17 6h2.5a2.5 2.5 0 01-5 .5"/><path d="M12 14v4M9 20h6"/></svg></div>
-            <div class="affil-card__org">iHEA — Early Career Researchers SIG</div>
+            <div class="affil-card__org">iHEA, Early Career Researchers SIG</div>
             <div class="affil-card__role">Africa Co-Convenor, International Health Economics Association Early Career Researchers Special Interest Group. Representing African early-career health economists in the global iHEA community.</div>
           </div>
 
@@ -834,14 +837,14 @@
 
           <div class="affil-card fade-up fade-up-delay-2">
             <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 17h5M10 20h4"/><path d="M12 3a6 6 0 00-3.5 10.9c.5.4.8 1 .9 1.6h5.2c.1-.6.4-1.2.9-1.6A6 6 0 0012 3z"/></svg></div>
-            <div class="affil-card__org">ALX Africa — Data Analytics Program</div>
+            <div class="affil-card__org">ALX Africa, Data Analytics Program</div>
             <div class="affil-card__role">Fellow, ALX Africa Data Analytics Program. Advanced training in data analytics, applied to health and development economics research contexts.</div>
           </div>
 
           <div class="affil-card fade-up">
             <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v15a3 3 0 01-3 3H6a3 3 0 003-3V3z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg></div>
             <div class="affil-card__org">Certificate: Advocacy for Evidence-Informed Policy Making</div>
-            <div class="affil-card__role">Formal training in translating research evidence into actionable policy advocacy — bridging the gap between academic findings and real-world decision-making in health and development.</div>
+            <div class="affil-card__role">Formal training in translating research evidence into actionable policy advocacy, bridging the gap between academic findings and real-world decision-making in health and development.</div>
           </div>
 
         </div>
@@ -853,7 +856,7 @@
         <div class="divider"></div>
         <div class="about-areas">
           <div class="area-card fade-up"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M12 10v6M9 13h6"/></svg></div><div class="area-card__title">Health Economics</div><div class="area-card__desc">Specialising in health systems strengthening, health financing mechanisms, catastrophic health expenditure, NCD burden analysis, and primary healthcare efficiency across Sub-Saharan Africa. Experienced in economic evaluation, cost-effectiveness analysis, and service availability assessments.</div></div>
-          <div class="area-card fade-up fade-up-delay-1"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3L20 7"/><path d="M20 7h-4M20 7v4"/></svg></div><div class="area-card__title">Development Economics</div><div class="area-card__desc">Applying advanced econometric methods — difference-in-differences, RIF decomposition, multidimensional PCA, and DEA — to consumption inequality, financial inclusion, energy poverty, human capital, and socioeconomic determinants of health in low- and middle-income countries.</div></div>
+          <div class="area-card fade-up fade-up-delay-1"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3L20 7"/><path d="M20 7h-4M20 7v4"/></svg></div><div class="area-card__title">Development Economics</div><div class="area-card__desc">Applying advanced econometric methods such as difference-in-differences, RIF decomposition, multidimensional PCA and DEA to consumption inequality, financial inclusion, energy poverty, human capital, and socioeconomic determinants of health in low- and middle-income countries.</div></div>
           <div class="area-card fade-up fade-up-delay-2"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8.5L12 4.5l9.5 4L12 12.5z"/><path d="M6.5 10.5V15c0 1.4 2.5 2.5 5.5 2.5s5.5-1.1 5.5-2.5v-4.5"/><path d="M21.5 8.5v5"/></svg></div><div class="area-card__title">Education &amp; Health Economics</div><div class="area-card__desc">Working at the intersection of schooling and health: school health policy and service readiness, adolescent wellbeing across West Africa, and the cost of education to households. Current research examines what Ghanaian families actually spend to keep children in school, and what that spending displaces.</div></div>
           <div class="area-card fade-up fade-up-delay-3"><div class="area-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="15" cy="18" r="2.2"/></svg></div><div class="area-card__title">Policy Translation</div><div class="area-card__desc">Turning evidence into decisions through multi-stakeholder facilitation, budget and expenditure analysis, and advisory work with ministries, UN agencies and professional colleges. Includes environmental policy engagement on carbon pricing pathways and sustainable food systems.</div></div>
         </div>
@@ -893,7 +896,7 @@
             <div class="gallery-item__img-wrap">
               <img src="photos/lancaster_nihr.jpeg" alt="Lancaster University, NIHR">
             </div>
-            <div class="gallery-item__caption"><strong>Lancaster University &mdash; NIHR</strong><span>Lancaster, United Kingdom</span></div>
+            <div class="gallery-item__caption"><strong>Lancaster University, NIHR</strong><span>Lancaster, United Kingdom</span></div>
           </div>
 
           <div class="gallery-item fade-up fade-up-delay-1">
@@ -907,7 +910,7 @@
             <div class="gallery-item__img-wrap">
               <img src="photos/field_work_ghana.jpeg" alt="Field work, Ghana">
             </div>
-            <div class="gallery-item__caption"><strong>Community Health Field Work</strong><span>Ghana &mdash; Primary Care Research</span></div>
+            <div class="gallery-item__caption"><strong>Community Health Field Work</strong><span>Ghana, Primary Care Research</span></div>
           </div>
 
           <div class="gallery-item fade-up">
@@ -921,7 +924,7 @@
             <div class="gallery-item__img-wrap">
               <img src="photos/field_trip_2.jpeg" alt="Field trip">
             </div>
-            <div class="gallery-item__caption"><strong>Research in the Field</strong><span>West Africa &mdash; Health Systems Fieldwork</span></div>
+            <div class="gallery-item__caption"><strong>Research in the Field</strong><span>West Africa, Health Systems Fieldwork</span></div>
           </div>
 
         </div>
@@ -936,7 +939,7 @@
         <div class="advocacy-block fade-up">
           <div class="advocacy-block__label">Environmental Integrity &amp; Anti-Galamsey Advocacy</div>
           <div class="advocacy-block__text">
-            <p>Ghana's illegal artisanal mining crisis — known locally as <em>galamsey</em> — represents one of the most urgent environmental and public health challenges facing the country. Illegal mining pollutes water bodies, degrades arable land, and devastates communities that depend on natural resources for their livelihoods and health.</p>
+            <p>Ghana's illegal artisanal mining crisis, known locally as <em>galamsey</em>, represents one of the most urgent environmental and public health challenges facing the country. Illegal mining pollutes water bodies, degrades arable land, and devastates communities that depend on natural resources for their livelihoods and health.</p>
             <p>I advocate for evidence-based environmental governance, accountability in extractive industries, and policies that protect Ghana's ecological heritage while creating sustainable economic pathways. This work connects my research on environmental sustainability to frontline advocacy and community engagement.</p>
           </div>
         </div>
@@ -951,7 +954,7 @@
         <div class="fade-up">
           <span class="eyebrow" style="color:var(--gold-light)">Professional Journey</span>
           <h1 class="section-title" style="color:var(--white);margin-bottom:18px">Work Experience</h1>
-          <p style="color:rgba(255,255,255,0.78);font-size:1rem;line-height:1.75;max-width:680px;">A track record spanning health economics research, quantitative analysis, international consulting, and policy development — across Ghana, West Africa, and global collaborations.</p>
+          <p style="color:rgba(255,255,255,0.78);font-size:1rem;line-height:1.75;max-width:680px;">A track record spanning health economics research, quantitative analysis, international consulting, and policy development across Ghana, West Africa, and global collaborations.</p>
           <div style="margin-top:28px;">
             <a href="Michel_Amenah_CV.pdf" download="Michel_Adurayi_Amenah_CV.pdf" class="btn btn--gold" style="text-decoration:none;"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M8 11l4 4 4-4"/><path d="M4 19h16"/></svg> Download Full CV</a>
           </div>
@@ -1026,7 +1029,7 @@
             </div>
             <div>
               <div class="exp-item__title">Lead Facilitator / Consultant</div>
-              <div class="exp-item__org">HERALD &mdash; Health Educated and Responsible Adolescent Initiative</div>
+              <div class="exp-item__org">HERALD: Health Educated and Responsible Adolescent Initiative</div>
               <ul class="exp-item__bullets">
                 <li>Lead facilitator for HERALD, a national policy initiative commissioned by UNFPA and the Ministry of Education to coordinate adolescent health and wellbeing work across sectors.</li>
                 <li>Shaping a single policy direction that brings together education, health and social protection actors currently working on adolescent issues in parallel.</li>
@@ -1043,7 +1046,7 @@
             </div>
             <div>
               <div class="exp-item__title">Data and Field Operations Lead</div>
-              <div class="exp-item__org">Nationwide Governance Survey &mdash; Konrad-Adenauer-Stiftung (KAS)</div>
+              <div class="exp-item__org">Nationwide Governance Survey, Konrad-Adenauer-Stiftung (KAS)</div>
               <ul class="exp-item__bullets">
                 <li>Led data collection and field operations for a nationwide survey on governance, managing the enumerator team and day-to-day field coordination.</li>
                 <li>Ran daily data quality checks during fieldwork, resolving inconsistencies before they entered the dataset.</li>
@@ -1092,7 +1095,7 @@
             </div>
             <div>
               <div class="exp-item__title">Research Consultant</div>
-              <div class="exp-item__org">UNFPA SRHR Budget and Expenditure Analysis &mdash; African Health Economics Association</div>
+              <div class="exp-item__org">UNFPA SRHR Budget and Expenditure Analysis, African Health Economics Association</div>
               <ul class="exp-item__bullets">
                 <li>Developed tools and methodologies for SRHR budget and expenditure analysis in Rwanda and South Sudan, conducting situation analyses and desk reviews.</li>
                 <li>Collaborated with UNFPA country teams and local consultants to collect, analyse, and disaggregate data, producing comprehensive insights and actionable recommendations.</li>
@@ -1110,7 +1113,7 @@
             </div>
             <div>
               <div class="exp-item__title">Health Economist / Quantitative Researcher</div>
-              <div class="exp-item__org">STOP-NCD in West Africa Project &mdash; Ghana College of Physicians and Surgeons, Accra</div>
+              <div class="exp-item__org">STOP-NCD in West Africa Project, Ghana College of Physicians and Surgeons, Accra</div>
               <ul class="exp-item__bullets">
                 <li>Conducting economic evaluations and efficiency analyses of co-produced interventions under the STOP-NCD project, supporting Work Package 3 and Policy Theme 3.</li>
                 <li>Collaborating with multidisciplinary teams to assess the effectiveness of interventions aimed at improving NCD management across West Africa.</li>
@@ -1128,7 +1131,7 @@
             </div>
             <div>
               <div class="exp-item__title">Assistant to Lead-Consultant</div>
-              <div class="exp-item__org">School Health Policy in Ghana &mdash; WHO / UNICEF</div>
+              <div class="exp-item__org">School Health Policy in Ghana, WHO / UNICEF</div>
               <ul class="exp-item__bullets">
                 <li>Assisting in reviewing the existing school health policy by engaging with diverse stakeholders and technical groups across Ghana.</li>
                 <li>Traveling with the lead consultant to various parts of Ghana to meet stakeholders who inform the policy.</li>
@@ -1146,7 +1149,7 @@
             </div>
             <div>
               <div class="exp-item__title">Junior Investigator</div>
-              <div class="exp-item__org">Water and Sweetened Beverage Purchasing Decisions &mdash; University of Ghana, Accra</div>
+              <div class="exp-item__org">Water and Sweetened Beverage Purchasing Decisions, University of Ghana, Accra</div>
               <ul class="exp-item__bullets">
                 <li>Analysed Consumer Price Index data using a Difference-in-Differences approach to assess the impact of sugar-sweetened beverage taxes on prices and consumption patterns.</li>
                 <li>Evaluated purchasing behaviours among low-income households in peri-urban Accra, focusing on pre- and post-SSB tax implementation changes.</li>
@@ -1164,7 +1167,7 @@
             </div>
             <div>
               <div class="exp-item__title">Research Assistant</div>
-              <div class="exp-item__org">Competition and Entry in Digital Financial Markets (RCT) &mdash; University of California, Berkeley</div>
+              <div class="exp-item__org">Competition and Entry in Digital Financial Markets (RCT), University of California, Berkeley</div>
               <ul class="exp-item__bullets">
                 <li>Collaborated with the Principal Investigator and key stakeholders including the Ghana Statistical Service, MTN M-Money, and G-Money to design and implement a study on digital financial markets in Ghana&rsquo;s Eastern region.</li>
                 <li>Contributed to the development of research instruments and protocols tailored to the study population&rsquo;s specific characteristics.</li>
@@ -1180,7 +1183,7 @@
             </div>
             <div>
               <div class="exp-item__title">Data Manager / Quantitative Researcher</div>
-              <div class="exp-item__org">Adolescent Reproductive and Mental Health Care in West Africa &mdash; Ghana College of Physicians and Surgeons, Accra</div>
+              <div class="exp-item__org">Adolescent Reproductive and Mental Health Care in West Africa, Ghana College of Physicians and Surgeons, Accra</div>
               <ul class="exp-item__bullets">
                 <li>Designed and managed a comprehensive database system to store and analyse research data from Ghana, Niger, and Burkina Faso.</li>
                 <li>Led data collection activities including developing instruments and protocols and coordinating with stakeholders to enhance research outcomes.</li>
@@ -1197,7 +1200,7 @@
             </div>
             <div>
               <div class="exp-item__title">Teaching / Research Assistant</div>
-              <div class="exp-item__org">Department of Economics &mdash; Ghana Institute of Management and Public Administration, Accra</div>
+              <div class="exp-item__org">Department of Economics, Ghana Institute of Management and Public Administration, Accra</div>
               <ul class="exp-item__bullets">
                 <li>Organised and conducted practical STATA sessions for Econometrics classes for students in MSc Economic Policy, MSc Financial Economics, and MPhil Economics.</li>
                 <li>Facilitated tutorials for Managerial Economics (MBA) courses, fostering students&rsquo; understanding of key economic principles and decision-making processes.</li>
@@ -1213,7 +1216,7 @@
             </div>
             <div>
               <div class="exp-item__title">Research Assistant</div>
-              <div class="exp-item__org">Ghana Peri-Urban Vegetables Value Chain Project &mdash; Ghana Institute of Management and Public Administration, Accra</div>
+              <div class="exp-item__org">Ghana Peri-Urban Vegetables Value Chain Project, Ghana Institute of Management and Public Administration, Accra</div>
               <ul class="exp-item__bullets">
                 <li>Contributed to data collection and analysis for an implementation completion report on a US$2.85 million JSDF grant to the Government of Ghana.</li>
                 <li>Oversaw and coordinated field implementation activities, ensuring timely execution and adherence to project guidelines.</li>
@@ -1241,8 +1244,8 @@
               <span class="exp-item__org-tag">GIMPA</span>
             </div>
             <div>
-              <div class="exp-item__title">Teaching Assistant &mdash; Econometrics I &amp; II</div>
-              <div class="exp-item__org">MSc Economic Policy &middot; MSc Financial Economics &middot; MPhil Economics &mdash; GIMPA</div>
+              <div class="exp-item__title">Teaching Assistant, Econometrics I &amp; II</div>
+              <div class="exp-item__org">MSc Economic Policy &middot; MSc Financial Economics &middot; MPhil Economics, GIMPA</div>
               <ul class="exp-item__bullets">
                 <li>Assisted in delivering practical STATA-based tutorial sessions, supporting students in applying econometric methods including regression analysis, panel data, instrumental variables, and time-series techniques.</li>
                 <li>Provided individual guidance to students working through problem sets and research assignments, helping build their analytical confidence and data handling skills.</li>
@@ -1256,8 +1259,8 @@
               <span class="exp-item__org-tag">GIMPA</span>
             </div>
             <div>
-              <div class="exp-item__title">Teaching Assistant &mdash; Managerial Economics</div>
-              <div class="exp-item__org">MBA Programme &mdash; GIMPA</div>
+              <div class="exp-item__title">Teaching Assistant, Managerial Economics</div>
+              <div class="exp-item__org">MBA Programme, GIMPA</div>
               <ul class="exp-item__bullets">
                 <li>Assisted in facilitating tutorials for the Managerial Economics module, supporting MBA students through demand analysis, cost theory, market structures, and economic decision-making frameworks.</li>
                 <li>Helped students apply economic reasoning to business and policy problems, strengthening their analytical and modelling skills for management contexts.</li>
@@ -1277,10 +1280,10 @@
         <div class="fade-up">
           <span class="eyebrow" style="color:var(--gold-light)">Research</span>
           <h1 class="section-title" style="color:var(--white); margin-bottom:18px">Research Portfolio</h1>
-          <p class="research-hero__intro">My research agenda addresses some of the most pressing challenges in African health systems and development — producing evidence designed to inform policy, resource allocation, and service delivery reform across West Africa and beyond.</p>
+          <p class="research-hero__intro">My research agenda addresses some of the most pressing challenges in African health systems and development, producing evidence designed to inform policy, resource allocation, and service delivery reform across West Africa and beyond.</p>
           <div class="research-hero__gbd">
             <div class="research-hero__gbd-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 2.6 15.1 0 18M12 3c-2.6 2.9-2.6 15.1 0 18"/></svg></div>
-            <div class="research-hero__gbd-text"><strong>GBD Collaborator — Institute for Health Metrics and Evaluation (IHME)</strong>Contributing to the Global Burden of Disease study: the world's most comprehensive systematic analysis of disease burden and risk factors across 200+ countries. The 2023 cardiovascular disease paper has accumulated 225+ citations.</div>
+            <div class="research-hero__gbd-text"><strong>GBD Collaborator, Institute for Health Metrics and Evaluation (IHME)</strong>Contributing to the Global Burden of Disease study: the world's most comprehensive systematic analysis of disease burden and risk factors across 200+ countries. The 2023 cardiovascular disease paper has accumulated 225+ citations.</div>
           </div>
         </div>
       </div>
@@ -1311,11 +1314,11 @@
           <!-- Flagship: GBD CVD 2023, JACC 2025, 225 citations -->
           <div class="research-card research-card--flagship fade-up" data-status="Published" style="border-left-color:var(--gold); background:linear-gradient(135deg, rgba(201,168,76,0.06) 0%, rgba(255,255,255,1) 60%);">
             <div class="research-card__header">
-              <div class="research-card__title">Global Burden of Cardiovascular Diseases and Risk Factors — GBD 2023</div>
+              <div class="research-card__title">Global Burden of Cardiovascular Diseases and Risk Factors, GBD 2023</div>
               <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Journal of the American College of Cardiology (JACC), 2025 · GBD 2023 Heart Disease Collaborators (incl. Amenah MA)</div>
-            <div class="research-card__desc">Comprehensive global analysis of cardiovascular disease burden and risk factors across 204 countries and territories. A landmark GBD 2023 output representing the collective work of the IHME Global Burden of Disease collaboration — one of the most-cited health research outputs of 2025.</div>
+            <div class="research-card__desc">Comprehensive global analysis of cardiovascular disease burden and risk factors across 204 countries and territories. A landmark GBD 2023 output representing the collective work of the IHME Global Burden of Disease collaboration, and one of the most-cited health research outputs of 2025.</div>
             <div class="research-card__footer">
               <div class="research-card__topics"><span class="topic-tag">Cardiovascular Disease</span><span class="topic-tag">GBD</span><span class="topic-tag">Global Health</span><span class="topic-tag">IHME</span></div>
               <a class="research-card__link" href="https://doi.org/10.1016/j.jacc.2025.08.015" target="_blank" rel="noopener">View &rarr;</a>
@@ -1483,7 +1486,7 @@
               <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Reproductive Health, 2025 · Amenah MA et al.</div>
-            <div class="research-card__desc">Assessment of service availability and readiness for sexual and reproductive health and rights services across primary healthcare facilities in Ghana — benchmarking against WHO SARA standards and identifying critical gaps.</div>
+            <div class="research-card__desc">Assessment of service availability and readiness for sexual and reproductive health and rights services across primary healthcare facilities in Ghana, benchmarking against WHO SARA standards and identifying critical gaps.</div>
             <div class="research-card__footer">
               <div class="research-card__topics"><span class="topic-tag">SRHR</span><span class="topic-tag">Service Readiness</span><span class="topic-tag">Primary Healthcare</span></div>
               <a class="research-card__link" href="https://doi.org/10.1186/s12978-025-01955-w" target="_blank" rel="noopener noreferrer">View →</a>
@@ -1553,7 +1556,7 @@
               <div class="research-card__badges"><span class="tag tag--published">Published</span></div>
             </div>
             <div class="research-card__meta">Health Science Reports, 2026 · Amenah MA et al.</div>
-            <div class="research-card__desc">Estimating the direct and indirect economic burden of Type 2 diabetes mellitus on patients, households, and health systems in Ghana — providing the evidence base for cost-effective intervention prioritization and health insurance design.</div>
+            <div class="research-card__desc">Estimating the direct and indirect economic burden of Type 2 diabetes mellitus on patients, households, and health systems in Ghana, providing the evidence base for cost-effective intervention prioritization and health insurance design.</div>
             <div class="research-card__footer">
               <div class="research-card__topics"><span class="topic-tag">Diabetes</span><span class="topic-tag">Economic Burden</span><span class="topic-tag">NCDs</span></div>
               <a class="research-card__link" href="https://doi.org/10.1002/hsr2.72417" target="_blank" rel="noopener noreferrer">View →</a>
@@ -1599,9 +1602,9 @@
         <h2 class="section-title">Why This Work Matters</h2>
         <div class="divider"></div>
         <div class="why-grid">
-          <div class="why-card fade-up"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4V3a1 1 0 011-1h3a1 1 0 011 1v1"/><path d="M9 10h6M9 14h4"/></svg></div><div class="why-card__title">Policy Evidence</div><div class="why-card__text">Health ministries in West Africa need locally-generated, rigorously produced evidence to make financing and service delivery decisions — not models imported from high-income settings.</div></div>
+          <div class="why-card fade-up"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.5 4V3a1 1 0 011-1h3a1 1 0 011 1v1"/><path d="M9 10h6M9 14h4"/></svg></div><div class="why-card__title">Policy Evidence</div><div class="why-card__text">Health ministries in West Africa need locally-generated, rigorously produced evidence to make financing and service delivery decisions, not models imported from high-income settings.</div></div>
           <div class="why-card fade-up fade-up-delay-1"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8"/><path d="M12 7l-6 1.5 6-1.5 6 1.5"/><path d="M3 15a3 3 0 006 0l-3-6.5zM15 15a3 3 0 006 0l-3-6.5z"/></svg></div><div class="why-card__title">Equity &amp; Access</div><div class="why-card__text">Catastrophic health expenditure pushes millions of households into poverty. My research quantifies these dynamics so that protection mechanisms can be designed to reach those who need them most.</div></div>
-          <div class="why-card fade-up fade-up-delay-2"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21h13"/><path d="M9 21a6 6 0 006-6"/><path d="M11 5l3.5 3.5-3 3L8 8z"/><path d="M13.5 3.5l2 2"/><path d="M8.5 11.5l3 3"/></svg></div><div class="why-card__title">Rigorous Methods</div><div class="why-card__text">From econometric decomposition to economic evaluation and efficiency analysis, every project applies methods appropriate to the African data environment — building a body of work that can be scrutinised and built upon.</div></div>
+          <div class="why-card fade-up fade-up-delay-2"><div class="why-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21h13"/><path d="M9 21a6 6 0 006-6"/><path d="M11 5l3.5 3.5-3 3L8 8z"/><path d="M13.5 3.5l2 2"/><path d="M8.5 11.5l3 3"/></svg></div><div class="why-card__title">Rigorous Methods</div><div class="why-card__text">From econometric decomposition to economic evaluation and efficiency analysis, every project applies methods appropriate to the African data environment, building a body of work that can be scrutinised and built upon.</div></div>
         </div>
       </div>
     </section>
@@ -1630,7 +1633,7 @@
             <div class="service-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 2.6 15.1 0 18M12 3c-2.6 2.9-2.6 15.1 0 18"/></svg></div>
             <div class="service-card__title">SRHR Multi-Country Budget &amp; Expenditure Analysis</div>
             <div class="service-card__org">UNFPA / African Health Economics Association (AfHEA)</div>
-            <div class="service-card__desc">Research consulting across South Sudan, Rwanda, DRC, and Madagascar — developing methodological frameworks for SRHR budget tracking, situation analysis, expenditure disaggregation, and policy-relevant reporting, including stakeholder validation workshops.</div>
+            <div class="service-card__desc">Research consulting across South Sudan, Rwanda, DRC and Madagascar, developing methodological frameworks for SRHR budget tracking, situation analysis, expenditure disaggregation, and policy-relevant reporting, including stakeholder validation workshops.</div>
             <div class="service-card__tags"><span class="service-tag">SRHR</span><span class="service-tag">Budget Analysis</span><span class="service-tag">UNFPA</span><span class="service-tag">Multi-country</span></div>
           </div>
 
@@ -1638,7 +1641,7 @@
             <div class="service-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><rect x="5" y="11" width="3.5" height="7" rx="1"/><rect x="10.25" y="7" width="3.5" height="11" rx="1"/><rect x="15.5" y="13" width="3.5" height="5" rx="1"/></svg></div>
             <div class="service-card__title">Skills Mismatch Survey</div>
             <div class="service-card__org">Ghana Ministry of Labour &amp; Ghana Statistical Service</div>
-            <div class="service-card__desc">Collaborating with Ghana's Ministry of Labour and Ghana Statistical Service to design and implement a national skills mismatch survey — examining gaps between labour market demands and workforce capabilities, with data analysis and policy-facing reporting for employment reform.</div>
+            <div class="service-card__desc">Collaborating with Ghana's Ministry of Labour and Ghana Statistical Service to design and implement a national skills mismatch survey, examining gaps between labour market demands and workforce capabilities, with data analysis and policy-facing reporting for employment reform.</div>
             <div class="service-card__tags"><span class="service-tag">Labour Market</span><span class="service-tag">Survey Design</span><span class="service-tag">Government</span></div>
           </div>
 
@@ -1692,7 +1695,7 @@
         <div class="fade-up" style="max-width:700px">
           <span class="eyebrow" style="color:var(--gold-light)">Community</span>
           <h1 class="section-title" style="color:var(--white); margin-bottom:18px">Building the Next Generation of African Health Economists</h1>
-          <p style="font-size:1.02rem; color:rgba(255,255,255,0.88); line-height:1.78;">I am building an early-career research network for Ghanaian and Nigerian researchers working at the frontiers of health financing, equity, and development economics — a community designed to accelerate impact and foster collaborative science.</p>
+          <p style="font-size:1.02rem; color:rgba(255,255,255,0.88); line-height:1.78;">I am building an early-career research network for Ghanaian and Nigerian researchers working at the frontiers of health financing, equity, and development economics, a community designed to accelerate impact and foster collaborative science.</p>
         </div>
       </div>
     </section>
@@ -1704,7 +1707,7 @@
         <div class="divider"></div>
         <div style="max-width:740px; margin-bottom:52px" class="fade-up">
           <p>Despite the growing body of African health economics research, early-career researchers in Ghana, Nigeria, and across Sub-Saharan Africa often face structural barriers to collaboration, mentorship, funding access, and publication. The networks and resources that accelerate careers in high-income settings are simply not equally available.</p>
-          <p style="margin-top:17px">This planned research network is designed to change that — providing a structured community for rigorous, policy-relevant research in health financing, catastrophic health expenditure, equity, and the socioeconomic determinants of health. It is built on the conviction that African health challenges require African researchers, African data, and African solutions.</p>
+          <p style="margin-top:17px">This planned research network is designed to change that by providing a structured community for rigorous, policy-relevant research in health financing, catastrophic health expenditure, equity, and the socioeconomic determinants of health. It is built on the conviction that African health challenges require African researchers, African data, and African solutions.</p>
         </div>
         <div class="community-cards">
           <div class="community-card fade-up"><div class="community-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13l2.5 2.5a1.6 1.6 0 002.3 0L18 10.5"/><path d="M3 9l4-3 4 3"/><path d="M21 9l-4-3-3.5 2.6"/><path d="M3 9v5l3 3M21 9v5l-3 3"/></svg></div><div class="community-card__title">Peer Collaboration</div><div class="community-card__text">Structured co-authorship opportunities, joint research proposals, and collaborative data analysis across institutions in Ghana and Nigeria.</div></div>
@@ -1722,7 +1725,7 @@
         <div class="focus-list">
           <div class="focus-item fade-up"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9.5v7M10 11h3a1.5 1.5 0 010 3h-2a1.5 1.5 0 000 3h3"/></svg></div><div class="focus-item__text"><strong>Health Financing</strong>Resource mobilization, insurance mechanisms, out-of-pocket payments, and fiscal space for health in Ghana and Nigeria.</div></div>
           <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div><div class="focus-item__text"><strong>Catastrophic Health Expenditure</strong>Measurement, drivers, and policy responses to financial hardship from illness across low- and middle-income settings.</div></div>
-          <div class="focus-item fade-up"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8"/><path d="M12 7l-6 1.5 6-1.5 6 1.5"/><path d="M3 15a3 3 0 006 0l-3-6.5zM15 15a3 3 0 006 0l-3-6.5z"/></svg></div><div class="focus-item__text"><strong>Health Equity</strong>Inequalities in health access, outcomes, and financing — and the policy levers that can reduce them.</div></div>
+          <div class="focus-item fade-up"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8"/><path d="M12 7l-6 1.5 6-1.5 6 1.5"/><path d="M3 15a3 3 0 006 0l-3-6.5zM15 15a3 3 0 006 0l-3-6.5z"/></svg></div><div class="focus-item__text"><strong>Health Equity</strong>Inequalities in health access, outcomes and financing, and the policy levers that can reduce them.</div></div>
           <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4.5-5 3.5 3L20 7"/><path d="M20 7h-4M20 7v4"/></svg></div><div class="focus-item__text"><strong>Socioeconomic Determinants of Health</strong>Education, income, employment, housing, and the upstream drivers that shape population health trajectories.</div></div>
           <div class="focus-item fade-up"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M12 10v6M9 13h6"/></svg></div><div class="focus-item__text"><strong>Primary Healthcare Systems</strong>Service availability, readiness, efficiency, and the organizational factors shaping community-level health delivery.</div></div>
           <div class="focus-item fade-up fade-up-delay-1"><div class="focus-item__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.9 2.6 15.1 0 18M12 3c-2.6 2.9-2.6 15.1 0 18"/></svg></div><div class="focus-item__text"><strong>Regional &amp; Cross-Country Analysis</strong>Comparative research across West Africa generating regionally-relevant evidence for multilateral health policy.</div></div>
@@ -1734,7 +1737,7 @@
       <div class="container">
         <div class="join-cta fade-up">
           <h2 class="join-cta__title">Join the Network</h2>
-          <p class="join-cta__text">Are you an early-career health economist, development economist, or health researcher based in Ghana or Nigeria? We're building something meaningful — and your work belongs at the table.</p>
+          <p class="join-cta__text">Are you an early-career health economist, development economist, or health researcher based in Ghana or Nigeria? We're building something meaningful, and your work belongs at the table.</p>
           <div class="join-cta__actions">
             <button class="btn btn--navy" onclick="showPage('contact')">Express Interest →</button>
             <button class="btn btn--outline-dark" onclick="showPage('contact')">Collaborate with Michel</button>
@@ -1751,7 +1754,7 @@
         <div class="fade-up" style="max-width:600px">
           <span class="eyebrow" style="color:var(--gold-light)">Contact</span>
           <h1 class="section-title" style="color:var(--white); margin-bottom:14px">Get in Touch</h1>
-          <p style="font-size:1.02rem; color:rgba(255,255,255,0.82); line-height:1.78;">Whether you're interested in research collaboration, consulting, the early-career network, or policy dialogue — I'd be glad to hear from you.</p>
+          <p style="font-size:1.02rem; color:rgba(255,255,255,0.82); line-height:1.78;">Whether you're interested in research collaboration, consulting, the early-career network, or policy dialogue, I'd be glad to hear from you.</p>
         </div>
       </div>
     </section>
@@ -1791,11 +1794,11 @@
             <div>
               <div class="contact-info-item__label" style="font-size:0.76rem; font-weight:600; color:var(--gray-500); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:13px">Institutional Affiliations</div>
               <div class="contact-affils-list">
-                <div class="contact-affil">Lancaster University — PhD Researcher</div>
-                <div class="contact-affil">IHME — GBD Collaborator</div>
+                <div class="contact-affil">Lancaster University, PhD Researcher</div>
+                <div class="contact-affil">IHME, GBD Collaborator</div>
                 
-                <div class="contact-affil">AfHEA — Member</div>
-                <div class="contact-affil">iHEA — Member, Africa Convenor (ECR SIG)</div>
+                <div class="contact-affil">AfHEA, Member</div>
+                <div class="contact-affil">iHEA, Member, Africa Convenor (ECR SIG)</div>
               </div>
             </div>
             <div style="padding:18px; background:var(--off-white); border-radius:var(--radius); border-left:4px solid var(--gold)">
@@ -1856,7 +1859,7 @@
         <div class="fade-up" style="max-width:640px">
           <span class="eyebrow" style="color:var(--gold-light)">Blog</span>
           <h1 class="section-title" style="color:var(--white); margin-bottom:14px">Thoughts on Health, Development &amp; Africa</h1>
-          <p style="font-size:1.02rem; color:rgba(255,255,255,0.82); line-height:1.78;">A space for honest reflection on research, policy, and the work of building a better Africa — written from the field, the conference room, and everywhere in between.</p>
+          <p style="font-size:1.02rem; color:rgba(255,255,255,0.82); line-height:1.78;">A space for honest reflection on research, policy, and the work of building a better Africa, written from the field, the conference room, and everywhere in between.</p>
         </div>
       </div>
     </section>
@@ -1877,7 +1880,7 @@
                   <span class="blog-post__date">May 2026</span>
                 </div>
                 <h2 class="blog-post__title">Starting Where It Matters Most: Ghana&#39;s Free Primary Healthcare Takes Its First Steps</h2>
-                <p class="blog-post__excerpt">Ghana has just launched one of its most ambitious health commitments in recent memory &mdash; free primary healthcare for all citizens. And in a telling sign of intent, the rollout is beginning not in the cities, but in the most deprived rural communities.</p>
+                <p class="blog-post__excerpt">Ghana has just launched one of its most ambitious health commitments in recent memory: free primary healthcare for all citizens. And in a telling sign of intent, the rollout is beginning not in the cities, but in the most deprived rural communities.</p>
                 <div class="blog-post__footer">
                   <span class="blog-post__read" onclick="showPage('blog-post-1')">Read more &rarr;</span>
                   <span class="blog-post__readtime">~4 min read</span>
@@ -2086,7 +2089,7 @@
                   <span class="blog-post__date">Jul 2026</span>
                 </div>
                 <h2 class="blog-post__title">The Dating Pool Paradox</h2>
-                <p class="blog-post__excerpt">A simple theoretical model of why her options and his options move in opposite directions as they both age — and what a chart makes obvious that a conversation never quite can.</p>
+                <p class="blog-post__excerpt">A simple theoretical model of why her options and his options move in opposite directions as they both age, and what a chart makes obvious that a conversation never quite can.</p>
                 <div class="blog-post__footer">
                   <span class="blog-post__read" onclick="showPage('blog-post-5')">Read more &rarr;</span>
                   <span class="blog-post__readtime">~5 min read</span>
@@ -2138,7 +2141,7 @@
                   <span class="blog-post__date">May 2026</span>
                 </div>
                 <h2 class="blog-post__title">Africa&#39;s Moment: Why the AI Revolution Is the One We Cannot Afford to Miss</h2>
-                <p class="blog-post__excerpt">Every civilisation-defining shift in history has created winners and losers &mdash; not based on who was smartest, but on who moved first. For the first time, Africa&#39;s youth have the tools, the timing, and the numbers to move first. The window is open. The question is whether we walk through it.</p>
+                <p class="blog-post__excerpt">Every civilisation-defining shift in history has created winners and losers, not based on who was smartest, but on who moved first. For the first time, Africa&#39;s youth have the tools, the timing, and the numbers to move first. The window is open. The question is whether we walk through it.</p>
                 <div class="blog-post__footer">
                   <span class="blog-post__read" onclick="showPage('blog-post-2')">Read more &rarr;</span>
                   <span class="blog-post__readtime">~8 min read</span>
@@ -2187,7 +2190,7 @@
 
             <div class="blog-write-cta">
               <h4>Want to Collaborate?</h4>
-              <p>I write to think out loud, share evidence, and start conversations. If a post resonates — or if you disagree — I'd love to hear from you.</p>
+              <p>I write to think out loud, share evidence, and start conversations. If a post resonates, or if you disagree, I'd love to hear from you.</p>
               <button class="btn btn--gold" style="width:100%; justify-content:center; padding:12px" onclick="showPage('contact')">Get in Touch</button>
             </div>
 
@@ -2213,7 +2216,7 @@
             <span style="color:var(--gray-400);font-size:0.78rem;">May 2026</span>
           </div>
           <h1 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.9rem);color:var(--navy);line-height:1.2;margin-bottom:22px;">Starting Where It Matters Most: Ghana&#39;s Free Primary Healthcare Takes Its First Steps</h1>
-          <p style="font-size:1.1rem;line-height:1.7;color:var(--gray-700);font-style:italic;border-left:4px solid #c9a84c;padding-left:18px;margin-bottom:28px;">Ghana has just launched one of its most ambitious health commitments in recent memory &mdash; free primary healthcare for all citizens. And in a telling sign of intent, the rollout is beginning not in the cities, but in the most deprived rural communities. This is a policy worth watching closely, and worth understanding well.</p>
+          <p style="font-size:1.1rem;line-height:1.7;color:var(--gray-700);font-style:italic;border-left:4px solid #c9a84c;padding-left:18px;margin-bottom:28px;">Ghana has just launched one of its most ambitious health commitments in recent memory: free primary healthcare for all citizens. And in a telling sign of intent, the rollout is beginning not in the cities, but in the most deprived rural communities. This is a policy worth watching closely, and worth understanding well.</p>
           <div style="display:flex;align-items:center;gap:14px;border-top:1px solid var(--gray-200);padding-top:20px;">
             <div style="width:44px;height:44px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1rem;color:#c9a84c;font-weight:700;flex-shrink:0;">MA</div>
             <div>
