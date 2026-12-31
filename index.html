@@ -98,11 +98,11 @@
     .nav__cta { background: var(--gold) !important; color: var(--navy) !important; border-radius: var(--radius) !important; font-weight: 600 !important; margin-left: 8px; }
     .nav__cta:hover { background: var(--gold-light) !important; color: var(--navy) !important; }
     .nav__hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
-    .nav__hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: var(--transition); }
-    .nav__mobile { display: none; flex-direction: column; gap: 0; padding: 10px 24px 18px; background: var(--teal-deep); border-top: 1px solid rgba(255,255,255,0.12); }
-    .nav__mobile .nav__link { color: #FFFFFF; font-size: 1.12rem; font-weight: 600; padding: 15px 2px; border-bottom: 1px solid rgba(255,255,255,0.10); border-radius: 0; background: none; }
+    .nav__hamburger span { display: block; width: 26px; height: 2.5px; background: var(--teal); border-radius: 2px; transition: var(--transition); }
+    .nav__mobile { display: none; flex-direction: column; gap: 0; padding: 6px 24px 16px; background: rgba(247,245,239,.985); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-top: 1px solid var(--border); box-shadow: 0 14px 28px rgba(21,78,82,.10); }
+    .nav__mobile .nav__link { color: var(--charcoal); font-size: 1.12rem; font-weight: 600; padding: 16px 2px; border-bottom: 1px solid var(--border); border-radius: 0; background: none; }
     .nav__mobile .nav__link:last-child { border-bottom: none; }
-    .nav__mobile .nav__link:hover, .nav__mobile .nav__link.active { color: var(--terracotta-soft); background: none; }
+    .nav__mobile .nav__link:hover, .nav__mobile .nav__link.active { color: var(--terracotta); background: none; }
     .nav__mobile.open { display: flex; }
 
     /* PAGE SYSTEM */
@@ -580,6 +580,11 @@
       padding-bottom:12px; border-bottom:1px solid var(--border); display:block; }
     .pillar__title { font-family:'Source Serif 4',Georgia,serif; font-size:1.305rem; font-weight:600;
       letter-spacing:-.012em; margin-bottom:10px; color: var(--charcoal); }
+
+    /* body copy alignment */
+    .page p, .about-hero__bio p, .research-hero__intro { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+    [style*="text-align:center"], [style*="text-align: center"] { text-align: center !important; hyphens: manual !important; -webkit-hyphens: manual !important; }
+    .hero__tagline, .hero__title, .hero__name, .impact-banner__text { hyphens: manual; -webkit-hyphens: manual; }
 </style>
 </head>
 <body>
@@ -696,7 +701,7 @@
         <div class="about-hero__inner">
           <div class="about-avatar fade-up">
             <img src="photos/profile.jpeg" alt="Michel Amenah" style="width:100%; border-radius:20px;">
-            <div class="about-avatar__label">Michel Adurayi Amenah</div>
+            
           </div>
           <div class="fade-up fade-up-delay-1">
             <span class="eyebrow" style="color:var(--gold-light)">About</span>
@@ -710,7 +715,7 @@
               <span class="about-hero__role">Policy Advocate</span>
             </div>
             <div class="about-hero__bio">
-              <p>I am an economist specialising in development and health economics, based in Accra, Ghana. My work is rooted in a conviction that rigorous evidence, when connected to the right people and institutions, can meaningfully reshape how African societies address disease, inequality, and underdevelopment.</p>
+              <p>I am an economist specialising in development and health economics, based in Accra, Ghana.</p>
               <p>Currently pursuing a PhD in Health Economics and Policy at Lancaster University under a full NIHR scholarship, I focus on primary healthcare, non-communicable diseases, and service delivery across West Africa. My research draws on quantitative methods such as econometrics, health technology assessment and efficiency analysis, applied to questions that matter for African governments and communities.</p>
               <p>I am a collaborator with the Global Burden of Disease (GBD) project at the Institute for Health Metrics and Evaluation (IHME), one of the world's leading global health research bodies. This collaboration grounds my work in the highest standards of global health measurement and accountability.</p>
               <p>Beyond research, I contribute to policy dialogue on climate change, environmental governance and sustainable food systems across West Africa.</p>
@@ -744,6 +749,7 @@
             <div>
               <div class="edu-row__degree">MPhil, Economics</div>
               <div class="edu-row__school">University of Ghana, Legon</div>
+              <span class="edu-row__badge">GNPC Foundation Scholarship</span>
             </div>
           </div>
           <div class="edu-row fade-up">
@@ -815,6 +821,12 @@
             <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4L4.2 8.7l5.4-.8z"/></svg></div>
             <div class="affil-card__org">NIHR Doctoral Scholarship</div>
             <div class="affil-card__role">Full doctoral scholarship, Lancaster University, 2024&ndash;2028. Covers fees and an annual stipend across four years, with annual international travel and conference support. Total value approximately &pound;55,000.</div>
+          </div>
+
+          <div class="affil-card fade-up">
+            <div class="affil-card__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l8-3.5 8 3.5-8 3.5z"/><path d="M8 10v4.5c0 1.3 1.8 2.3 4 2.3s4-1 4-2.3V10"/><path d="M20 7.5V14"/></svg></div>
+            <div class="affil-card__org">GNPC Foundation Scholarship</div>
+            <div class="affil-card__role">Full scholarship from the Ghana National Petroleum Corporation Foundation covering the MPhil in Economics at the University of Ghana, 2019&ndash;2022.</div>
           </div>
 
           <div class="affil-card fade-up">
@@ -997,6 +1009,7 @@
               <div class="edu-row__degree">MPhil, Economics</div>
               <div class="edu-row__school">University of Ghana, Legon</div>
               <p class="edu-row__note">Advanced training in econometrics and applied microeconomics, with a focus on development and health.</p>
+              <span class="edu-row__badge">GNPC Foundation Scholarship</span>
             </div>
           </div>
 
@@ -5952,10 +5965,8 @@
     <div class="container">
       <div class="footer__inner">
         <div>
-          <div class="footer__logo">
-          <img src="photos/logo.png" alt="Michel Adurayi Amenah" style="height:52px;width:auto;display:block;opacity:0.9;">
-        </div>
-          <div class="footer__tagline">Economist · Development &amp; Health Economics · PhD Researcher · GBD Collaborator. Producing rigorous evidence for African health systems and development policy.</div>
+          <div class="footer__logo">Michel Adurayi Amenah</div>
+          <div class="footer__tagline">Economist · Development &amp; Health Economics · PhD Researcher · GBD Collaborator. Research on what health care and schooling cost households across West Africa.</div>
         </div>
         <div>
           <div class="footer__col-title">Navigate</div>
