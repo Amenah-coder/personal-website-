@@ -541,12 +541,8 @@
       letter-spacing:-.012em; color: var(--charcoal); white-space:nowrap; }
     @media(max-width:760px){ .nav__word{ display:none; } }
     .nav__link:hover, .nav__link.active { color: var(--teal); border-bottom-color: var(--terracotta); }
-    .nav__link:focus-visible, .nav__logo:focus-visible, .nav__cv:focus-visible {
+    .nav__link:focus-visible, .nav__logo:focus-visible {
       outline:2px solid var(--terracotta); outline-offset:3px; border-radius:2px; }
-    .nav__cv { font-family:'Source Sans 3',system-ui,sans-serif; font-size:1.003rem; font-weight:600;
-      color: var(--white); background: var(--teal); padding:9px 18px; border-radius:var(--radius);
-      text-decoration:none; transition: background var(--transition); margin-left:6px; }
-    .nav__cv:hover { background: var(--teal-deep); }
 
     .ico { width: 26px; height: 26px; display: block; color: var(--teal); stroke-width: 1.6; }
     .pillar__icon, .area-card__icon, .why-card__icon, .service-card__icon,
@@ -596,7 +592,7 @@
           <a class="nav__link"        onclick="showPage('consulting')" data-page="consulting">Consulting</a>
           <a class="nav__link"        onclick="showPage('blog')"       data-page="blog">Writing</a>
           <a class="nav__link"        onclick="showPage('contact')"    data-page="contact">Contact</a>
-          <a class="nav__cv" href="Michel_Amenah_CV.pdf" target="_blank" rel="noopener">CV</a>
+          
         </div>
         <button class="nav__hamburger" onclick="toggleMobile()" aria-label="Menu">
           <span></span><span></span><span></span>
@@ -609,7 +605,7 @@
       <a class="nav__link" onclick="showPage('consulting');toggleMobile()">Consulting</a>
       <a class="nav__link" onclick="showPage('blog');toggleMobile()">Writing</a>
       <a class="nav__link" onclick="showPage('contact');toggleMobile()">Contact</a>
-      <a class="nav__link" href="Michel_Amenah_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      
     </div>
   </nav>
 
